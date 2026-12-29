@@ -18,7 +18,7 @@ jobs:
   look:
     if: github.event_name != 'push'
     runs-on: ubuntu-24.04
-    timeout-minutes: 150
+    timeout-minutes: 60
     permissions:
       contents: read
     steps:
@@ -31,76 +31,26 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq 7zip
       - name: Make sure the checker still catches the fake app
         run: python -m unittest discover -s tests && python -m stu.selftest
+      - name: Forget the newest version of everything
+        run: |
+          cp -r data /tmp/before
+          python - <<'P'
+          import glob, json, os
+          for p in glob.glob("data/history/*.json"):
+              d = json.load(open(p)); r = d["releases"].pop(); os.remove("data/" + r["facts"]); json.dump(d, open(p, "w"))
+          json.dump({}, open("data/status.json", "w"))
+          P
       - name: Look for new versions
-        run: python -m stu.check
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: data
-          path: data
-          retention-days: 5
-
-  publish:
-    needs: look
-    if: always() && (needs.look.result == 'success' || needs.look.result == 'skipped')
-    runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    permissions:
-      contents: write
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: main
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - if: needs.look.result == 'success'
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: data
-          path: data
-      - name: Save what was found
-        if: needs.look.result == 'success'
+        run: time python -m stu.check
+      - name: Compare with what was read elsewhere
+        if: always()
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "Daily check" || exit 0
-          git pull --rebase origin main
-          git push origin HEAD:main
-      - run: python -m stu.site _site
-      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
-      - name: Raise the alarm if an app has been unreadable for three days
-        if: needs.look.result == 'success'
-        run: python -m stu.check --alarm
-
-  # GitHub's own failure emails go to whoever wrote the schedule, which may not be the owner.
-  tell-owner:
-    needs: [look, publish]
-    if: always() && github.event_name == 'schedule' && (contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled'))
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    permissions:
-      issues: write
-    steps:
-      - name: Open one note for the owner, unless one is already open
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-          OWNER: ${{ github.repository_owner }}
-          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: |
-          title="The daily check needs attention"
-          already=$(gh issue list --state open --limit 200 --json title --jq "any(.[]; .title == \"$title\")")
-          if [ "$already" != "true" ]; then
-            gh issue create --title "$title" --body "@$OWNER, today's check didn't finish properly, or an app has been unreadable for three days. The site still shows the last good results. [See what happened]($RUN). Close this note once it's fixed."
-          fi
+          df -h / | tail -1
+          python - <<'P'
+          import glob, json
+          for p in sorted(glob.glob("/tmp/before/history/*.json")):
+              k = p.split("/")[-1]
+              a = json.load(open(p))["releases"][-1]; b = json.load(open("data/history/" + k))["releases"][-1]
+              fa = json.load(open("/tmp/before/" + a["facts"])); fb = json.load(open("data/" + b["facts"]))
+              print("COMPARE", k, a["version"], b["version"], "file", a["sha256"] == b["sha256"], "facts", fa == fb, "findings", a.get("findings") == b.get("findings"))
+          P
