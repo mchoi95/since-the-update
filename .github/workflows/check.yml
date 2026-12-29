@@ -79,6 +79,28 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
-      - name: Send the owner an email if an app has been unreadable for three days
+      - name: Raise the alarm if an app has been unreadable for three days
         if: needs.look.result == 'success'
         run: python -m stu.check --alarm
+
+  # GitHub's own failure emails go to whoever wrote the schedule, which may not be the owner.
+  tell-owner:
+    needs: [look, publish]
+    if: always() && github.event_name == 'schedule' && (contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Open one note for the owner, unless one is already open
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          OWNER: ${{ github.repository_owner }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="The daily check needs attention"
+          already=$(gh issue list --state open --limit 200 --json title --jq "any(.[]; .title == \"$title\")")
+          if [ "$already" != "true" ]; then
+            gh issue create --title "$title" --body "@$OWNER, today's check didn't finish properly, or an app has been unreadable for three days. The site still shows the last good results. [See what happened]($RUN). Close this note once it's fixed."
+          fi

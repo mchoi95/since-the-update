@@ -50,7 +50,8 @@ the five apps checked.
 - **"Latest" means the latest at the address I read.** Makers can hand out different versions to different people. On
   launch day another official Claude link was already giving out 20.3155.2, while the update list I read said 19.39161.8.
 - **It depends on addresses the makers can change.** When one moves, that app stops updating. The site says so, and
-  GitHub sends an email after three days.
+  after three days the project opens a note that mentions the owner, which GitHub should email. My first version relied on
+  GitHub's own failure emails, which might have gone to whoever wrote the schedule instead of the owner.
 
 ## Numbers I did check
 
@@ -72,5 +73,6 @@ openly inside, but a company could still object, and it would be the owner of th
   rate, and future updates won't be checked by a person.
 - **How long the daily check takes on GitHub, and whether it always fits GitHub's free limits.** Public projects are free
   today. A day when all ten apps change means downloading roughly 3.4 GB.
+- **Whether the owner's warning really arrives by email.** I tested when it goes off and what it says, but not on GitHub.
 - **The dates shown for older versions** come from the makers' servers. They're when the file was stored, which may not be
   the day it was released.

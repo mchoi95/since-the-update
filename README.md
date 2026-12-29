@@ -19,7 +19,8 @@ This project was built by Claude, which is made by Anthropic. Anthropic also mak
 
 ## If you look after this
 
-- **An email saying "Daily check failed"** usually means a company moved its download. The addresses are in `apps.json`.
+- **A note titled "The daily check needs attention"** usually means a company moved its download. GitHub should email it to
+  the owner. The addresses are in `apps.json`.
 - **To add an app**, copy an entry in `apps.json` and change the addresses. The rules don't need to change.
 - **To run a check now**, open the Actions tab, choose "Daily check", then "Run workflow".
 - **If you change the rules**, raise `RULES_VERSION` in `stu/facts.py`. The last version of each app is then read again
