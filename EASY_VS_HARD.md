@@ -63,6 +63,8 @@ the five apps checked.
   the machine ID and Microsoft's usage-data service, and after one fix it raised no false alarms between the two.
 - On GitHub, a day with nothing new takes under a minute. Reading all ten apps from scratch took 5 minutes 40 seconds, and
   every finding matched the ones I'd made on another computer.
+- On the live site I opened all 33 pages at iPhone size and tried 59 outside and evidence links. Everything worked, no page
+  scrolled sideways, and no page asked another website for anything.
 - I rehearsed a normal day, a new release, a broken download address, an unofficial address and a change to my own rules.
 
 ## The apps' terms
@@ -78,6 +80,8 @@ openly inside, but a company could still object, and it would be the owner of th
   rate, and future updates won't be checked by a person.
 - **Whether GitHub stays free for this.** Public projects are free today. A day when all ten apps change means
   downloading roughly 3.4 GB.
+- **Whether the daily check starts by itself.** It passes when started by hand. At launch its first timed run hadn't
+  happened yet. One hand-started run also sat waiting at GitHub and never began, so a day may be missed now and then.
 - **Whether the owner's warning really arrives by email.** I tested when it goes off and what it says, but not on GitHub.
 - **The dates shown for older versions** come from the makers' servers. They're when the file was stored, which may not be
   the day it was released.
