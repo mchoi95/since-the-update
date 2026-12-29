@@ -1,0 +1,871 @@
+[
+ {
+  "id": "microphone",
+  "title": "Microphone",
+  "could": "It could listen through your microphone.",
+  "means": {
+   "mac": "Your Mac asks you first, and shows an orange dot while the microphone is on.",
+   "win": "Ordinary Windows apps can use the microphone without asking. A small microphone icon appears near the clock while it's on."
+  },
+  "expected_for": [
+   "calls",
+   "assistant",
+   "chat"
+  ],
+  "normal_yes": "Normal for an app with calls or voice features.",
+  "normal_no": "An app like this doesn't obviously need a microphone. There may be a voice feature I can't see.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Microphone. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Microphone. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSMicrophoneUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.device.audio-input",
+    "com.apple.security.device.microphone"
+   ],
+   "appx": [
+    "microphone"
+   ],
+   "code": [
+    "askForMediaAccess\\(\\s*[\\\"'`]microphone",
+    "getUserMedia\\(\\s*\\{[^}]{0,80}audio"
+   ]
+  }
+ },
+ {
+  "id": "camera",
+  "title": "Camera",
+  "could": "It could see through your camera.",
+  "means": {
+   "mac": "Your Mac asks you first, and shows a green dot while the camera is on.",
+   "win": "Ordinary Windows apps can use the camera without asking. Most laptops have a light that shows when it's on."
+  },
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Normal for an app with video calls or photo features.",
+  "normal_no": "An app like this doesn't obviously need a camera.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Camera. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Camera. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSCameraUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.device.camera"
+   ],
+   "appx": [
+    "webcam"
+   ],
+   "code": [
+    "askForMediaAccess\\(\\s*[\\\"'`]camera",
+    "getUserMedia\\(\\s*\\{[^}]{0,80}video"
+   ]
+  }
+ },
+ {
+  "id": "screen",
+  "title": "Your screen",
+  "could": "It could take pictures or video of your screen, including other apps' windows.",
+  "means": "Anything visible could be included: messages, documents, a password you've chosen to show.",
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Normal for screen sharing, or for an assistant you ask to look at your screen.",
+  "normal_no": "An app like this doesn't obviously need to see your screen.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Screen & System Audio Recording. Switch the app off there if you'd rather it didn't.",
+   "win": "Windows has no off switch for this in ordinary desktop apps. Close private windows before you share your screen."
+  },
+  "attention": 4,
+  "match": {
+   "plist": [
+    "NSScreenCaptureUsageDescription"
+   ],
+   "appx": [
+    "graphicsCapture",
+    "graphicsCaptureProgrammatic",
+    "graphicsCaptureWithoutBorder"
+   ],
+   "symbols": [
+    "_CGWindowListCreateImage",
+    "_CGDisplayCreateImage",
+    "_CGDisplayStreamCreate",
+    "_CGDisplayStreamCreateWithDispatchQueue",
+    "_OBJC_CLASS_$_SCStream",
+    "_OBJC_CLASS_$_SCScreenshotManager",
+    "_CGRequestScreenCaptureAccess",
+    "PrintWindow",
+    "DwmRegisterThumbnail"
+   ],
+   "code": [
+    "desktopCapturer\\b[^;]{0,40}getSources",
+    "\\bgetDisplayMedia\\("
+   ]
+  }
+ },
+ {
+  "id": "system-audio",
+  "title": "Sound from other apps",
+  "could": "It could record sound playing from other apps.",
+  "means": "That could include calls, videos and music, not only this app's own sound.",
+  "expected_for": [
+   "calls",
+   "assistant"
+  ],
+  "normal_yes": "Usual for sharing sound in a call, or for writing up meeting notes.",
+  "normal_no": "An app like this doesn't obviously need other apps' sound.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Screen & System Audio Recording. Switch the app off there if you'd rather it didn't.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 4,
+  "match": {
+   "plist": [
+    "NSAudioCaptureUsageDescription"
+   ],
+   "symbols": [
+    "_AudioHardwareCreateProcessTap"
+   ]
+  }
+ },
+ {
+  "id": "keystrokes",
+  "title": "Keys you press elsewhere",
+  "could": "It could notice keys you press while you're using other apps.",
+  "means": "Often this is only for a keyboard shortcut that works everywhere. The same ability can also see ordinary typing.",
+  "expected_for": [
+   "calls",
+   "assistant",
+   "chat"
+  ],
+  "normal_yes": "Common for push-to-talk or a shortcut that opens the app from anywhere.",
+  "normal_no": "An app like this doesn't obviously need to notice keys outside its own window.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Input Monitoring. Switch the app off there if you'd rather it didn't.",
+   "win": "Windows has no switch for this. Look in the app's own settings for global shortcuts, and turn off any you don't use."
+  },
+  "attention": 4,
+  "match": {
+   "plist": [
+    "NSInputMonitoringUsageDescription"
+   ],
+   "symbols": [
+    "_CGEventTapCreate",
+    "_CGEventTapCreateForPid",
+    "_IOHIDRequestAccess",
+    "SetWindowsHookExW",
+    "SetWindowsHookExA",
+    "RegisterRawInputDevices",
+    "GetAsyncKeyState"
+   ],
+   "code": [
+    "\\buiohook\\b",
+    "\\biohook\\b"
+   ]
+  }
+ },
+ {
+  "id": "control",
+  "title": "Reading and clicking in other apps",
+  "could": "It could read what's in other apps' windows, and click or type for you.",
+  "means": "This is one of the most powerful things you can allow. Assistants and accessibility tools use it.",
+  "expected_for": [
+   "assistant"
+  ],
+  "normal_yes": "Expected if you've asked an assistant to operate your computer. If you haven't, it's fair to wonder why it's there.",
+  "normal_no": "An app like this doesn't obviously need to operate other apps.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Accessibility. Switch the app off there if you'd rather it didn't.",
+   "win": "Windows has no switch for this. Look in the app's own settings for anything about controlling your computer, and leave it off unless you want it."
+  },
+  "attention": 5,
+  "match": {
+   "plist": [
+    "NSAccessibilityUsageDescription"
+   ],
+   "symbols": [
+    "_AXUIElementCopyAttributeValue",
+    "_AXUIElementPerformAction",
+    "_AXIsProcessTrustedWithOptions",
+    "_CGEventPost",
+    "_CGEventPostToPid",
+    "SendInput"
+   ],
+   "appx": [
+    "uiAccess",
+    "inputInjectionBrokered"
+   ],
+   "code": [
+    "isTrustedAccessibilityClient\\("
+   ]
+  }
+ },
+ {
+  "id": "automation",
+  "title": "Giving other apps instructions",
+  "could": "It could send instructions to other apps on your Mac.",
+  "means": "For example, asking a browser which page is open. Your Mac asks you once for each app.",
+  "expected_for": [
+   "assistant",
+   "calls"
+  ],
+  "normal_yes": "Common for apps that connect to a calendar, a browser or a music player.",
+  "normal_no": "An app like this doesn't obviously need to instruct other apps.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Automation. Switch the app off there if you'd rather it didn't.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSAppleEventsUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.automation.apple-events"
+   ]
+  }
+ },
+ {
+  "id": "clipboard",
+  "title": "Whatever you last copied",
+  "could": "It could read what you last copied, without you pasting it.",
+  "means": "People copy passwords and addresses. Almost every app can read the clipboard so that Paste works, so on its own this is a weak sign.",
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Very common. Paste needs it.",
+  "normal_no": "Common, because Paste needs it.",
+  "do": {
+   "mac": "Avoid leaving passwords copied. Copying something else replaces them.",
+   "win": "Press Windows + V to see and clear what's been copied. Avoid leaving passwords copied."
+  },
+  "attention": 1,
+  "match": {
+   "symbols": [
+    "GetClipboardData",
+    "AddClipboardFormatListener"
+   ],
+   "code": [
+    "clipboard\\)?\\.read(Text|Image|HTML|RTF|Buffer|FindText)?\\("
+   ]
+  }
+ },
+ {
+  "id": "location",
+  "title": "Where you are",
+  "could": "It could work out where you are.",
+  "means": {
+   "mac": "Your Mac asks you first for a precise location. Any site or app can already guess your rough area from your internet connection.",
+   "win": "Windows lets you switch this off. Any site or app can already guess your rough area from your internet connection."
+  },
+  "expected_for": [
+   "calls",
+   "assistant"
+  ],
+  "normal_yes": "Seen in calling apps for emergency calls, and in assistants for local answers.",
+  "normal_no": "An app like this doesn't obviously need your location.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Location Services. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Location. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSLocationUsageDescription",
+    "NSLocationWhenInUseUsageDescription",
+    "NSLocationAlwaysAndWhenInUseUsageDescription",
+    "NSLocationAlwaysUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.personal-information.location"
+   ],
+   "appx": [
+    "location"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_CLLocationManager"
+   ],
+   "code": [
+    "navigator\\.geolocation\\.(getCurrentPosition|watchPosition)"
+   ]
+  }
+ },
+ {
+  "id": "contacts",
+  "title": "Your contacts",
+  "could": "It could read your address book.",
+  "means": {
+   "mac": "That means other people's details too, not only yours. Your Mac asks you first.",
+   "win": "That means other people's details too, not only yours. Windows lets you switch this off."
+  },
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Fairly common in calling and chat apps, to help you find people.",
+  "normal_no": "An app like this doesn't obviously need your contacts.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Contacts. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Contacts. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSContactsUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.personal-information.addressbook"
+   ],
+   "appx": [
+    "contacts"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_CNContactStore"
+   ]
+  }
+ },
+ {
+  "id": "calendar",
+  "title": "Your calendar",
+  "could": "It could read your calendar.",
+  "means": {
+   "mac": "Calendars show where you'll be and who with. Your Mac asks you first.",
+   "win": "Calendars show where you'll be and who with. Windows lets you switch this off."
+  },
+  "expected_for": [
+   "calls",
+   "assistant"
+  ],
+  "normal_yes": "Normal for apps that show or join meetings.",
+  "normal_no": "An app like this doesn't obviously need your calendar.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Calendars. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Calendar. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSCalendarsUsageDescription",
+    "NSCalendarsFullAccessUsageDescription",
+    "NSCalendarsWriteOnlyAccessUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.personal-information.calendars"
+   ],
+   "appx": [
+    "appointments",
+    "appointmentsSystem"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_EKEventStore"
+   ]
+  }
+ },
+ {
+  "id": "reminders",
+  "title": "Your reminders",
+  "could": "It could read your reminders.",
+  "means": "Your Mac asks you first.",
+  "expected_for": [
+   "assistant"
+  ],
+  "normal_yes": "Reasonable for an assistant that manages tasks.",
+  "normal_no": "An app like this doesn't obviously need your reminders.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Reminders. Switch the app off there if you'd rather it didn't.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 2,
+  "match": {
+   "plist": [
+    "NSRemindersUsageDescription",
+    "NSRemindersFullAccessUsageDescription"
+   ]
+  }
+ },
+ {
+  "id": "photos",
+  "title": "Your photo library",
+  "could": "It could read your photo library.",
+  "means": "You can usually allow only the photos you pick, instead of all of them.",
+  "expected_for": [
+   "chat",
+   "assistant",
+   "calls"
+  ],
+  "normal_yes": "Normal for an app that lets you share pictures.",
+  "normal_no": "An app like this doesn't obviously need your photos.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Photos. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Pictures. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSPhotoLibraryUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.personal-information.photos-library"
+   ],
+   "appx": [
+    "picturesLibrary"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_PHPhotoLibrary"
+   ]
+  }
+ },
+ {
+  "id": "folders",
+  "title": "Your personal folders",
+  "could": "It could open files in folders such as Desktop, Documents or Downloads.",
+  "means": {
+   "mac": "Your Mac asks the first time for each folder.",
+   "win": "Ordinary Windows apps can already open your files without asking."
+  },
+  "expected_for": [
+   "assistant",
+   "chat",
+   "calls"
+  ],
+  "normal_yes": "Normal for an app that attaches, saves or works on files.",
+  "normal_no": "An app like this doesn't obviously need whole folders.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Files & Folders. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Documents. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 2,
+  "match": {
+   "plist": [
+    "NSDesktopFolderUsageDescription",
+    "NSDocumentsFolderUsageDescription",
+    "NSDownloadsFolderUsageDescription",
+    "NSRemovableVolumesUsageDescription",
+    "NSNetworkVolumesUsageDescription",
+    "NSFileProviderDomainUsageDescription",
+    "NSSystemAdministrationUsageDescription"
+   ],
+   "appx": [
+    "broadFileSystemAccess",
+    "documentsLibrary"
+   ]
+  }
+ },
+ {
+  "id": "local-network",
+  "title": "Other devices on your home network",
+  "could": "It could look for other devices on your network, such as TVs, printers and speakers.",
+  "means": "A list of the devices in a home can say a lot about it.",
+  "expected_for": [
+   "calls",
+   "assistant"
+  ],
+  "normal_yes": "Usual for casting, meeting-room screens or connecting to local tools.",
+  "normal_no": "An app like this doesn't obviously need to look around your network.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Local Network. Switch the app off there if you'd rather it didn't.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "NSLocalNetworkUsageDescription"
+   ],
+   "appx": [
+    "privateNetworkClientServer"
+   ]
+  }
+ },
+ {
+  "id": "nearby-wifi",
+  "title": "Nearby Wi-Fi names",
+  "could": "It could list the Wi-Fi networks around you.",
+  "means": "Nearby Wi-Fi names can be used to work out where you are, even without a location request.",
+  "expected_for": [
+   "calls"
+  ],
+  "normal_yes": "Some calling apps use it to explain a poor connection.",
+  "normal_no": "An app like this doesn't obviously need this.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Location Services. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Location. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 3,
+  "match": {
+   "appx": [
+    "wiFiControl"
+   ],
+   "symbols": [
+    "WlanGetNetworkBssList",
+    "WlanGetAvailableNetworkList",
+    "WlanScan",
+    "_OBJC_CLASS_$_CWWiFiClient"
+   ]
+  }
+ },
+ {
+  "id": "bluetooth",
+  "title": "Bluetooth devices",
+  "could": "It could find Bluetooth devices near you.",
+  "means": "Mostly used for headsets. It can also show what's nearby.",
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Normal for apps that work with headsets.",
+  "normal_no": "An app like this doesn't obviously need Bluetooth.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Bluetooth. Switch the app off there if you'd rather it didn't.",
+   "win": "Turn Bluetooth off when you're not using it, or leave this alone if you use a wireless headset."
+  },
+  "attention": 1,
+  "match": {
+   "plist": [
+    "NSBluetoothAlwaysUsageDescription",
+    "NSBluetoothPeripheralUsageDescription"
+   ],
+   "entitlements": [
+    "com.apple.security.device.bluetooth"
+   ],
+   "appx": [
+    "bluetooth"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_CBCentralManager",
+    "BluetoothFindFirstDevice"
+   ]
+  }
+ },
+ {
+  "id": "speech",
+  "title": "Turning your speech into text",
+  "could": "It could turn what you say into text.",
+  "means": {
+   "mac": "Depending on the setting, the sound may be sent to Apple to be understood.",
+   "win": "Depending on the setting, the sound may be sent to Microsoft to be understood."
+  },
+  "expected_for": [
+   "assistant",
+   "calls"
+  ],
+  "normal_yes": "Normal for dictation, captions or voice features.",
+  "normal_no": "An app like this doesn't obviously need this.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Speech Recognition. Switch the app off there if you'd rather it didn't.",
+   "win": "Open Settings, then Privacy & security, then Speech. Check whether the app is listed, and switch it off if you'd rather it didn't."
+  },
+  "attention": 2,
+  "match": {
+   "plist": [
+    "NSSpeechRecognitionUsageDescription"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_SFSpeechRecognizer"
+   ]
+  }
+ },
+ {
+  "id": "ad-tracking",
+  "title": "Following you across other companies' apps",
+  "could": "It could ask to link what you do here with what you do in other companies' apps and sites.",
+  "means": "This is the request behind Apple's \"Allow app to track\" message. It's usually for advertising.",
+  "expected_for": [],
+  "normal_yes": "Allowed, but optional. You can say no and lose nothing.",
+  "normal_no": "Allowed, but optional. You can say no and lose nothing.",
+  "do": {
+   "mac": "If you're asked, choose \"Ask App Not to Track\".",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 4,
+  "match": {
+   "plist": [
+    "NSUserTrackingUsageDescription"
+   ]
+  }
+ },
+ {
+  "id": "device-name",
+  "title": "Your computer's name and your user name",
+  "could": "It could read your computer's name or the name you log in with.",
+  "means": "Both often contain your real name.",
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Very common. Apps use it to label your devices in a list of sign-ins.",
+  "normal_no": "Common, but not needed for the app's basic job.",
+  "do": {
+   "mac": "You can change your computer's name in System Settings, then General, then About.",
+   "win": "You can change your computer's name in Settings, then System, then About."
+  },
+  "attention": 2,
+  "match": {
+   "symbols": [
+    "GetComputerNameW",
+    "GetComputerNameA",
+    "GetComputerNameExW",
+    "GetComputerNameExA",
+    "GetUserNameW",
+    "GetUserNameA",
+    "GetUserNameExW",
+    "_SCDynamicStoreCopyComputerName",
+    "_NSFullUserName",
+    "_NSUserName"
+   ],
+   "code": [
+    "process\\.env\\.(COMPUTERNAME|USERNAME|LOGNAME)\\b",
+    "scutil\\s+--get\\s+(ComputerName|LocalHostName)"
+   ],
+   "code_with_os": [
+    "\\bhostname\\)?\\(\\)",
+    "\\buserInfo\\)?\\(\\)\\s*\\.\\s*username"
+   ]
+  }
+ },
+ {
+  "id": "device-id",
+  "title": "A lasting ID for your computer",
+  "could": "It could read a number that identifies your exact computer.",
+  "means": "Unlike a sign-in, this can stay the same after you sign out or reinstall. It can be used to recognise you again.",
+  "expected_for": [],
+  "normal_yes": "Used to prevent fraud, count devices and manage work computers. Common, but companies rarely mention it.",
+  "normal_no": "Used to prevent fraud, count devices and manage work computers. Common, but companies rarely mention it.",
+  "do": {
+   "mac": "There's no Mac switch for this. If it bothers you, use the app's website in a browser, which can see much less. You can also ask the company for a copy of the data it holds about you.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less. You can also ask the company for a copy of the data it holds about you."
+  },
+  "attention": 4,
+  "match": {
+   "symbols": [
+    "GetAdaptersAddresses",
+    "GetAdaptersInfo",
+    "GetVolumeInformationW",
+    "GetVolumeInformationA",
+    "GetSystemFirmwareTable",
+    "_IOPlatformSerialNumber",
+    "_gethostuuid"
+   ],
+   "code": [
+    "\\bmachineId(Sync)?\\)?\\(",
+    "IOPlatform(SerialNumber|UUID)",
+    "MachineGuid",
+    "ioreg\\s+-[a-zA-Z0-9]+",
+    "wmic\\s+(csproduct|bios|baseboard|diskdrive)",
+    "Win32_(BIOS|ComputerSystemProduct|BaseBoard|DiskDrive)",
+    "system_profiler\\s+SPHardwareDataType"
+   ],
+   "binary": [
+    "IOPlatformSerialNumber",
+    "IOPlatformUUID",
+    "MachineGuid"
+   ],
+   "code_with_os": [
+    "\\bnetworkInterfaces\\)?\\(\\)"
+   ]
+  }
+ },
+ {
+  "id": "hardware",
+  "title": "What kind of computer you have",
+  "could": "It could note your computer's model, memory, processor or screen size.",
+  "means": "Each detail is harmless. Enough of them together can single out one computer.",
+  "expected_for": [
+   "calls",
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Very common in crash reports and for fixing problems.",
+  "normal_no": "Common in crash reports and for fixing problems.",
+  "do": {
+   "mac": "There's no Mac switch for this. If it bothers you, use the app's website in a browser, which can see much less.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 1,
+  "match": {
+   "symbols": [
+    "GlobalMemoryStatusEx",
+    "GetSystemInfo",
+    "GetNativeSystemInfo",
+    "EnumDisplayDevicesW",
+    "EnumDisplayDevicesA",
+    "EnumDisplayMonitors"
+   ],
+   "code": [
+    "hw\\.(model|memsize)\\b",
+    "\\bgetAllDisplays\\("
+   ],
+   "code_with_os": [
+    "\\btotalmem\\)?\\(\\)",
+    "\\bcpus\\)?\\(\\)"
+   ]
+  }
+ },
+ {
+  "id": "other-apps",
+  "title": "Which other apps you're using",
+  "could": "It could see which other apps are open, or the title of the window you're in.",
+  "means": "Window titles can contain document names, web page titles and the names of people you're talking to.",
+  "expected_for": [
+   "chat",
+   "assistant"
+  ],
+  "normal_yes": "Known uses include showing what game you're playing, or helping an assistant understand what you're doing.",
+  "normal_no": "An app like this doesn't obviously need to know what else is open.",
+  "do": {
+   "mac": "Look in the app's own settings for activity or status sharing and turn it off.",
+   "win": "Look in the app's own settings for activity or status sharing and turn it off."
+  },
+  "attention": 4,
+  "match": {
+   "symbols": [
+    "CreateToolhelp32Snapshot",
+    "EnumProcesses",
+    "K32EnumProcesses",
+    "GetForegroundWindow",
+    "GetWindowTextW",
+    "GetWindowTextA",
+    "_CGWindowListCopyWindowInfo"
+   ],
+   "code": [
+    "[\\\"'`]tasklist(\\.exe)?(\\s+/|[\\\"'`]\\s*,\\s*\\[)",
+    "[\\\"'`]ps\\s+-?(ax|aux|-ef|-A)\\w*\\b",
+    "\\bGet-Process\\b"
+   ]
+  }
+ },
+ {
+  "id": "idle",
+  "title": "When you're away from your computer",
+  "could": "It could tell how long it's been since you touched your keyboard or mouse.",
+  "means": "It knows how long, not what you typed.",
+  "expected_for": [
+   "chat",
+   "calls",
+   "assistant"
+  ],
+  "normal_yes": "Very common. It's how \"Away\" statuses work.",
+  "normal_no": "Common, though it isn't needed for the app's basic job.",
+  "do": {
+   "mac": "If the app shares an online status, you can usually set it to invisible or turn it off.",
+   "win": "If the app shares an online status, you can usually set it to invisible or turn it off."
+  },
+  "attention": 2,
+  "match": {
+   "symbols": [
+    "GetLastInputInfo",
+    "_CGEventSourceSecondsSinceLastEventType"
+   ],
+   "code": [
+    "getSystemIdle(Time|State)\\("
+   ]
+  }
+ },
+ {
+  "id": "browser-data",
+  "title": "Your browser's saved data",
+  "could": "It could look in the folders where your web browser keeps its data.",
+  "means": "Those folders hold history and sign-ins. There are innocent reasons to look, such as finding or connecting a browser extension.",
+  "expected_for": [
+   "assistant"
+  ],
+  "normal_yes": "An assistant that connects to your browser may need part of this.",
+  "normal_no": "An app like this doesn't obviously need your browser's folders.",
+  "do": {
+   "mac": "Open System Settings, then Privacy & Security, then Files & Folders. Switch the app off there if you'd rather it didn't.",
+   "win": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less."
+  },
+  "attention": 5,
+  "match": {
+   "code": [
+    "Google[\\\\/]+Chrome[\\\\/]+(User Data|Default)",
+    "Library/Application Support/(Google/Chrome|Firefox|Microsoft Edge|BraveSoftware)",
+    "Login Data[\\\"'`]",
+    "cookies\\.sqlite",
+    "places\\.sqlite"
+   ]
+  }
+ },
+ {
+  "id": "starts-itself",
+  "title": "Starting by itself",
+  "could": "It could start by itself when you turn on your computer.",
+  "means": "An app that's always running has more chances to do everything else on this list.",
+  "expected_for": [
+   "chat",
+   "calls",
+   "assistant"
+  ],
+  "normal_yes": "Common for chat and calling apps. There's usually a setting for it.",
+  "normal_no": "Common, and usually optional.",
+  "do": {
+   "mac": "Open System Settings, then General, then Login Items & Extensions. Remove or switch off the app.",
+   "win": "Open Settings, then Apps, then Startup, and switch the app off."
+  },
+  "attention": 2,
+  "match": {
+   "plist": [
+    "SMLoginItemRegistrationDescription"
+   ],
+   "appx": [
+    "windows.startupTask"
+   ],
+   "symbols": [
+    "_OBJC_CLASS_$_SMAppService",
+    "_SMLoginItemSetEnabled"
+   ],
+   "code": [
+    "setLoginItemSettings\\("
+   ],
+   "binary": [
+    "Software\\\\\\\\?Microsoft\\\\\\\\?Windows\\\\\\\\?CurrentVersion\\\\\\\\?Run\\b"
+   ]
+  }
+ },
+ {
+  "id": "deep-helper",
+  "title": "A helper with extra power",
+  "could": "It could install a helper that runs with full control of the computer.",
+  "means": "Helpers like this are often used for updates. They can do more than the app itself, so changes to them matter.",
+  "expected_for": [
+   "calls"
+  ],
+  "normal_yes": "Seen in apps that update themselves for every user of a computer.",
+  "normal_no": "Some apps use one for updates. It's still worth knowing about.",
+  "do": {
+   "mac": "Open System Settings, then General, then Login Items & Extensions, and look under \"Allow in the Background\".",
+   "win": "You'd see an administrator prompt first. If you didn't expect it, choose No."
+  },
+  "attention": 3,
+  "match": {
+   "plist": [
+    "SMPrivilegedExecutables"
+   ],
+   "appx": [
+    "packagedServices",
+    "localSystemServices"
+   ],
+   "symbols": [
+    "CreateServiceW",
+    "CreateServiceA",
+    "_SMJobBless"
+   ]
+  }
+ }
+]

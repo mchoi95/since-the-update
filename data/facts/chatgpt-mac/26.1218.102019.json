@@ -1,0 +1,3213 @@
+{
+ "capabilities": {
+  "automation": [
+   {
+    "how": "declared",
+    "says": "ChatGPT uses Apple Events to control Mac apps on your behalf",
+    "what": "NSAppleEventsUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Alerts).app/Contents/MacOS/Codex (Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Alerts).app/Contents/MacOS/Codex (Aperitif Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif GPU).app/Contents/MacOS/Codex (Aperitif GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (GPU).app/Contents/MacOS/Codex (GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Renderer).app/Contents/MacOS/Codex (Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Service).app/Contents/MacOS/Codex (Service)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "ChatGPT.app/Contents/MacOS/ChatGPT"
+   }
+  ],
+  "browser-data": [
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/chat-search-worker.js"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/runtime-probe-worker.js"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/sqlite-writer.js"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-client.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/cua/dist/lib/js/oai_js_browser/dist/skill/scripts/browser-client.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-client.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/*c86ee8e7d.js"
+   }
+  ],
+  "calendar": [
+   {
+    "how": "declared",
+    "says": "Allow access so that ChatGPT can read and update your calendar events when you ask.",
+    "what": "NSCalendarsFullAccessUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Allow access so that ChatGPT can read and update your calendar events when you ask.",
+    "what": "NSCalendarsUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Alerts).app/Contents/MacOS/Codex (Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Alerts).app/Contents/MacOS/Codex (Aperitif Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif GPU).app/Contents/MacOS/Codex (Aperitif GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (GPU).app/Contents/MacOS/Codex (GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Renderer).app/Contents/MacOS/Codex (Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Service).app/Contents/MacOS/Codex (Service)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
+   }
+  ],
+  "camera": [
+   {
+    "how": "declared",
+    "says": "ChatGPT needs access to your camera for video input",
+    "what": "NSCameraUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Alerts).app/Contents/MacOS/Codex (Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Alerts).app/Contents/MacOS/Codex (Aperitif Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif GPU).app/Contents/MacOS/Codex (Aperitif GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (GPU).app/Contents/MacOS/Codex (GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Renderer).app/Contents/MacOS/Codex (Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Service).app/Contents/MacOS/Codex (Service)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "ChatGPT.app/Contents/MacOS/ChatGPT"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/735784.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/91651.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a58d52e70.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d0fe895f.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d9ad824e4.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*db9073d1a.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*dea66e11.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/155932.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/263037.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/981546.*.js"
+   }
+  ],
+  "contacts": [
+   {
+    "how": "calls",
+    "what": "CNContactStore",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "CNContactStore",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "CNContactStore",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "CNContactStore",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
+    "what": "CNContactStore",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+   },
+   {
+    "how": "declared",
+    "says": "ChatGPT uses Contacts to show names and find phone numbers or email addresses for people you ask to message.",
+    "what": "NSContactsUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.addressbook",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPost",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPostToPid",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "isTrustedAccessibilityClient(",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/node_modules/better-sqlite3/build/Release/*.node"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+   },
+   {
+    "how": "calls",
+    "what": "system_profiler SPHardwareDataType",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/worker.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "process.env.USERNAME",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   }
+  ],
+  "folders": [
+   {
+    "how": "declared",
+    "says": "ChatGPT needs access to your Desktop for the task you selected",
+    "what": "NSDesktopFolderUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/worker.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/server/utils/hostPlatform.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/common/config.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/worker.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "CGEventSourceSecondsSinceLastEventType",
+    "where": "ChatGPT.app/Contents/Resources/native/bare-modifier-monitor"
+   },
+   {
+    "how": "calls",
+    "what": "getSystemIdleTime(",
+    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "ChatGPT.app/Contents/Resources/native/bare-modifier-monitor"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "ChatGPT.app/Contents/Resources/native/sky.node"
+   }
+  ],
+  "location": [
+   {
+    "how": "calls",
+    "what": "CLLocationManager",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "CLLocationManager",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "CLLocationManager",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "declared",
+    "says": "ChatGPT uses your location to provide location-based answers",
+    "what": "NSLocationUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "declared",
+    "says": "ChatGPT needs access to your microphone for voice input",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Alerts).app/Contents/MacOS/Codex (Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Alerts).app/Contents/MacOS/Codex (Aperitif Alerts)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif GPU).app/Contents/MacOS/Codex (Aperitif GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif Renderer).app/Contents/MacOS/Codex (Aperitif Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (GPU).app/Contents/MacOS/Codex (GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Renderer).app/Contents/MacOS/Codex (Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Service).app/Contents/MacOS/Codex (Service)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "ChatGPT.app/Contents/MacOS/ChatGPT"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "ChatGPT.app/Contents/Resources/native/sky.node"
+   }
+  ],
+  "reminders": [
+   {
+    "how": "declared",
+    "says": "Allow access so that ChatGPT can read and update your reminders when you ask.",
+    "what": "NSRemindersFullAccessUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Allow access so that ChatGPT can read and update your reminders when you ask.",
+    "what": "NSRemindersUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   },
+   {
+    "how": "calls",
+    "what": "CGDisplayStreamCreate",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   },
+   {
+    "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   },
+   {
+    "how": "calls",
+    "what": "SCScreenshotManager",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "SCScreenshotManager",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   },
+   {
+    "how": "calls",
+    "what": "SCStream",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   },
+   {
+    "how": "calls",
+    "what": "SCStream",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/169865.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/400157.*.js"
+   },
+   {
+    "how": "declared",
+    "says": "Skydive looks at your screen to help you use your Mac.",
+    "what": "NSScreenCaptureUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Info.plist"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "SMAppService",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
+   }
+  ],
+  "system-audio": [
+   {
+    "how": "calls",
+    "what": "AudioHardwareCreateProcessTap",
+    "where": "ChatGPT.app/Contents/Resources/codex-cli/codex-resources/voice/bin/codex-voice-host"
+   },
+   {
+    "how": "calls",
+    "what": "AudioHardwareCreateProcessTap",
+    "where": "ChatGPT.app/Contents/Resources/native/system-audio-spectrum"
+   },
+   {
+    "how": "declared",
+    "says": "ChatGPT shares audio playing on this Mac with your Dot when you start a meeting recording.",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "ChatGPT.app/Contents/Info.plist"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 1652914412,
+  "code_files": 10991,
+  "engine_bytes": 456749078,
+  "files": 19460,
+  "programs": 83
+ },
+ "engine": {},
+ "hidden": {
+  "unreadable-file:ChatGPT.app/Contents/Resources/webview.asar/webview/assets/Snow.*.orbitupgrade": {
+   "kind": "unreadable-file",
+   "size": 1271402,
+   "what": "a file I can't read",
+   "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/Snow.*.orbitupgrade"
+  },
+  "unreadable-file:ChatGPT.app/Contents/Resources/webview.asar/webview/assets/orbit-character-0c00b3b7469cd4fd/runtime/orbit-characters.data": {
+   "kind": "unreadable-file",
+   "size": 1826737,
+   "what": "a file I can't read",
+   "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/orbit-character-0c00b3b7469cd4fd/runtime/orbit-characters.data"
+  }
+ },
+ "hosts": {
+  "116111.pl": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "ab.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ca9dc27.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js"
+   ]
+  },
+  "account.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/420460.*.js"
+   ]
+  },
+  "account.box.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d54e856.js"
+   ]
+  },
+  "account.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c066.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cccfaab2c.js"
+   ]
+  },
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d54e856.js",
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "admin.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cb53fe.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d186a24.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/427692.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe9d7e.js"
+   ]
+  },
+  "admin.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a106476b3.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cb53fe.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d186a24.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/427692.*.js"
+   ]
+  },
+  "admin.shopify.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/943551.*.js"
+   ]
+  },
+  "ads-manager-shopify.gateway.unified-0s.internal.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c523b56b.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d9b32477c.js"
+   ]
+  },
+  "ads.openai-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f4642b9.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/943551.*.js"
+   ]
+  },
+  "ads.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c2e229.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f4642b9.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e319eca22.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/657206.*.js"
+   ]
+  },
+  "ae.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "agent-plugins.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ae4ca4b.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "aiplatform.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "api.anthropic.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "api.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe917e.js"
+   ]
+  },
+  "api.exa.ai": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "api.githubcopilot.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "api.groq.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "api.linear.app": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bcd829.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js"
+   ]
+  },
+  "api.llama.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "api.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c066.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/299660.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/30707.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/399856.*.js"
+   ]
+  },
+  "api.oaistatsig.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/chat-search-worker.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js"
+   ]
+  },
+  "api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "api.perplexity.ai": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "api.segment.io": {
+   "kind": "measure",
+   "name": "Segment",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a098c4a.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "api.statsigcdn.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/cua/dist/node_modules/.pnpm/@statsig_client-core@*/node_modules/@statsig/client-core/src/NetworkConfig.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@statsig/client-core/src/NetworkConfig.js"
+   ]
+  },
+  "api.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/index.html"
+   ]
+  },
+  "api.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/678476.*.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "app.box.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bd2637419.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js"
+   ]
+  },
+  "app.golinks.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "app.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js"
+   ]
+  },
+  "app.wiz.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/847900.*.js"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c690556e.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/508325.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/554826.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*aab50a2.js"
+   ]
+  },
+  "apps.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c066.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/324919.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fba24.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cccfaab2c.js"
+   ]
+  },
+  "apps.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/311835.*.js"
+   ]
+  },
+  "auth-cdn.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e4ef18c25.js"
+   ]
+  },
+  "auth.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "auth.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "babel.dev": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/transform/babelBundleImpl.js"
+   ]
+  },
+  "barnaheill.is": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "bedrock-mantle.*.api.aws": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ededd1c05.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a77fb4.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ae3a74ac3.js"
+   ]
+  },
+  "bedrock-runtime.*.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ededd1c05.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a77fb4.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ae3a74ac3.js"
+   ]
+  },
+  "bornetelefonen.dk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "canary.withpersona.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b8b3f9ab0.js"
+   ]
+  },
+  "cdn.auth0.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bf561a8af.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f9484267d.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/197641.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*baa70abd0.js"
+   ]
+  },
+  "cdn.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js"
+   ]
+  },
+  "cdn.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a673363a0.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e2e225c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/134149.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*eff8a6a72.js"
+   ]
+  },
+  "cdn.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a19cfc71c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a86c84f1d.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*db412583.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*aa9a08eb2.js"
+   ]
+  },
+  "cdn.platform.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe917e.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cb9b10340.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ba6c02ad2.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bbd5e225e.js"
+   ]
+  },
+  "cdn.playwright.dev": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/server/registry/index.js"
+   ]
+  },
+  "cdn.segment.com": {
+   "kind": "measure",
+   "name": "Segment",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a098c4a.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "cdn.skypack.dev": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e1fbf5344.js"
+   ]
+  },
+  "cdnjs.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e1fbf5344.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/visualize/skills/visualize/scripts/render.py"
+   ]
+  },
+  "centrumseksueelgeweld.nl": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "chat.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/worker.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d53ab1.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js"
+   ]
+  },
+  "chatgpt-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/*c86ee8e7d.js"
+   ]
+  },
+  "chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/chat-search-worker.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js"
+   ]
+  },
+  "checkoutshopper-live.adyen.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "checkoutshopper-test.adyen.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "chevrotain.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b828545a7.js"
+   ]
+  },
+  "childfocus.be": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "childhelphotline.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "childhelpline.ru": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "childhelplineinternational.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "chromeenterprise.google": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "chromewebstore.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/chat-search-worker.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/runtime-probe-worker.js"
+   ]
+  },
+  "cislab.cncs.gov.pt": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "claude.ai": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*aed2551c.js"
+   ]
+  },
+  "clients2.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Libraries/MEIPreload/manifest.json"
+   ]
+  },
+  "cloudflare-dns.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive",
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "code.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/classic-level/deps/leveldb/leveldb-*/build_detect_platform",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/node_modules/classic-level/deps/leveldb/leveldb-*/build_detect_platform"
+   ]
+  },
+  "codex-cloud-backend.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "codex-portals.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/masque-proxy-origins.txt"
+   ]
+  },
+  "community.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "connect.ads.openai-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c523b56b.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d9b32477c.js"
+   ]
+  },
+  "connect.ads.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c523b56b.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d9b32477c.js"
+   ]
+  },
+  "content.r9cdn.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a03e2.js"
+   ]
+  },
+  "crimessexuais.apav.pt": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "crl.comodo.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   ]
+  },
+  "cybertip.ca": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "d20xtzwzcl0ceb.cloudfront.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "d3uc069fcn7uxw.cloudfront.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "dash.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e319eca22.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/943551.*.js"
+   ]
+  },
+  "developers.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e2e225c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bd7295844.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f4642b9.js"
+   ]
+  },
+  "dinutvei.no": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "disk.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/485418.*.js"
+   ]
+  },
+  "disk.compute.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/485418.*.js"
+   ]
+  },
+  "disno.ch": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "dl.dropboxusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js"
+   ]
+  },
+  "dl.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_beta_linux.sh",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_beta_mac.sh",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_beta_win.ps1",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_chrome_stable_linux.sh"
+   ]
+  },
+  "dontoffendindia.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "download.gnome.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-resources/voice/sources.json"
+   ]
+  },
+  "downloads.xiph.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-resources/voice/sources.json"
+   ]
+  },
+  "drafts.csswg.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "drive.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/130718.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bcecc396.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c6dc992c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a426.js"
+   ]
+  },
+  "dropbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bd2637419.js"
+   ]
+  },
+  "dyzurnet.pl": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "ecpat.se": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "edgeupdates.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/server/registry/index.js"
+   ]
+  },
+  "ehelp.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "electronforge.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/default_app/index.html"
+   ]
+  },
+  "embed.apple-mapkit.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f7e788fcd.js"
+   ]
+  },
+  "engelschall.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/397279.*.js"
+   ]
+  },
+  "erlang.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "esm.run": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a58d52e70.js"
+   ]
+  },
+  "esm.sh": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399832.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e1fbf5344.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d91327224.js"
+   ]
+  },
+  "eu.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "events.mapbox.cn": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c066.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cccfaab2c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/mapbox-gl-csp-worker.*.js"
+   ]
+  },
+  "events.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c066.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cccfaab2c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/mapbox-gl-csp-worker.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html"
+   ]
+  },
+  "evilmartians.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f35fa7772.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ab542048.js"
+   ]
+  },
+  "example.com.invalid.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "fbernadet.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "featureassets.org": {
+   "kind": "experiments",
+   "name": "Statsig",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive",
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/cua/dist/node_modules/.pnpm/@statsig_client-core@*/node_modules/@statsig/client-core/src/NetworkConfig.js"
+   ]
+  },
+  "files.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/130718.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c4dccb599.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/177829.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/186600.*.js"
+   ]
+  },
+  "files.pythonhosted.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d91327224.js"
+   ]
+  },
+  "findahelpline.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/185210.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f903d5f5d.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f4c641f5.js"
+   ]
+  },
+  "fonts.bunny.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/visualize/skills/visualize/scripts/render.py"
+   ]
+  },
+  "fonts.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e1fbf5344.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/visualize/skills/visualize/scripts/render.py"
+   ]
+  },
+  "fonts.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e1fbf5344.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/visualize/skills/visualize/scripts/render.py"
+   ]
+  },
+  "form.esafety.gov.au": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "formulae.brew.sh": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "gateway.example": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "get.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/946952.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b8eecb101.js"
+   ]
+  },
+  "git-scm.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "gitlab.gnome.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-resources/voice/lib/libgobject-*.dylib"
+   ]
+  },
+  "google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "gov.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "gov.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "groovy-lang.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "help.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f4b557b5.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c3bcd09.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f730fa.js"
+   ]
+  },
+  "helpwantedmexico.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "hooks.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a93ff.js"
+   ]
+  },
+  "hotline.friendlyrunet.ru": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "hotline.ie": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "iacrianca.pt": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "iiif.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@img/sharp-libvips-darwin-arm64/lib/libvips-cpp.*.dylib"
+   ]
+  },
+  "images.ctfassets.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b2273b3c3.js"
+   ]
+  },
+  "images.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/171180.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cadad0.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/53894.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/719204.*.js"
+   ]
+  },
+  "img.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/168432.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bbd5e225e.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/632628.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e1fbf5344.js"
+   ]
+  },
+  "inquiry.withpersona-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b8b3f9ab0.js"
+   ]
+  },
+  "inquiry.withpersona.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b8b3f9ab0.js"
+   ]
+  },
+  "jestjs.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/common/expectBundleImpl.js"
+   ]
+  },
+  "js.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cc73d735.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e379ff292.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b7bf8430b.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f8f0f48b3.js"
+   ]
+  },
+  "kellimni.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "kepler.apps.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bd2637419.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e9783cdf.js"
+   ]
+  },
+  "kidshelpline.com.au": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "kidshelpphone.ca": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "langium.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b828545a7.js"
+   ]
+  },
+  "learn.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/103654.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/113322.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ebca1f6c5.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/331972.*.js"
+   ]
+  },
+  "levudenvold.dk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "linear.app": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bcd829.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "link.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/554826.*.js"
+   ]
+  },
+  "lmstudio.ai": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "login.microsoftonline.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d54e856.js"
+   ]
+  },
+  "mail.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ef9b8a.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ef0bf.js"
+   ]
+  },
+  "meet.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*dea66e11.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/234600.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a424d9cf.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d0fe895f.js"
+   ]
+  },
+  "meldpunt.offlimits.nl": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "mfe.dev.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/182724.*.js"
+   ]
+  },
+  "mfe.integration.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/182724.*.js"
+   ]
+  },
+  "mfe.prod.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/182724.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/index.html"
+   ]
+  },
+  "mfe.staging.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/182724.*.js"
+   ]
+  },
+  "mfe.uat.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/182724.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/index.html"
+   ]
+  },
+  "microsoftedge.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/chat-search-worker.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/runtime-probe-worker.js"
+   ]
+  },
+  "mirror.ctan.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/latex/scripts/install_texlive.py"
+   ]
+  },
+  "model-spec.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/104508.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/54104.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ff64f3311.js"
+   ]
+  },
+  "mtls.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "musicbrainz.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-resources/voice/lib/libgsttag-*.dylib"
+   ]
+  },
+  "my.1password.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575876.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/582401.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b61669.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c8f63eb11.js"
+   ]
+  },
+  "my.b5dev.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575876.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/582401.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b61669.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c8f63eb11.js"
+   ]
+  },
+  "my.b5dev.eu": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575876.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/582401.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b61669.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c8f63eb11.js"
+   ]
+  },
+  "my.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b0552c76.js"
+   ]
+  },
+  "myaccount.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "mycardterms.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*af899a501.js"
+   ]
+  },
+  "napac.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "netsafe.org.nz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "nomoredirectory.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "notexample.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "ns.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@img/sharp-libvips-darwin-arm64/lib/libvips-cpp.*.dylib"
+   ]
+  },
+  "ns.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@img/sharp-libvips-darwin-arm64/lib/libvips-cpp.*.dylib"
+   ]
+  },
+  "o33249.ingest.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bbd5e225e.js"
+   ]
+  },
+  "o33249.ingest.us.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bbd5e225e.js",
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "oaisidekickupdates.blob.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js"
+   ]
+  },
+  "octanejs.dev": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js"
+   ]
+  },
+  "oneinfour.ie": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "open.spotify.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ef236c.js"
+   ]
+  },
+  "openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/104508.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/120190.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e2e225c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/151612.*.js"
+   ]
+  },
+  "openai.launchgiftcards.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ae3a74ac3.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ee9ef9970.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html"
+   ]
+  },
+  "openai.mothershipy.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ae3a74ac3.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ee9ef9970.js"
+   ]
+  },
+  "openai.qualtrics.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/896684.*.js"
+   ]
+  },
+  "openai.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/636961.*.js"
+   ]
+  },
+  "openaiassets.blob.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c690556e.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c6dc992c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/43048.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/508325.*.js"
+   ]
+  },
+  "openaiassets.z19.web.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c6dc992c.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*da.js"
+   ]
+  },
+  "opencode.ai": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/agents/generateAgents.js"
+   ]
+  },
+  "openhouse.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e2326e7.js"
+   ]
+  },
+  "openjsf.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/node-hid/node_modules/node-addon-api/package-support.json",
+    "ChatGPT.app/Contents/Resources/app.asar/node_modules/@worklouder/device-kit-oai/node_modules/@worklouder/wl-device-kit/node_modules/serialport/node_modules/@serialport/bindings-cpp/node_modules/node-addon-api/package-support.json",
+    "ChatGPT.app/Contents/Resources/app.asar/node_modules/node-addon-api/package-support.json"
+   ]
+  },
+  "oradenet.ro": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "outlook.office.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ef0bf.js"
+   ]
+  },
+  "packages.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_msedge_beta_linux.sh",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_msedge_dev_linux.sh",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/bin/reinstall_msedge_stable_linux.sh"
+   ]
+  },
+  "parafilik.cz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "pay.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ac41ac.js"
+   ]
+  },
+  "paypal.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "persistent.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/early-bootstrap.js",
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/worker.js"
+   ]
+  },
+  "petstore.swagger.io": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*df6cea.js"
+   ]
+  },
+  "plaid-merchant-logos.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a20265987.js"
+   ]
+  },
+  "platform.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*af899a501.js",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "platform.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a106476b3.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*af899a501.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c998.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/758528.*.js"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c690556e.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/508325.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*aab50a2.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f421fd.js"
+   ]
+  },
+  "player.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/index.html"
+   ]
+  },
+  "playwright.dev": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/index.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/program.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/common/testType.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright/lib/reporters/base.js"
+   ]
+  },
+  "playwright.download.prss.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/server/registry/index.js"
+   ]
+  },
+  "pm-redirects.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "policies.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/420460.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/922896.*.js"
+   ]
+  },
+  "presence.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e0868b0.js"
+   ]
+  },
+  "prevensi.es": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "preventell.se": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "preventielijn.offlimits.nl": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "privacy.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/420460.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/922896.*.js"
+   ]
+  },
+  "privacy.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/311916.*.js"
+   ]
+  },
+  "prodregistryv2.org": {
+   "kind": "experiments",
+   "name": "Statsig",
+   "where": [
+    "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive",
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot",
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/cua/dist/node_modules/.pnpm/@statsig_client-core@*/node_modules/@statsig/client-core/src/NetworkConfig.js"
+   ]
+  },
+  "production.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/index.html"
+   ]
+  },
+  "purl.oclc.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/document-search-worker.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f56.js"
+   ]
+  },
+  "rainlily.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "rainn.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "redbarnet.dk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "releases.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "report.cybertip.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "report.iwf.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "sandbox.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/detached-window.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/graphics-prewarmer.html",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/index.html"
+   ]
+  },
+  "schemas.zwobble.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f56.js"
+   ]
+  },
+  "science.nasa.gov": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/263037.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f4ae697.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3c81aa.js"
+   ]
+  },
+  "services.sheerid.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b0b7185.js"
+   ]
+  },
+  "sharp.pixelplumbing.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/sharp/dist/sharp.cjs",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/sharp/dist/sharp.mjs",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/sharp/install/build.js"
+   ]
+  },
+  "sisters-help.ru": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "slack.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*bcd829.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b0552c76.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js"
+   ]
+  },
+  "social-plugins.line.me": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f421fd.js"
+   ]
+  },
+  "staging1pstatic.blob.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/100041.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/108963.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b50075f52.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/113228.*.js"
+   ]
+  },
+  "start.1password.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575876.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/582401.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b61669.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c8f63eb11.js"
+   ]
+  },
+  "start.b5dev.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575876.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/582401.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b61669.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c8f63eb11.js"
+   ]
+  },
+  "start.b5dev.eu": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575876.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/582401.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b61669.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c8f63eb11.js"
+   ]
+  },
+  "statsigapi.net": {
+   "kind": "experiments",
+   "name": "Statsig",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive",
+    "ChatGPT.app/Contents/Resources/Spot.app/Contents/MacOS/ChatGPT Dot"
+   ]
+  },
+  "statsigcdn.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d3ec8027c.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs",
+    "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "status.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js"
+   ]
+  },
+  "stigamot.is": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "stop-it.savethechildren.it": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "stopitnow.be": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "stopitnow.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "stoponline.cz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "storage.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/485418.*.js"
+   ]
+  },
+  "stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b7bf8430b.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/892418.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/97346.*.js"
+   ]
+  },
+  "stuartk.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "support.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e4ef18c25.js"
+   ]
+  },
+  "support.claude.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*aed2551c.js"
+   ]
+  },
+  "support.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e4ef18c25.js",
+    "ChatGPT.app/Contents/Resources/com.openai.codex.manifest/Contents/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "support.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/server/registry/dependencies.js"
+   ]
+  },
+  "t0.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d399853fc.js"
+   ]
+  },
+  "tailscale.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/436173.*.js"
+   ]
+  },
+  "taktuskrefid.is": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "talkingforchange.ca": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "telefonulcopilului.ro": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "teprotejomexico.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "tldrlegal.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/397279.*.js"
+   ]
+  },
+  "trace.playwright.dev": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/vite/traceViewer/index.*.js"
+   ]
+  },
+  "troubled-desire.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "twitter.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f35fa7772.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/928229.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f421fd.js"
+   ]
+  },
+  "updates.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "us.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "wa.me": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*dfce99.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/7838.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f421fd.js"
+   ]
+  },
+  "wcd.gov.in": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "withpersona.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f504111bf.js"
+   ]
+  },
+  "worklouder.cc": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.116111.no": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.147.ch": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.1712.be": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.1800respect.org.au": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.aca.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.anar.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.arpan.org.in": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.awel.be": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.azzurro.it": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.bkb.cz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.bris.se": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.brottsofferjouren.se": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.brynosaurus.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@img/sharp-libvips-darwin-arm64/lib/libvips-cpp.*.dylib"
+   ]
+  },
+  "www.childline.ie": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.childline.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.clickandstop.ch": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.datad0g-browser-agent.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "www.datadoghq-browser-agent.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "www.detfinneshjelp.no": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.dropbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*d54e856.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js"
+   ]
+  },
+  "www.ebanx.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/594687.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b6201f9d.js"
+   ]
+  },
+  "www.eco.de": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.experian.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f421fd.js"
+   ]
+  },
+  "www.ftc.go.kr": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/194398.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a0bd96726.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/313130.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*e3ca2545a.js"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/130718.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f7e788fcd.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c4dccb599.js"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/678476.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*b3fc9a6cf.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/828877.*.js",
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/browser-desktop/scripts/browser-service-core.mjs"
+   ]
+  },
+  "www.hilfe-portal-missbrauch.de": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.ibm.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/849024.*.js"
+   ]
+  },
+  "www.ifpi.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-resources/voice/lib/libgstreamer-*.dylib"
+   ]
+  },
+  "www.incibe.es": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.inhope.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.iwf.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.jambase.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*aa80bd8.js"
+   ]
+  },
+  "www.kindertelefoon.nl": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.linkabezpeci.cz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.linkedin.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/309368.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/928229.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f421fd.js"
+   ]
+  },
+  "www.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/130718.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*c066.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/30707.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/324919.*.js"
+   ]
+  },
+  "www.mll.fi": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.musas.org.mx": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.notion.so": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/636961.*.js"
+   ]
+  },
+  "www.nummergegenkummer.de": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.openai.com": {
+   "kind": "own",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
+   ]
+  },
+  "www.openstreetmap.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/130718.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/324919.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*fba24.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/575770.*.js"
+   ]
+  },
+  "www.opferhilfe-schweiz.ch": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.pathozoom.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@img/sharp-libvips-darwin-arm64/lib/libvips-cpp.*.dylib"
+   ]
+  },
+  "www.paypal.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/794034.*.js"
+   ]
+  },
+  "www.pcre.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-path/rg"
+   ]
+  },
+  "www.pelastakaalapset.fi": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.protectchildren.ca": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.psykiatri-regionh.dk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.raudikrossinn.is": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.reddit.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/309368.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*cd8d0c9b.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ba97fd06.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ef49817ef.js"
+   ]
+  },
+  "www.redirectionprogram.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.retedafne.it": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.riku.fi": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.safetotalk.nz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.samaritans.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/185210.*.js"
+   ]
+  },
+  "www.stopitnow.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.stopitnow.org.au": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.stopitnow.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "www.vips.ecs.soton.ac.uk": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@img/sharp-libvips-darwin-arm64/lib/libvips-cpp.*.dylib"
+   ]
+  },
+  "www.w3ctech.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*f35fa7772.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*ab542048.js"
+   ]
+  },
+  "www.world": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+   ]
+  },
+  "www.xfa.org": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/app.asar/.vite/build/document-search-worker.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/pdf.worker.min.*.mjs"
+   ]
+  },
+  "www.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/168432.*.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a9008156f.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*a71.js",
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/274022.*.js"
+   ]
+  },
+  "www.yubico.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/685675.*.js"
+   ]
+  },
+  "x.com": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/309368.*.js"
+   ]
+  },
+  "youthline.co.nz": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "zsh.sourceforge.net": {
+   "kind": "unknown",
+   "where": [
+    "ChatGPT.app/Contents/Resources/codex-cli/codex-path/rg"
+   ]
+  }
+ },
+ "ignored_hosts": 146,
+ "inner_version": "26.1218.102019",
+ "rules": 1,
+ "service_code": {
+  "Datadog": {
+   "sign": "dd-api-key",
+   "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+  },
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/app-server-host.js"
+  }
+ },
+ "signed_by_team": [
+  "2DC432GLL2"
+ ]
+}

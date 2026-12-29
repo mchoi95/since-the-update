@@ -1,0 +1,185 @@
+{
+ "caught": "I noticed 8 of the 8 changes across Mac and Windows.",
+ "innocent": "I stayed quiet, as I should.",
+ "platforms": [
+  {
+   "findings": [
+    {
+     "attention": 4,
+     "do": "There's no Mac switch for this. If it bothers you, use the app's website in a browser, which can see much less. You can also ask the company for a copy of the data it holds about you.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "networkInterfaces()",
+       "where": "Pocket Notes.app/Contents/Resources/app.asar/device.js"
+      }
+     ],
+     "group": "look",
+     "id": "cap:device-id",
+     "label": "it could do this",
+     "means": "Unlike a sign-in, this can stay the same after you sign out or reinstall. It can be used to recognise you again.",
+     "normal": "Used to prevent fraud, count devices and manage work computers. Common, but companies rarely mention it.",
+     "text": "It could read a number that identifies your exact computer.",
+     "title": "A lasting ID for your computer",
+     "usual": false
+    },
+    {
+     "attention": 2,
+     "do": "You can change your computer's name in System Settings, then General, then About.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "hostname()",
+       "where": "Pocket Notes.app/Contents/Resources/app.asar/device.js"
+      },
+      {
+       "how": "calls",
+       "what": "userInfo().username",
+       "where": "Pocket Notes.app/Contents/Resources/app.asar/device.js"
+      }
+     ],
+     "group": "look",
+     "id": "cap:device-name",
+     "label": "it could do this",
+     "means": "Both often contain your real name.",
+     "normal": "Common, but not needed for the app's basic job.",
+     "text": "It could read your computer's name or the name you log in with.",
+     "title": "Your computer's name and your user name",
+     "usual": false
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "stats.pocketnotes.example",
+       "where": "Pocket Notes.app/Contents/Resources/app.asar/device.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found one new address I haven't seen in this app before. It could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    },
+    {
+     "attention": 1,
+     "do": "There's no Mac switch for this. If it bothers you, use the app's website in a browser, which can see much less.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "totalmem()",
+       "where": "Pocket Notes.app/Contents/Resources/app.asar/device.js"
+      }
+     ],
+     "group": "look",
+     "id": "cap:hardware",
+     "label": "it could do this",
+     "means": "Each detail is harmless. Enough of them together can single out one computer.",
+     "normal": "Common in crash reports and for fixing problems.",
+     "text": "It could note your computer's model, memory, processor or screen size.",
+     "title": "What kind of computer you have",
+     "usual": true
+    }
+   ],
+   "name": "Mac",
+   "score": "I noticed 4 of the 4 things it added."
+  },
+  {
+   "findings": [
+    {
+     "attention": 4,
+     "do": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less. You can also ask the company for a copy of the data it holds about you.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "networkInterfaces()",
+       "where": "resources/app.asar/device.js"
+      }
+     ],
+     "group": "look",
+     "id": "cap:device-id",
+     "label": "it could do this",
+     "means": "Unlike a sign-in, this can stay the same after you sign out or reinstall. It can be used to recognise you again.",
+     "normal": "Used to prevent fraud, count devices and manage work computers. Common, but companies rarely mention it.",
+     "text": "It could read a number that identifies your exact computer.",
+     "title": "A lasting ID for your computer",
+     "usual": false
+    },
+    {
+     "attention": 2,
+     "do": "You can change your computer's name in Settings, then System, then About.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "GetComputerNameW",
+       "where": "resources/notes_helper.dll"
+      },
+      {
+       "how": "calls",
+       "what": "hostname()",
+       "where": "resources/app.asar/device.js"
+      },
+      {
+       "how": "calls",
+       "what": "userInfo().username",
+       "where": "resources/app.asar/device.js"
+      }
+     ],
+     "group": "look",
+     "id": "cap:device-name",
+     "label": "it could do this",
+     "means": "Both often contain your real name.",
+     "normal": "Common, but not needed for the app's basic job.",
+     "text": "It could read your computer's name or the name you log in with.",
+     "title": "Your computer's name and your user name",
+     "usual": false
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "stats.pocketnotes.example",
+       "where": "resources/app.asar/device.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found one new address I haven't seen in this app before. It could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    },
+    {
+     "attention": 1,
+     "do": "There's no Windows switch for this. If it bothers you, use the app's website in a browser, which can see much less.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "totalmem()",
+       "where": "resources/app.asar/device.js"
+      }
+     ],
+     "group": "look",
+     "id": "cap:hardware",
+     "label": "it could do this",
+     "means": "Each detail is harmless. Enough of them together can single out one computer.",
+     "normal": "Common in crash reports and for fixing problems.",
+     "text": "It could note your computer's model, memory, processor or screen size.",
+     "title": "What kind of computer you have",
+     "usual": true
+    }
+   ],
+   "name": "Windows",
+   "score": "I noticed 4 of the 4 things it added."
+  }
+ ]
+}

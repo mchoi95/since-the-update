@@ -1,0 +1,484 @@
+{
+ "capabilities": {
+  "bluetooth": [
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothAlwaysUsageDescription",
+    "where": "Slack/Slack.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothPeripheralUsageDescription",
+    "where": "Slack/Slack.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.bluetooth",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.bluetooth",
+    "where": "Slack/Slack.app/Contents/MacOS/Slack"
+   }
+  ],
+  "camera": [
+   {
+    "how": "declared",
+    "says": "This app requires camera access to make video calls from your Slack workspaces.",
+    "what": "NSCameraUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (GPU).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires camera access to make video calls from your Slack workspaces.",
+    "what": "NSCameraUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (Plugin).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires camera access to make video calls from your Slack workspaces.",
+    "what": "NSCameraUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (Renderer).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires camera access to make video calls from your Slack workspaces.",
+    "what": "NSCameraUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires camera access to make video calls from your Slack workspaces.",
+    "what": "NSCameraUsageDescription",
+    "where": "Slack/Slack.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Slack/Slack.app/Contents/MacOS/Slack"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "folders": [
+   {
+    "how": "declared",
+    "says": "This app saves downloaded files to your Downloads folder.",
+    "what": "NSDownloadsFolderUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (GPU).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app saves downloaded files to your Downloads folder.",
+    "what": "NSDownloadsFolderUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (Plugin).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app saves downloaded files to your Downloads folder.",
+    "what": "NSDownloadsFolderUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (Renderer).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app saves downloaded files to your Downloads folder.",
+    "what": "NSDownloadsFolderUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app saves downloaded files to your Downloads folder.",
+    "what": "NSDownloadsFolderUsageDescription",
+    "where": "Slack/Slack.app/Contents/Info.plist"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "hw.model",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "hw.model",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "getSystemIdleState(",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "getSystemIdleState(",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   }
+  ],
+  "location": [
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.location",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.location",
+    "where": "Slack/Slack.app/Contents/MacOS/Slack"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "declared",
+    "says": "This app requires microphone access to make video calls from your Slack workspaces.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (GPU).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires microphone access to make video calls from your Slack workspaces.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (Plugin).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires microphone access to make video calls from your Slack workspaces.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper (Renderer).app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires microphone access to make video calls from your Slack workspaces.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app requires microphone access to make video calls from your Slack workspaces.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Slack/Slack.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Slack/Slack.app/Contents/MacOS/Slack"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "setLoginItemSettings(",
+    "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "setLoginItemSettings(",
+    "where": "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "system-audio": [
+   {
+    "how": "declared",
+    "says": "This app needs access to audio capture",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "Slack/Slack.app/Contents/Info.plist"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 541415631,
+  "code_files": 1135,
+  "engine_bytes": 511133512,
+  "files": 3366,
+  "programs": 25
+ },
+ "engine": {
+  "Chromium": "146.0.7680.188",
+  "Electron": "41.2.2"
+ },
+ "hidden": {},
+ "hosts": {
+  "a.slack-edge.com": {
+   "kind": "own",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/preload.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/component-preload-entry-point.bundle.js"
+   ]
+  },
+  "app.slack.com": {
+   "kind": "own",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/basic-auth-view.html",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/child-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "b.slack-edge.com": {
+   "kind": "own",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/preload.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/component-preload-entry-point.bundle.js"
+   ]
+  },
+  "chromewebstore.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "clients2.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "istanbul-js.org": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/stream-buffers/coverage/lcov-report/index.html",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/stream-buffers/coverage/lcov-report/lib/constants.js.html",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/stream-buffers/coverage/lcov-report/lib/index.html",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/stream-buffers/coverage/lcov-report/lib/readable_streambuffer.js.html"
+   ]
+  },
+  "juliangruber.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/prebuild-install/node_modules/isarray/component.json",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/node_modules/prebuild-install/node_modules/isarray/component.json"
+   ]
+  },
+  "mapbox-node-pre-gyp-public-testing-bucket.s3.us-east-1.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/@tinyspeck/node-pre-gyp/lib/util/*.js",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/node_modules/@tinyspeck/node-pre-gyp/lib/util/*.js"
+   ]
+  },
+  "slack.com": {
+   "kind": "own",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/preload.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/component-preload-entry-point.bundle.js"
+   ]
+  },
+  "slackb-gov-dev.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb-gov.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb-mil-dev.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb.com": {
+   "kind": "own",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb.mil": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "spellcheck.slack-edge-gov.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/child-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/preload.bundle.js"
+   ]
+  },
+  "spellcheck.slack-edge.com": {
+   "kind": "own",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/child-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/preload.bundle.js"
+   ]
+  },
+  "spellcheck.slack-edge.mil": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/child-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/preload.bundle.js"
+   ]
+  },
+  "update.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "wiki.ecmascript.org": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/node_modules/unorm/lib/unorm.js",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/node_modules/unorm/lib/unorm.js"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs",
+    "Slack/Slack.app/Contents/Resources/app-x64.asar/dist/main.bundle.cjs"
+   ]
+  }
+ },
+ "ignored_hosts": 17,
+ "inner_version": "4.49.89",
+ "rules": 1,
+ "service_code": {
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/basic-auth-view.bundle.js"
+  }
+ },
+ "signed_by_team": [
+  "BQR82RBBHL"
+ ]
+}

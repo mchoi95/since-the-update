@@ -1,0 +1,8 @@
+{
+  "name": "pocket-notes",
+  "productName": "Pocket Notes",
+  "version": "1.0.1",
+  "description": "A tiny place for short notes.",
+  "author": "Pocket Notes Test Co",
+  "main": "main.js"
+}

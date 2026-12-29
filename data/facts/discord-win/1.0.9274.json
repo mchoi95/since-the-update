@@ -1,0 +1,399 @@
+{
+ "capabilities": {
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   }
+  ],
+  "deep-helper": [
+   {
+    "how": "calls",
+    "what": "CreateServiceW",
+    "where": "discord_utils/files/DiscordSystemHelper.exe"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "MachineGuid",
+    "where": "discord_utils/files/discord_utils.node"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "GetComputerNameA",
+    "where": "discord_voice/files/mediapipe.dll"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/files/resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "discord_voice/files/node_modules/@grpc/grpc-js/build/src/service-config.js"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "app/files/updater_bootstrap.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/files/updater.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/files/updater_bootstrap.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "discord_erlpack/files/discord_erlpack.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "discord_spellcheck/files/node_modules/cld/build/Release/cld.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "discord_utils/files/DiscordSystemHelper.exe"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "app/files/resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "app/files/resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "getSystemIdleTime(",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "app/files/updater_bootstrap.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "discord_voice/files/discord_voice.node"
+   },
+   {
+    "how": "calls",
+    "what": "RegisterRawInputDevices",
+    "where": "app/files/updater_bootstrap.exe"
+   },
+   {
+    "how": "calls",
+    "what": "RegisterRawInputDevices",
+    "where": "discord_utils/files/DiscordSystemHelper.exe"
+   },
+   {
+    "how": "calls",
+    "what": "RegisterRawInputDevices",
+    "where": "discord_utils/files/discord_utils.node"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/files/updater_launcher.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "discord_utils/files/discord_utils.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "discord_utils/files/DiscordSystemHelper.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "discord_utils/files/discord_utils.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "discord_utils/files/discord_utils.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "discord_voice/files/discord_voice.node"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "discord_voice/files/discord_voice.node"
+   },
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/files/resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 425857875,
+  "code_files": 1024,
+  "engine_bytes": 361818854,
+  "files": 1545,
+  "programs": 13
+ },
+ "engine": {
+  "Chromium": "152.0.7977.169",
+  "Electron": "44.12.1"
+ },
+ "hidden": {},
+ "hosts": {
+  "*.discord.com": {
+   "kind": "own",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "1111-releases.cloudflareclient.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_utils/files/discord_utils.node"
+   ]
+  },
+  "autogen.sf.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "browser.sentry-cdn.com": {
+   "kind": "unknown",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "cdn.discordapp.com": {
+   "kind": "own",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "ciscobinary.openh264.org": {
+   "kind": "unknown",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "console.aws.amazon.com": {
+   "kind": "unknown",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "d3ogqhtsivkon3.cloudfront.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "daringfireball.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "discord.com": {
+   "kind": "own",
+   "where": [
+    "app/files/updater_launcher.exe",
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/bundle.js",
+    "discord_utils/files/discord_utils.node"
+   ]
+  },
+  "discordapp.com": {
+   "kind": "own",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "family.k-id.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "npms.io": {
+   "kind": "unknown",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "o447951.ingest.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "o64374.ingest.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js",
+    "discord_utils/files/index.js"
+   ]
+  },
+  "privateca-content-6842b712-0000-2827-b4c5-f4f5e80ab2b8.storage.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_utils/files/DiscordSystemHelper.exe"
+   ]
+  },
+  "privateca-content-6849c189-0000-2cdb-80d0-14223bb2d04a.storage.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_utils/files/DiscordSystemHelper.exe"
+   ]
+  },
+  "qt-project.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "rastergrid.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_voice/files/mediapipe.dll"
+   ]
+  },
+  "updates.discord.com": {
+   "kind": "own",
+   "where": [
+    "app/files/updater_bootstrap.exe",
+    "app/files/resources/app.asar/bundle.js"
+   ]
+  },
+  "vitals.vercel-insights.com": {
+   "kind": "unknown",
+   "where": [
+    "app/files/resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "www.graphviz.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "www.mcternan.me.uk": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "www.riverbankcomputing.co.uk": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "www.tensorflow.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_voice/files/mediapipe.dll"
+   ]
+  },
+  "www.world": {
+   "kind": "unknown",
+   "where": [
+    "app/files/updater.node",
+    "app/files/updater_bootstrap.exe"
+   ]
+  },
+  "xapian.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  }
+ },
+ "ignored_hosts": 32,
+ "inner_version": null,
+ "rules": 1,
+ "service_code": {
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "app/files/resources/app.asar/bundle.js"
+  }
+ },
+ "signed_by_team": []
+}

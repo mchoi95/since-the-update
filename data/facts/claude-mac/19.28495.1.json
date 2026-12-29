@@ -1,0 +1,2375 @@
+{
+ "capabilities": {
+  "automation": [
+   {
+    "how": "declared",
+    "says": "Claude needs this so commands you run in Claude can control other apps.",
+    "what": "NSAppleEventsUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "Claude.app/Contents/MacOS/Claude"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/node-pty/build/Release/spawn-helper"
+   }
+  ],
+  "bluetooth": [
+   {
+    "how": "declared",
+    "says": "Claude uses Bluetooth to connect to hardware accessories.",
+    "what": "NSBluetoothAlwaysUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothPeripheralUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.bluetooth",
+    "where": "Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.bluetooth",
+    "where": "Claude.app/Contents/MacOS/Claude"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.bluetooth",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/node-pty/build/Release/spawn-helper"
+   }
+  ],
+  "browser-data": [
+   {
+    "how": "calls",
+    "what": "Library/Application Support/Google/Chrome",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "cookies.sqlite",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   }
+  ],
+  "camera": [
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/call.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-call.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1aff7651-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c5b81a98c-*.js"
+   },
+   {
+    "how": "declared",
+    "says": "Claude needs your camera for content that you allow to use it.",
+    "what": "NSCameraUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Claude.app/Contents/MacOS/Claude"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/node-pty/build/Release/spawn-helper"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-broker.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c33aef3f6-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/frame-shell-broker-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c49d37e5f-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbd02b8f2-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc4b9f569-*.js"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "Claude.app/Contents/Helpers/app-cu-helper"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "Claude.app/Contents/Helpers/app-cu-helper"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPost",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPostToPid",
+    "where": "Claude.app/Contents/Helpers/app-cu-helper"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "IOPlatformSerialNumber",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.dylib"
+   },
+   {
+    "how": "calls",
+    "what": "IOPlatformUUID",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "networkInterfaces()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "networkInterfaces)()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js"
+   },
+   {
+    "how": "calls",
+    "what": "networkInterfaces)()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "system_profiler SPHardwareDataType",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "Claude.app/Contents/Helpers/Claude iOS Sim.app/Contents/MacOS/claude-ios-sim"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "hostname)()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "process.env.COMPUTERNAME",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "process.env.COMPUTERNAME",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "process.env.LOGNAME",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo().username",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo().username",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo)().username",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/file-index-worker/sdk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo)().username",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   }
+  ],
+  "folders": [
+   {
+    "how": "declared",
+    "says": "Claude needs access to work with files on your Desktop.",
+    "what": "NSDesktopFolderUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Claude stores your scheduled tasks, live artifacts and other files here.",
+    "what": "NSDocumentsFolderUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Claude needs access to work with files in your Downloads folder.",
+    "what": "NSDownloadsFolderUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem)()",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "CGEventSourceSecondsSinceLastEventType",
+    "where": "Claude.app/Contents/Helpers/app-cu-helper"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventSourceSecondsSinceLastEventType",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventSourceSecondsSinceLastEventType",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   },
+   {
+    "how": "calls",
+    "what": "getSystemIdleState(",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   }
+  ],
+  "local-network": [
+   {
+    "how": "declared",
+    "says": "Claude needs access to your local network to reach development servers and other local devices.",
+    "what": "NSLocalNetworkUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   }
+  ],
+  "location": [
+   {
+    "how": "declared",
+    "says": "Claude needs your location for content that you allow to use it.",
+    "what": "NSLocationUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.location",
+    "where": "Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.location",
+    "where": "Claude.app/Contents/MacOS/Claude"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.location",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/node-pty/build/Release/spawn-helper"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "calls",
+    "what": "askForMediaAccess(\"microphone",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c6cf8f08a-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc5854ab2-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccc68ce7f-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-19-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-21-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video:e.camera?e.screen||a.face===!0?Aj:cN:!1,",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1aff7651-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video:e.camera?e.screen||a.face===!0?_:v:!1,au",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/chunk-*.js"
+   },
+   {
+    "how": "declared",
+    "says": "Claude needs your microphone for dictation and for content that you allow to use it.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Claude.app/Contents/MacOS/Claude"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Claude.app/Contents/Helpers/app-cu-helper"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   }
+  ],
+  "photos": [
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.photos-library",
+    "where": "Claude.app/Contents/Frameworks/Claude Helper.app/Contents/MacOS/Claude Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.photos-library",
+    "where": "Claude.app/Contents/MacOS/Claude"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.photos-library",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/node-pty/build/Release/spawn-helper"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "SCScreenshotManager",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/computer_use.node"
+   },
+   {
+    "how": "calls",
+    "what": "SCScreenshotManager",
+    "where": "Claude.app/Contents/Resources/app.asar/node_modules/@ant/claude-swift/build/Release/swift_addon.node"
+   },
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/call.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/chunk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-call.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1aff7651-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c5b81a98c-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-18-*.js"
+   }
+  ],
+  "speech": [
+   {
+    "how": "declared",
+    "says": "Claude needs access to speech recognition for voice dictation.",
+    "what": "NSSpeechRecognitionUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "setLoginItemSettings(",
+    "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   }
+  ],
+  "system-audio": [
+   {
+    "how": "calls",
+    "what": "AudioHardwareCreateProcessTap",
+    "where": "Claude.app/Contents/Helpers/Claude iOS Sim.app/Contents/MacOS/claude-ios-sim"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to audio capture",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "Claude.app/Contents/Info.plist"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 1158848458,
+  "code_files": 8021,
+  "engine_bytes": 578384553,
+  "files": 10775,
+  "programs": 25,
+  "speed_copies": 1516
+ },
+ "engine": {
+  "Chromium": "156.0.8078.129",
+  "Electron": "45.7.0"
+ },
+ "hidden": {
+  "unreadable-file:Claude.app/Contents/Resources/app.asar/resources/umber-finch.bin": {
+   "kind": "unreadable-file",
+   "size": 52777,
+   "what": "a file I can't read",
+   "where": "Claude.app/Contents/Resources/app.asar/resources/umber-finch.bin"
+  }
+ },
+ "hosts": {
+  "*.frame.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/index-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-21-*.js"
+   ]
+  },
+  "*.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "*.livepreview.claude.app": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c58115fda-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c984f3ac9-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd50800c7-*.js"
+   ]
+  },
+  "*.services.ai.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "academy.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc2c30812-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd2f1914c-*.js"
+   ]
+  },
+  "account.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbbbe68ed-*.js"
+   ]
+  },
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c06c091e3-*.js"
+   ]
+  },
+  "admin.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "admin.teams.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "adobe-creativity.adobe.io": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js"
+   ]
+  },
+  "agentexchange.salesforce.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1e06c6b1-*.js"
+   ]
+  },
+  "alphafold.ebi.ac.uk": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c632c9594-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca2735e06-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd1903192-*.js"
+   ]
+  },
+  "anthropic.enterprise.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "anthropic.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "anthropic.turbovote.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf61de465-*.js"
+   ]
+  },
+  "api.addins.store.office.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-19-*.js"
+   ]
+  },
+  "api.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c819de743-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c85813325-*.js"
+   ]
+  },
+  "api.box.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json"
+   ]
+  },
+  "api.githubcopilot.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/github-mcp/github-mcp-server"
+   ]
+  },
+  "api.healthex.io": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "api.linear.app": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c22de6e23-*.js"
+   ]
+  },
+  "api.platform.athenahealth.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "api.salesforce.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c68689876-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cabd80162-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-19-*.js"
+   ]
+  },
+  "api.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "api.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "app.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/b708b76cfda53e9fbe980fbffc0bff094eca47830806b0e3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce848085d-*.js"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c33bc04bb-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c49d37e5f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c8e6e4da2-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbbbe68ed-*.js"
+   ]
+  },
+  "assets-proxy.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-18-*.js"
+   ]
+  },
+  "assets.claude.ai": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-embed.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1a23b93f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1bda80f2-*.js"
+   ]
+  },
+  "assets.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "auth.example.tunnel.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce99eb202-*.js"
+   ]
+  },
+  "aws.amazon.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd30666f2-*.js"
+   ]
+  },
+  "bad-bunny.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cde45d9eb-*.js"
+   ]
+  },
+  "base-ui.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/renderer/about_window/assets/CdsPortal-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/renderer/buddy_window/assets/labels-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/renderer/config_template_window/assets/labels-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/renderer/find_in_page/assets/CdsPortal-*.js"
+   ]
+  },
+  "bedrock-mantle.us-east-1.api.aws": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/en-US.json"
+   ]
+  },
+  "bigquery.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "bridge.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "browser-intake-datadoghq.com": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c98ac6b4b-*.js"
+   ]
+  },
+  "browser-intake-datadoghq.eu": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c98ac6b4b-*.js"
+   ]
+  },
+  "browser-intake-us3-datadoghq.com": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c98ac6b4b-*.js"
+   ]
+  },
+  "browser-intake-us5-datadoghq.com": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/engine.worker-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/rumEncoder.worker-CSCTSSCN.js"
+   ]
+  },
+  "c2pa.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/caf58d710-*.js"
+   ]
+  },
+  "calendar.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/b708b76cfda53e9fbe980fbffc0bff094eca47830806b0e3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c60636ac6-*.js"
+   ]
+  },
+  "calendarmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbe067dc6-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-31-*.js"
+   ]
+  },
+  "cdn.loom.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js"
+   ]
+  },
+  "cdn.plot.ly": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js"
+   ]
+  },
+  "cdnjs.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1bda80f2-*.js"
+   ]
+  },
+  "cellxgene.cziscience.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "chevrotain.io": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3526461d-*.js"
+   ]
+  },
+  "chromewebstore.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/transcript-search-worker/transcriptSearchWorker.js"
+   ]
+  },
+  "clau.de": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c8c298622-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c9543da06-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca9254d05-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccf952bf8-*.js"
+   ]
+  },
+  "claude.ai": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/aboutWindow.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/buddy.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/configTemplateWindow.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/designWindow.js"
+   ]
+  },
+  "claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/file-index-worker/sdk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-chrome.js"
+   ]
+  },
+  "claude.dev": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc2c30812-*.js"
+   ]
+  },
+  "claude.fedstart.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cba10fde5-*.js"
+   ]
+  },
+  "claude.findahelpline.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-chrome.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c6bfcc83f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbad08a86-*.js"
+   ]
+  },
+  "claude.site": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "clients2.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "clinicalgenome.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "clinicaltrials.gov": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "code.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/file-index-worker/sdk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js"
+   ]
+  },
+  "cognitiveservices.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "config.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c71860c77-*.js"
+   ]
+  },
+  "console.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "cr-buildbucket.appspot.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "d-1234567890.awsapps.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/en-US.json"
+   ]
+  },
+  "developer.android.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c49d37e5f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cea44e8a9-*.js"
+   ]
+  },
+  "developers.asana.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "developers.hubspot.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "developers.notion.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "dl.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c49d37e5f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c838bdaf7-*.js"
+   ]
+  },
+  "docs.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc20c35ef-*.js"
+   ]
+  },
+  "docs.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c23f22bfb-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce28369f9-*.js"
+   ]
+  },
+  "docsmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbe067dc6-*.js"
+   ]
+  },
+  "downloads.claude.ai": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cb63ed069-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cba10fde5-*.js"
+   ]
+  },
+  "drive.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/editor.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/read-worker.js"
+   ]
+  },
+  "drivemcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc6012a80-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "engelschall.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca30e9e0c-*.js"
+   ]
+  },
+  "enterpriseregistration.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.dylib"
+   ]
+  },
+  "esm.sh": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1bda80f2-*.js"
+   ]
+  },
+  "evilmartians.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "fcmregistrations.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c50152c30-*.js"
+   ]
+  },
+  "firebaseinstallations.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c50152c30-*.js"
+   ]
+  },
+  "firestore.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "fonts.frame.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/design/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/design/artifact-type/capture.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/design/index.html"
+   ]
+  },
+  "fonts.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/_page_draft.*.js"
+   ]
+  },
+  "fonts.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/design/artifact-type/app.js"
+   ]
+  },
+  "gcal.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "gdrive.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "gdrive.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "geneontology.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "git-scm.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3e34355f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c87a1fcb3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc1c2f3a2-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce12b3e72-*.js"
+   ]
+  },
+  "gmail.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf009fc58-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "gmailmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbe067dc6-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf009fc58-*.js"
+   ]
+  },
+  "gnomad.broadinstitute.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "goodstack.io": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c73dc699a-*.js"
+   ]
+  },
+  "graph.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cdd6fc526-*.js"
+   ]
+  },
+  "hcls.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc87dc697-*.js"
+   ]
+  },
+  "help.gong.io": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "help.goodstack.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c9f21e573-*.js"
+   ]
+  },
+  "huggingface.co": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "i.vimeocdn.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js"
+   ]
+  },
+  "i.ytimg.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js"
+   ]
+  },
+  "iam.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c2a4af174-*.js"
+   ]
+  },
+  "iamcredentials.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "info.arxiv.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "insiders.vscode.dev": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/github-mcp/github-mcp-server"
+   ]
+  },
+  "instagram.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cded40f2a-*.js"
+   ]
+  },
+  "jaspar.elixir.no": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "jimmy.warting.se": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "js.hcaptcha.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf926b3e2-*.js"
+   ]
+  },
+  "js.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c6ff214e9-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd0af9046-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce8acc63b-*.js"
+   ]
+  },
+  "langium.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3526461d-*.js"
+   ]
+  },
+  "lh3.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3a79b8bc-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh3.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh4.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh5.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh6.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "linear.app": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c22de6e23-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "login.chinacloudapi.cn": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "login.microsoftonline.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js"
+   ]
+  },
+  "login.microsoftonline.de": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "login.microsoftonline.us": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js"
+   ]
+  },
+  "login.windows-ppe.net": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "m.stripe.network": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd0af9046-*.js"
+   ]
+  },
+  "mail.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/b708b76cfda53e9fbe980fbffc0bff094eca47830806b0e3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c60636ac6-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js"
+   ]
+  },
+  "maps.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "maps.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cff9e0245-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "maps.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "mapsresources-pa.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "marketplace.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-19-*.js"
+   ]
+  },
+  "marketplace.visualstudio.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c8058dd20-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca77f5ca9-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd50800c7-*.js"
+   ]
+  },
+  "mcp-proxy.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "mcp-server-gcal-586545259222.us-central1.run.app": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "mcp-server-gdrive-532483229523.us-central1.run.app": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "mcp-server-gmail-110131437935.us-central1.run.app": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "mcp.asana.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.atlassian.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.box.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.dropbox.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js"
+   ]
+  },
+  "mcp.figma.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c021db6d8-*.js"
+   ]
+  },
+  "mcp.intercom.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.linear.app": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.notion.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c54fcf96d-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c7302d553-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-3-*.js"
+   ]
+  },
+  "mcp.strava.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "microsoft365.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "my-vault.vault.azure.net": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c819de743-*.js"
+   ]
+  },
+  "my.1password.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "newassets.hcaptcha.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c0f027d48-*.js"
+   ]
+  },
+  "o1158394.ingest.us.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.pre.js"
+   ]
+  },
+  "oauth2.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/en-US.json"
+   ]
+  },
+  "oidc.us-east-1.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "open.fda.gov": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "openalex.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "openoffice.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "outlook.office.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/b708b76cfda53e9fbe980fbffc0bff094eca47830806b0e3-*.js"
+   ]
+  },
+  "pages.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "pheweb.jp": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "pivot.claude.ai": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json"
+   ]
+  },
+  "places.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "platform-docs.opentargets.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "platform.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c20ec04b0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c25ac429f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c48d6d7a9-*.js"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbbbe68ed-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "player.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/read-worker.js"
+   ]
+  },
+  "plugins.jetbrains.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca77f5ca9-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd50800c7-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cdfc86646-*.js"
+   ]
+  },
+  "portal.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c23e95a45-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cb1e253a0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "preview.claude.ai": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/aboutWindow.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/buddy.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/configTemplateWindow.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/designWindow.js"
+   ]
+  },
+  "preview.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/aboutWindow.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/buddy.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/configTemplateWindow.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/designWindow.js"
+   ]
+  },
+  "privacy.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-chrome.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c90fcde4d-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cd7edfe55-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cfb32df74-*.js"
+   ]
+  },
+  "privacy.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c5a517999-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c8b630735-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc011544b-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc5f29bb3-*.js"
+   ]
+  },
+  "pubmed.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc87dc697-*.js"
+   ]
+  },
+  "purl.oclc.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/workbookPage.worker-*.js"
+   ]
+  },
+  "reactome.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "region-aiplatform-endpoint_id.p.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/en-US.json"
+   ]
+  },
+  "repl.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "resource.services.ai.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/en-US.json"
+   ]
+  },
+  "ror.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "scicrunch.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "services.functionhealth.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "sheetsmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbe067dc6-*.js"
+   ]
+  },
+  "slack.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1128a44c-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c99754eb3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca77f5ca9-*.js"
+   ]
+  },
+  "slidesmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbe067dc6-*.js"
+   ]
+  },
+  "status.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c632c9594-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc2c30812-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-27-*.js"
+   ]
+  },
+  "status.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c221f58f5-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c87a1fcb3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c90fcde4d-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce7ba0094-*.js"
+   ]
+  },
+  "storage.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-chrome.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbadf45a4-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-frame-*.js"
+   ]
+  },
+  "string-db.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c6ff214e9-*.js"
+   ]
+  },
+  "sts.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c2a4af174-*.js"
+   ]
+  },
+  "stuartk.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/export.js"
+   ]
+  },
+  "support.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c07b8cbf3-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3ca8722f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c48cfbaea-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c4cedde1a-*.js"
+   ]
+  },
+  "support.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c48cfbaea-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cbbbe68ed-*.js"
+   ]
+  },
+  "support.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-chrome.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-deferred.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c011e4162-*.js"
+   ]
+  },
+  "support.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c48cfbaea-*.js"
+   ]
+  },
+  "support.pagerduty.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "t0.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce6bfdeea-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "tldrlegal.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ca30e9e0c-*.js"
+   ]
+  },
+  "trust.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc2c30812-*.js"
+   ]
+  },
+  "unavatar.io": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce78157a2-*.js"
+   ]
+  },
+  "unibind.uio.no": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "update.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js"
+   ]
+  },
+  "vercel.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "viewer.example": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js"
+   ]
+  },
+  "vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js"
+   ]
+  },
+  "vpce-0123-abcd.bedrock-runtime.us-east-1.vpce.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/de-DE.json",
+    "Claude.app/Contents/Resources/ion-dist.asar/i18n/en-US.json"
+   ]
+  },
+  "widget.intercom.io": {
+   "kind": "support",
+   "name": "Intercom",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-3-*.js"
+   ]
+  },
+  "wiki.docking.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "workspace.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccf952bf8-*.js"
+   ]
+  },
+  "www.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c147e6f61-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3ca8722f-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c3f14b604-*.js"
+   ]
+  },
+  "www.antibodyregistry.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.bindingdb.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.biorxiv.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.claude.ai": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js"
+   ]
+  },
+  "www.claude.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c5f8d66e0-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccf952bf8-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce853b2fa-*.js"
+   ]
+  },
+  "www.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c96e4eeef-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-0-*.js"
+   ]
+  },
+  "www.crossref.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.ebi.ac.uk": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.ensembl.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.fda.gov": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.finngen.fi": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.ftc.go.kr": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cf6507c5a-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/index.html"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/shell/frame-shell-chrome.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1dcad2f9-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c60636ac6-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c730f5b27-*.js"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-*.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c04850347-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "www.grants.gov": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c82b155ed-*.js"
+   ]
+  },
+  "www.gtexportal.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.linkedin.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cded40f2a-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/index.html"
+   ]
+  },
+  "www.loom.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/read-worker.js"
+   ]
+  },
+  "www.medrxiv.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.mygene.info": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.ncbi.nlm.nih.gov": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.proteinatlas.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.rcsb.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.rhea-db.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.salesforce.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c1e06c6b1-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "www.stopitnow.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ccaadc91e-*.js"
+   ]
+  },
+  "www.threads.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cded40f2a-*.js"
+   ]
+  },
+  "www.uniprot.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c70c80c2d-*.js"
+   ]
+  },
+  "www.w3ctech.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "www.webmproject.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/design/artifact-type/video.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/video.js"
+   ]
+  },
+  "www.xfa.org": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/pdf.worker.mjs"
+   ]
+  },
+  "www.youtube-nocookie.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "Claude.app/Contents/Resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js"
+   ]
+  },
+  "www.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "Claude.app/Contents/Resources/app.asar/resources/frame/types/slides/artifact-type/read-worker.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cded40f2a-*.js"
+   ]
+  },
+  "x.com": {
+   "kind": "unknown",
+   "where": [
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/cded40f2a-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/ce78157a2-*.js",
+    "Claude.app/Contents/Resources/ion-dist.asar/index.html"
+   ]
+  }
+ },
+ "ignored_hosts": 139,
+ "inner_version": "19.28495.1",
+ "rules": 1,
+ "service_code": {
+  "Datadog": {
+   "sign": "dd-api-key",
+   "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/vendor-datadog-*.js"
+  },
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "Claude.app/Contents/Resources/app.asar/.vite/build/aboutWindow.js"
+  }
+ },
+ "signed_by_team": [
+  "Q6L2SF6YDW"
+ ]
+}

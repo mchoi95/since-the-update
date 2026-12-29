@@ -1,0 +1,57 @@
+{
+ "key": "chatgpt-mac",
+ "releases": [
+  {
+   "facts": "facts/chatgpt-mac/26.1215.61830.json",
+   "fetched": [
+    "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.61830.zip"
+   ],
+   "modified": "Mon, 21 Dec 2026 13:29:40 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:39Z",
+   "sha256": "84d8e11a6dace2518e60f03845df37f9f998aaef3629c532264940330c425142",
+   "size": 746241968,
+   "slug": "26.1215.61830",
+   "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1215.61830.zip",
+   "version": "26.1215.61830"
+  },
+  {
+   "compared_to": "26.1215.61830",
+   "facts": "facts/chatgpt-mac/26.1218.102019.json",
+   "fetched": [
+    "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.102019.zip"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Nothing you need to do today. If it bothers you, ask the company what it's for. I'll keep watching this file.",
+     "evidence": [
+      {
+       "how": "hidden",
+       "size": 1271402,
+       "what": "a file I can't read",
+       "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/Snow.*.orbitupgrade"
+      }
+     ],
+     "group": "hidden",
+     "id": "hidden:unreadable-file",
+     "label": "I can't tell",
+     "means": "I can only tell you it's there. Hidden doesn't mean harmful.",
+     "normal": "Often innocent. Companies scramble files to protect their work, to stop cheating, or just to save space.",
+     "text": "Its contents look compressed or scrambled, so I can't say what it's for.",
+     "title": "A new file I can't read",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Mon, 28 Dec 2026 16:18:03 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:39Z",
+   "sha256": "83c14e62bf4930b4bdc5b4c9898b6d4db389dbd9c1c976a88b4837afef9372cd",
+   "size": 746945049,
+   "slug": "26.1218.102019",
+   "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.102019.zip",
+   "version": "26.1218.102019"
+  }
+ ]
+}

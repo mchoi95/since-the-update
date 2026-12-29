@@ -1,0 +1,2769 @@
+{
+ "capabilities": {
+  "camera": [
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio:!1,video",
+    "where": "app/resources/webview.asar/webview/assets/async/*d90b4d8cf.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio:t,video",
+    "where": "app/resources/webview.asar/webview/assets/async/681077.*.js"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "app/resources/codex.exe"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/webview.asar/webview/assets/async/*a97982.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/webview.asar/webview/assets/async/*e40165069.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/app.asar/.vite/build/*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/*a210388c6.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/*a58d52e70.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/*ddb3dc496.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/*e60ac560.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/*fa557d09.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/421316.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/webview.asar/webview/assets/async/947616.*.js"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "isTrustedAccessibilityClient(",
+    "where": "app/resources/app.asar/.vite/build/*.js"
+   }
+  ],
+  "deep-helper": [
+   {
+    "how": "declared",
+    "what": "localSystemServices",
+    "where": "AppxManifest.xml"
+   },
+   {
+    "how": "declared",
+    "what": "packagedServices",
+    "where": "AppxManifest.xml"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemFirmwareTable",
+    "where": "app/resources/native/windows-account.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetVolumeInformationW",
+    "where": "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetVolumeInformationW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetVolumeInformationW",
+    "where": "app/resources/native/windows-account.node"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "app/ChatGPT.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "app/resources/codex-code-mode-host.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "app/resources/codex-windows-sandbox-service.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "app/resources/codex-windows-sandbox-setup.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "app/resources/codex.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "app/resources/rg.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameExW",
+    "where": "app/resources/codex.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "app/resources/codex.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/resources/app.asar/.vite/build/app-server-host.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/resources/app.asar/.vite/build/worker.js"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "app/ChatGPT.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "app/chrome_proxy.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "app/chrome_pwa_launcher.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "app/dbghelp.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/ChatGPT.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/chrome_proxy.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/chrome_pwa_launcher.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/dbgcore.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/dbghelp.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "app/ChatGPT.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "app/chrome_proxy.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "app/chrome_pwa_launcher.exe"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "getSystemIdleTime(",
+    "where": "app/resources/app.asar/.vite/build/*.js"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "app/resources/native/windows-account.node"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "app/resources/native/windows-account.node"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "calls",
+    "what": "askForMediaAccess(\"microphone",
+    "where": "app/resources/app.asar/.vite/build/*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/webview.asar/webview/assets/async/*be22a1a20.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/webview.asar/webview/assets/async/*d90b4d8cf.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/webview.asar/webview/assets/async/*e7244101.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/webview.asar/webview/assets/async/463330.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/webview.asar/webview/assets/async/681077.*.js"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/codex.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/cua_node/bin/node_repl.exe"
+   },
+   {
+    "how": "calls",
+    "what": "Get-Process",
+    "where": "app/resources/app.asar/.vite/build/*.js"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "app/resources/codex.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/resources/webview.asar/webview/assets/async/*af.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/resources/webview.asar/webview/assets/async/713771.*.js"
+   },
+   {
+    "how": "declared",
+    "what": "graphicsCaptureProgrammatic",
+    "where": "AppxManifest.xml"
+   },
+   {
+    "how": "declared",
+    "what": "graphicsCaptureWithoutBorder",
+    "where": "AppxManifest.xml"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "declared",
+    "what": "windows.startupTask",
+    "where": "AppxManifest.xml"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 1804682137,
+  "code_files": 11205,
+  "engine_bytes": 564886623,
+  "files": 19189,
+  "programs": 43
+ },
+ "engine": {},
+ "hidden": {
+  "unreadable-file:app/resources/webview.asar/webview/assets/orbit-character-0c00b3b7469cd4fd/runtime/orbit-characters.data": {
+   "kind": "unreadable-file",
+   "size": 1826737,
+   "what": "a file I can't read",
+   "where": "app/resources/webview.asar/webview/assets/orbit-character-0c00b3b7469cd4fd/runtime/orbit-characters.data"
+  }
+ },
+ "hosts": {
+  "116111.pl": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "ab.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex-code-mode-host.exe",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex-windows-sandbox-setup.exe"
+   ]
+  },
+  "account.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a84.js"
+   ]
+  },
+  "account.box.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b0f150e.js"
+   ]
+  },
+  "account.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c066.js",
+    "app/resources/webview.asar/webview/assets/async/*cccfaab2c.js"
+   ]
+  },
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b0f150e.js"
+   ]
+  },
+  "admin.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*f63af5ce0.js",
+    "app/resources/webview.asar/webview/assets/async/*ce9ff6.js",
+    "app/resources/webview.asar/webview/assets/async/287309.*.js",
+    "app/resources/webview.asar/webview/assets/async/*e02972a1.js"
+   ]
+  },
+  "admin.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*f63af5ce0.js",
+    "app/resources/webview.asar/webview/assets/async/*ce9ff6.js",
+    "app/resources/webview.asar/webview/assets/async/287309.*.js",
+    "app/resources/webview.asar/webview/assets/async/*e02972a1.js"
+   ]
+  },
+  "admin.shopify.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/664736.*.js"
+   ]
+  },
+  "ads-manager-shopify.gateway.unified-0s.internal.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/368455.*.js",
+    "app/resources/webview.asar/webview/assets/async/72796.*.js"
+   ]
+  },
+  "ads.openai-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ecf47f1.js",
+    "app/resources/webview.asar/webview/assets/async/664736.*.js"
+   ]
+  },
+  "ads.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ecf47f1.js",
+    "app/resources/webview.asar/webview/assets/async/*c7b5510.js",
+    "app/resources/webview.asar/webview/assets/async/*c1ab5c.js",
+    "app/resources/webview.asar/webview/assets/async/664736.*.js"
+   ]
+  },
+  "ae.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "agent-plugins.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*c4b8b5c44.js"
+   ]
+  },
+  "agent.robinhood.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "aiplatform.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "api.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/558367.*.js"
+   ]
+  },
+  "api.githubcopilot.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "api.linear.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/134952.*.js",
+    "app/resources/webview.asar/webview/assets/async/*be22a1a20.js"
+   ]
+  },
+  "api.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c066.js",
+    "app/resources/webview.asar/webview/assets/async/317201.*.js",
+    "app/resources/webview.asar/webview/assets/async/434739.*.js",
+    "app/resources/webview.asar/webview/assets/async/*b17a8595b.js"
+   ]
+  },
+  "api.oaistatsig.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/245081.*.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs",
+    "app/resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/app-server-host.js",
+    "app/resources/app.asar/.vite/build/chat-search-worker.js",
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js"
+   ]
+  },
+  "api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "api.openenai.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe"
+   ]
+  },
+  "api.segment.io": {
+   "kind": "measure",
+   "name": "Segment",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a098c4a.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs",
+    "app/resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "api.statsigcdn.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40oai/cua/dist/node_modules/.pnpm/%40statsig_client-core%*/node_modules/%40statsig/client-core/src/NetworkConfig.js",
+    "app/resources/cua_node/bin/node_modules/%40statsig/client-core/src/NetworkConfig.js"
+   ]
+  },
+  "api.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html",
+    "app/resources/webview.asar/webview/index.html"
+   ]
+  },
+  "api.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/678476.*.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs",
+    "app/resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "app.box.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/245081.*.js",
+    "app/resources/webview.asar/webview/assets/async/*be22a1a20.js",
+    "app/resources/webview.asar/webview/assets/async/*e92c5e0.js"
+   ]
+  },
+  "app.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b8329aa6.js",
+    "app/resources/webview.asar/webview/assets/async/*b65.js",
+    "app/resources/webview.asar/webview/assets/async/134952.*.js",
+    "app/resources/webview.asar/webview/assets/async/148392.*.js"
+   ]
+  },
+  "app.wiz.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/593782.*.js"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/461991.*.js",
+    "app/resources/webview.asar/webview/assets/async/*d1e3b75.js",
+    "app/resources/webview.asar/webview/assets/async/*efc94394a.js",
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "apps.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c066.js",
+    "app/resources/webview.asar/webview/assets/async/*fba24.js",
+    "app/resources/webview.asar/webview/assets/async/*dc9baf.js",
+    "app/resources/webview.asar/webview/assets/async/*cccfaab2c.js"
+   ]
+  },
+  "apps.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/937328.*.js"
+   ]
+  },
+  "auth-cdn.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*bcc3.js"
+   ]
+  },
+  "auth.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe"
+   ]
+  },
+  "auth.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe"
+   ]
+  },
+  "babel.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright/lib/transform/babelBundleImpl.js"
+   ]
+  },
+  "barnaheill.is": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "bedrock-mantle.*.api.aws": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c505144e.js",
+    "app/resources/webview.asar/webview/assets/async/5380.*.js",
+    "app/resources/webview.asar/webview/assets/async/*ced848258.js"
+   ]
+  },
+  "bedrock-runtime.*.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c505144e.js",
+    "app/resources/webview.asar/webview/assets/async/5380.*.js",
+    "app/resources/webview.asar/webview/assets/async/*ced848258.js"
+   ]
+  },
+  "bornetelefonen.dk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "canary.withpersona.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b8b3f9ab0.js"
+   ]
+  },
+  "cdn.auth0.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c1e78b372.js",
+    "app/resources/webview.asar/webview/assets/async/28354.*.js",
+    "app/resources/webview.asar/webview/assets/async/37202.*.js",
+    "app/resources/webview.asar/webview/assets/async/446015.*.js"
+   ]
+  },
+  "cdn.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/245081.*.js"
+   ]
+  },
+  "cdn.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*eb65bfd.js",
+    "app/resources/webview.asar/webview/assets/async/*cd4cea.js",
+    "app/resources/webview.asar/webview/assets/async/*e95bec045.js",
+    "app/resources/webview.asar/webview/assets/async/*a0831.js"
+   ]
+  },
+  "cdn.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/197160.*.js",
+    "app/resources/webview.asar/webview/assets/async/*be9082.js",
+    "app/resources/webview.asar/webview/assets/async/502862.*.js",
+    "app/resources/webview.asar/webview/assets/async/*e4de1.js"
+   ]
+  },
+  "cdn.platform.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b7eb276f.js",
+    "app/resources/webview.asar/webview/assets/async/458841.*.js",
+    "app/resources/webview.asar/webview/assets/async/558367.*.js",
+    "app/resources/webview.asar/webview/assets/async/584602.*.js"
+   ]
+  },
+  "cdn.playwright.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/server/registry/index.js"
+   ]
+  },
+  "cdn.segment.com": {
+   "kind": "measure",
+   "name": "Segment",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a098c4a.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs",
+    "app/resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "cdn.skypack.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*d778836b8.js"
+   ]
+  },
+  "cdnjs.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/334777.*.js",
+    "app/resources/webview.asar/webview/assets/async/*aa8b94fb3.js",
+    "app/resources/webview.asar/webview/assets/async/*af6ee1c.js"
+   ]
+  },
+  "centrumseksueelgeweld.nl": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "chat.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/app.asar/.vite/build/worker.js",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe"
+   ]
+  },
+  "chatgpt-openai.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe"
+   ]
+  },
+  "chatgpt-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/app-server-host.js",
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js",
+    "app/resources/codex-windows-sandbox-service.exe"
+   ]
+  },
+  "chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/app-server-host.js",
+    "app/resources/app.asar/.vite/build/chat-search-worker.js",
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js"
+   ]
+  },
+  "checkoutshopper-live.adyen.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "checkoutshopper-test.adyen.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "chevrotain.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b828545a7.js"
+   ]
+  },
+  "childfocus.be": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "childhelphotline.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "childhelpline.ru": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "childhelplineinternational.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "chocolatey.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/install_tools.bat"
+   ]
+  },
+  "chromewebstore.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/app-server-host.js",
+    "app/resources/app.asar/.vite/build/chat-search-worker.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js",
+    "app/resources/app.asar/.vite/build/runtime-probe-worker.js"
+   ]
+  },
+  "cislab.cncs.gov.pt": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "claude.ai": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*df7c3f196.js"
+   ]
+  },
+  "clients2.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/MEIPreload/manifest.json"
+   ]
+  },
+  "cloudflare-dns.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/245081.*.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs",
+    "app/resources/cua_node/bin/node_modules/%40oai/cua/dist/node_modules/.pnpm/%40statsig_client-core%*/node_modules/%40statsig/client-core/src/DnsTxtQuery.js"
+   ]
+  },
+  "code.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/classic-level/deps/leveldb/leveldb-*/build_detect_platform",
+    "app/resources/plugins/openai-bundled/plugins/browser/node_modules/classic-level/deps/leveldb/leveldb-*/build_detect_platform"
+   ]
+  },
+  "codeberg.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex-code-mode-host.exe",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex-windows-sandbox-setup.exe",
+    "app/resources/codex.exe"
+   ]
+  },
+  "codex-cloud-backend.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex.exe"
+   ]
+  },
+  "codex-portals.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/masque-proxy-origins.txt"
+   ]
+  },
+  "community.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "connect.ads.openai-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/368455.*.js",
+    "app/resources/webview.asar/webview/assets/async/72796.*.js"
+   ]
+  },
+  "connect.ads.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/368455.*.js",
+    "app/resources/webview.asar/webview/assets/async/72796.*.js"
+   ]
+  },
+  "content.r9cdn.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a03e2.js"
+   ]
+  },
+  "crimessexuais.apav.pt": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "cybertip.ca": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "d20xtzwzcl0ceb.cloudfront.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "d3uc069fcn7uxw.cloudfront.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "dash.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c7b5510.js",
+    "app/resources/webview.asar/webview/assets/async/664736.*.js"
+   ]
+  },
+  "developers.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*ecf47f1.js"
+   ]
+  },
+  "dinutvei.no": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "disk.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/485418.*.js"
+   ]
+  },
+  "disk.compute.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/485418.*.js"
+   ]
+  },
+  "disno.ch": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "dl.dropboxusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js"
+   ]
+  },
+  "dl.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_chrome_beta_linux.sh",
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_chrome_beta_mac.sh",
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_chrome_beta_win.ps1",
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_chrome_stable_linux.sh"
+   ]
+  },
+  "dontoffendindia.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "drive.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/179342.*.js",
+    "app/resources/webview.asar/webview/assets/async/*cf745e.js",
+    "app/resources/webview.asar/webview/assets/async/223401.*.js",
+    "app/resources/webview.asar/webview/assets/async/*d16a60993.js"
+   ]
+  },
+  "dropbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/245081.*.js",
+    "app/resources/webview.asar/webview/assets/async/*e92c5e0.js"
+   ]
+  },
+  "dyzurnet.pl": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "ecpat.se": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "edgeupdates.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/server/registry/index.js"
+   ]
+  },
+  "ehelp.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "electronforge.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/default_app/index.html"
+   ]
+  },
+  "embed.apple-mapkit.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*e243f85.js"
+   ]
+  },
+  "engelschall.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/397279.*.js"
+   ]
+  },
+  "erlang.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "esm.run": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a58d52e70.js"
+   ]
+  },
+  "esm.sh": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/334777.*.js",
+    "app/resources/webview.asar/webview/assets/async/*aa8b94fb3.js",
+    "app/resources/webview.asar/webview/assets/async/*af6ee1c.js"
+   ]
+  },
+  "eu.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "events.mapbox.cn": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c066.js",
+    "app/resources/webview.asar/webview/assets/async/*cccfaab2c.js",
+    "app/resources/webview.asar/webview/assets/mapbox-gl-csp-worker.*.js"
+   ]
+  },
+  "events.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c066.js",
+    "app/resources/webview.asar/webview/assets/async/*cccfaab2c.js",
+    "app/resources/webview.asar/webview/assets/mapbox-gl-csp-worker.*.js",
+    "app/resources/webview.asar/webview/detached-window.html"
+   ]
+  },
+  "evilmartians.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c8453caec.js",
+    "app/resources/webview.asar/webview/assets/async/794849.*.js"
+   ]
+  },
+  "fbernadet.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "featureassets.org": {
+   "kind": "experiments",
+   "name": "Statsig",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/cua_node/bin/node_modules/%40oai/cua/dist/node_modules/.pnpm/%40statsig_client-core%*/node_modules/%40statsig/client-core/src/NetworkConfig.js",
+    "app/resources/cua_node/bin/node_modules/%40statsig/client-core/src/NetworkConfig.js"
+   ]
+  },
+  "files.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*caef01b57.js",
+    "app/resources/webview.asar/webview/assets/async/132287.*.js",
+    "app/resources/webview.asar/webview/assets/async/148552.*.js",
+    "app/resources/webview.asar/webview/assets/async/*bca50d15c.js"
+   ]
+  },
+  "files.pythonhosted.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*e3a6c18b.js"
+   ]
+  },
+  "findahelpline.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*bf7427a.js",
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js",
+    "app/resources/webview.asar/webview/assets/async/*e5fc0f5.js",
+    "app/resources/webview.asar/webview/assets/async/*a14cfa60.js"
+   ]
+  },
+  "fonts.bunny.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/334777.*.js",
+    "app/resources/webview.asar/webview/assets/async/*aa8b94fb3.js",
+    "app/resources/webview.asar/webview/assets/async/*af6ee1c.js"
+   ]
+  },
+  "fonts.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/334777.*.js",
+    "app/resources/webview.asar/webview/assets/async/*aa8b94fb3.js",
+    "app/resources/webview.asar/webview/assets/async/*af6ee1c.js"
+   ]
+  },
+  "fonts.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/334777.*.js",
+    "app/resources/webview.asar/webview/assets/async/*aa8b94fb3.js",
+    "app/resources/webview.asar/webview/assets/async/*af6ee1c.js"
+   ]
+  },
+  "form.esafety.gov.au": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "formulae.brew.sh": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "gateway.example": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "get.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*dcd04e4c3.js",
+    "app/resources/webview.asar/webview/assets/async/*d12de3d.js"
+   ]
+  },
+  "git-scm.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "gov.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "gov.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex-windows-sandbox-service.exe",
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*be22a1a20.js"
+   ]
+  },
+  "groovy-lang.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "help.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/101248.*.js",
+    "app/resources/webview.asar/webview/assets/async/*b8329aa6.js"
+   ]
+  },
+  "helpwantedmexico.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "hooks.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/337938.*.js"
+   ]
+  },
+  "hotline.friendlyrunet.ru": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "hotline.ie": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "iacrianca.pt": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "iiif.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "images.ctfassets.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b08cad3.js"
+   ]
+  },
+  "images.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*d42eb9cc1.js",
+    "app/resources/webview.asar/webview/assets/async/*fea20527a.js",
+    "app/resources/webview.asar/webview/assets/async/340616.*.js",
+    "app/resources/webview.asar/webview/assets/async/*b65eab17.js"
+   ]
+  },
+  "img.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/131618.*.js",
+    "app/resources/webview.asar/webview/assets/async/317201.*.js",
+    "app/resources/webview.asar/webview/assets/async/*b7eb276f.js",
+    "app/resources/webview.asar/webview/assets/async/434739.*.js"
+   ]
+  },
+  "inquiry.withpersona-staging.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b8b3f9ab0.js"
+   ]
+  },
+  "inquiry.withpersona.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b8b3f9ab0.js"
+   ]
+  },
+  "jestjs.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright/lib/common/expectBundleImpl.js"
+   ]
+  },
+  "js.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a742fb62d.js",
+    "app/resources/webview.asar/webview/assets/async/231302.*.js",
+    "app/resources/webview.asar/webview/assets/async/*b26812eee.js",
+    "app/resources/webview.asar/webview/assets/async/323861.*.js"
+   ]
+  },
+  "kellimni.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "kepler.apps.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/237193.*.js",
+    "app/resources/webview.asar/webview/assets/async/*e92c5e0.js"
+   ]
+  },
+  "kidshelpline.com.au": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "kidshelpphone.ca": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "langium.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b828545a7.js"
+   ]
+  },
+  "learn.chatgpt.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*c3d34.js",
+    "app/resources/webview.asar/webview/assets/async/159817.*.js",
+    "app/resources/webview.asar/webview/assets/async/*e654.js"
+   ]
+  },
+  "levudenvold.dk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "linear.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/134952.*.js",
+    "app/resources/webview.asar/webview/assets/async/*be22a1a20.js"
+   ]
+  },
+  "link.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ede68d075.js"
+   ]
+  },
+  "lmstudio.ai": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "login.microsoftonline.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b0f150e.js"
+   ]
+  },
+  "mail.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ef9b8a.js",
+    "app/resources/webview.asar/webview/assets/async/737457.*.js"
+   ]
+  },
+  "meet.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*fa557d09.js",
+    "app/resources/webview.asar/webview/assets/async/*ddb3dc496.js",
+    "app/resources/webview.asar/webview/assets/async/*ca767.js",
+    "app/resources/webview.asar/webview/assets/async/486018.*.js"
+   ]
+  },
+  "meldpunt.offlimits.nl": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "mfe.dev.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/182724.*.js"
+   ]
+  },
+  "mfe.integration.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/182724.*.js"
+   ]
+  },
+  "mfe.prod.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/182724.*.js",
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html",
+    "app/resources/webview.asar/webview/index.html"
+   ]
+  },
+  "mfe.staging.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/182724.*.js"
+   ]
+  },
+  "mfe.uat.us-exp-api.experiancs.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/182724.*.js",
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html",
+    "app/resources/webview.asar/webview/index.html"
+   ]
+  },
+  "microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "microsoftedge.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/app-server-host.js",
+    "app/resources/app.asar/.vite/build/chat-search-worker.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js",
+    "app/resources/app.asar/.vite/build/runtime-probe-worker.js"
+   ]
+  },
+  "mirror.ctan.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/plugins/openai-bundled/plugins/latex/scripts/install_texlive.py"
+   ]
+  },
+  "model-spec.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a55bed4eb.js",
+    "app/resources/webview.asar/webview/assets/async/*c43efe518.js",
+    "app/resources/webview.asar/webview/assets/async/*ef91bcd7d.js"
+   ]
+  },
+  "msdl.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/dbghelp.dll"
+   ]
+  },
+  "mtls.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "my.1password.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/378525.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c7be365.js",
+    "app/resources/webview.asar/webview/assets/async/*e0869693.js"
+   ]
+  },
+  "my.b5dev.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/378525.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c7be365.js",
+    "app/resources/webview.asar/webview/assets/async/*e0869693.js"
+   ]
+  },
+  "my.b5dev.eu": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/378525.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c7be365.js",
+    "app/resources/webview.asar/webview/assets/async/*e0869693.js"
+   ]
+  },
+  "my.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/327055.*.js"
+   ]
+  },
+  "mycardterms.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/916289.*.js"
+   ]
+  },
+  "napac.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "netsafe.org.nz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "nomoredirectory.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "ns.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "ns.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "o33249.ingest.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b7eb276f.js"
+   ]
+  },
+  "o33249.ingest.us.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "app/resources/app.asar/.vite/build/early-bootstrap.js",
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*b7eb276f.js",
+    "app/resources/cua_node/bin/node_repl.exe"
+   ]
+  },
+  "oaisidekickupdates.blob.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js"
+   ]
+  },
+  "octanejs.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/245081.*.js"
+   ]
+  },
+  "oneinfour.ie": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "oneocsp.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/ChatGPT.exe",
+    "app/Codex.exe",
+    "app/chrome_proxy.exe",
+    "app/chrome_pwa_launcher.exe"
+   ]
+  },
+  "open.spotify.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c0511684.js",
+    "app/resources/webview.asar/webview/assets/async/*beeb0a54f.js"
+   ]
+  },
+  "openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*b40ab36.js",
+    "app/resources/webview.asar/webview/assets/async/114405.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c73b33fac.js"
+   ]
+  },
+  "openai.launchgiftcards.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/235044.*.js",
+    "app/resources/webview.asar/webview/assets/async/5380.*.js",
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html"
+   ]
+  },
+  "openai.mothershipy.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/235044.*.js",
+    "app/resources/webview.asar/webview/assets/async/5380.*.js"
+   ]
+  },
+  "openai.qualtrics.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a0831.js"
+   ]
+  },
+  "openai.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/561703.*.js"
+   ]
+  },
+  "openaiassets.blob.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a0831.js",
+    "app/resources/webview.asar/webview/assets/async/231302.*.js",
+    "app/resources/webview.asar/webview/assets/async/*f15def549.js",
+    "app/resources/webview.asar/webview/assets/async/*e9eae1c4e.js"
+   ]
+  },
+  "openaiassets.z19.web.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*bfa1b48.js",
+    "app/resources/webview.asar/webview/assets/async/*c48a264.js"
+   ]
+  },
+  "opencode.ai": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright/lib/agents/generateAgents.js"
+   ]
+  },
+  "openhouse.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b40ab36.js",
+    "app/resources/webview.asar/webview/assets/async/138565.*.js",
+    "app/resources/webview.asar/webview/assets/async/*f80a0438.js"
+   ]
+  },
+  "openjsf.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/node_modules/@worklouder/device-kit-oai/node_modules/@serialport/bindings-cpp/node_modules/node-addon-api/package-support.json",
+    "app/resources/app.asar/node_modules/@worklouder/device-kit-oai/node_modules/node-addon-api/package-support.json",
+    "app/resources/app.asar/node_modules/node-addon-api/package-support.json"
+   ]
+  },
+  "oradenet.ro": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "outlook.office.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/737457.*.js"
+   ]
+  },
+  "packages.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_msedge_beta_linux.sh",
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_msedge_dev_linux.sh",
+    "app/resources/cua_node/bin/node_modules/playwright-core/bin/reinstall_msedge_stable_linux.sh"
+   ]
+  },
+  "parafilik.cz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "pay.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/162421.*.js"
+   ]
+  },
+  "paypal.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "perfetto.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/ChatGPT.exe",
+    "app/chrome_proxy.exe",
+    "app/chrome_pwa_launcher.exe",
+    "app/elevated_tracing_service.exe"
+   ]
+  },
+  "persistent.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/app-server-host.js",
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/app.asar/.vite/build/early-bootstrap.js",
+    "app/resources/app.asar/.vite/build/worker.js"
+   ]
+  },
+  "petstore.swagger.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/339358.*.js"
+   ]
+  },
+  "plaid-merchant-logos.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c6d56ab95.js"
+   ]
+  },
+  "platform.api.openai.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/916289.*.js"
+   ]
+  },
+  "platform.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/*f9f102895.js",
+    "app/resources/webview.asar/webview/assets/async/867815.*.js",
+    "app/resources/webview.asar/webview/assets/async/916289.*.js"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/461991.*.js",
+    "app/resources/webview.asar/webview/assets/async/*d1e3b75.js",
+    "app/resources/webview.asar/webview/assets/async/*efc94394a.js",
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "player.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*be22a1a20.js",
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html",
+    "app/resources/webview.asar/webview/index.html"
+   ]
+  },
+  "playwright.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright/lib/index.js",
+    "app/resources/cua_node/bin/node_modules/playwright/lib/program.js",
+    "app/resources/cua_node/bin/node_modules/playwright/lib/common/testType.js",
+    "app/resources/cua_node/bin/node_modules/playwright/lib/reporters/base.js"
+   ]
+  },
+  "playwright.download.prss.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/server/registry/index.js"
+   ]
+  },
+  "pm-redirects.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "policies.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*f8b6331a.js",
+    "app/resources/webview.asar/webview/assets/async/*a84.js"
+   ]
+  },
+  "presence.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/312104.*.js",
+    "app/resources/webview.asar/webview/assets/async/442147.*.js"
+   ]
+  },
+  "prevensi.es": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "preventell.se": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "preventielijn.offlimits.nl": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "privacy.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*f8b6331a.js",
+    "app/resources/webview.asar/webview/assets/async/*a84.js",
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "privacy.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/292464.*.js"
+   ]
+  },
+  "prodregistryv2.org": {
+   "kind": "experiments",
+   "name": "Statsig",
+   "where": [
+    "app/resources/codex.exe",
+    "app/resources/cua_node/bin/node_modules/%40oai/cua/dist/node_modules/.pnpm/%40statsig_client-core%*/node_modules/%40statsig/client-core/src/NetworkConfig.js",
+    "app/resources/cua_node/bin/node_modules/%40statsig/client-core/src/NetworkConfig.js"
+   ]
+  },
+  "production.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html",
+    "app/resources/webview.asar/webview/index.html"
+   ]
+  },
+  "purl.oclc.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/document-search-worker.js",
+    "app/resources/webview.asar/webview/assets/async/*aa5d6a1.js"
+   ]
+  },
+  "rainlily.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "rainn.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "redbarnet.dk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "releases.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "report.cybertip.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "report.iwf.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "robinhoocadopago.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "sandbox.plaid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/detached-window.html",
+    "app/resources/webview.asar/webview/graphics-prewarmer.html",
+    "app/resources/webview.asar/webview/index.html"
+   ]
+  },
+  "schemas.zwobble.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aa5d6a1.js"
+   ]
+  },
+  "science.nasa.gov": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*cc35c1f1.js",
+    "app/resources/webview.asar/webview/assets/async/*a97982.js"
+   ]
+  },
+  "services.sheerid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*db8ec79.js"
+   ]
+  },
+  "sharp.pixelplumbing.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/sharp/dist/sharp.cjs",
+    "app/resources/cua_node/bin/node_modules/sharp/dist/sharp.mjs",
+    "app/resources/cua_node/bin/node_modules/sharp/install/build.js"
+   ]
+  },
+  "sisters-help.ru": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/134952.*.js",
+    "app/resources/webview.asar/webview/assets/async/*.js",
+    "app/resources/webview.asar/webview/assets/async/327055.*.js"
+   ]
+  },
+  "social-plugins.line.me": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "spec.openapis.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_repl.exe"
+   ]
+  },
+  "staging1pstatic.blob.core.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/100041.*.js",
+    "app/resources/webview.asar/webview/assets/async/*af893baaa.js",
+    "app/resources/webview.asar/webview/assets/async/*ab8a3c9b6.js",
+    "app/resources/webview.asar/webview/assets/async/113228.*.js"
+   ]
+  },
+  "start.1password.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/378525.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c7be365.js",
+    "app/resources/webview.asar/webview/assets/async/*e0869693.js"
+   ]
+  },
+  "start.b5dev.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/378525.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c7be365.js",
+    "app/resources/webview.asar/webview/assets/async/*e0869693.js"
+   ]
+  },
+  "start.b5dev.eu": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/378525.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c7be365.js",
+    "app/resources/webview.asar/webview/assets/async/*e0869693.js"
+   ]
+  },
+  "statsigapi.net": {
+   "kind": "experiments",
+   "name": "Statsig",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/codex.exe",
+    "app/resources/webview.asar/webview/assets/async/245081.*.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs"
+   ]
+  },
+  "statsigcdn.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/245081.*.js",
+    "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs",
+    "app/resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   ]
+  },
+  "status.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/*be22a1a20.js"
+   ]
+  },
+  "stigamot.is": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "stop-it.savethechildren.it": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "stopitnow.be": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "stopitnow.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "stoponline.cz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "storage.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/485418.*.js"
+   ]
+  },
+  "stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/323861.*.js",
+    "app/resources/webview.asar/webview/assets/async/577537.*.js",
+    "app/resources/webview.asar/webview/assets/async/750285.*.js"
+   ]
+  },
+  "stuartk.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*.js"
+   ]
+  },
+  "support.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*bcc3.js"
+   ]
+  },
+  "support.claude.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*df7c3f196.js"
+   ]
+  },
+  "support.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*bcc3.js"
+   ]
+  },
+  "support.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll",
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/server/registry/dependencies.js"
+   ]
+  },
+  "t0.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/178621.*.js",
+    "app/resources/webview.asar/webview/assets/async/*f0.js",
+    "app/resources/webview.asar/webview/assets/async/243875.*.js",
+    "app/resources/webview.asar/webview/assets/async/*ab85.js"
+   ]
+  },
+  "tailscale.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/727599.*.js"
+   ]
+  },
+  "taktuskrefid.is": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "talkingforchange.ca": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "telefonulcopilului.ro": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "teprotejomexico.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "tldrlegal.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/397279.*.js"
+   ]
+  },
+  "trace.playwright.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/vite/traceViewer/index.*.js"
+   ]
+  },
+  "troubled-desire.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "twitter.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/202957.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c8453caec.js",
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "updates.oaistatic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "us.api.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js"
+   ]
+  },
+  "wa.me": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/14168.*.js",
+    "app/resources/webview.asar/webview/assets/async/445406.*.js",
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "wcd.gov.in": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "withpersona.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*f10c2be4.js"
+   ]
+  },
+  "worklouder.cc": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b237ebea.js"
+   ]
+  },
+  "www.116111.no": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.147.ch": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.1712.be": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.1800respect.org.au": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.aca.org.hk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.anar.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.arpan.org.in": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.awel.be": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.azzurro.it": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.bkb.cz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.bris.se": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.brottsofferjouren.se": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.brynosaurus.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "www.childline.ie": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.childline.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.clickandstop.ch": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.datad0g-browser-agent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "www.datadoghq-browser-agent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*fe2c6439e.js"
+   ]
+  },
+  "www.detfinneshjelp.no": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.dropbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b0f150e.js",
+    "app/resources/cua_node/bin/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js"
+   ]
+  },
+  "www.ebanx.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/845719.*.js",
+    "app/resources/webview.asar/webview/assets/async/899232.*.js"
+   ]
+  },
+  "www.eco.de": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.experian.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*a084dee.js"
+   ]
+  },
+  "www.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "www.ftc.go.kr": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ac37da.js",
+    "app/resources/webview.asar/webview/assets/async/*e67e539a4.js",
+    "app/resources/webview.asar/webview/assets/async/353072.*.js",
+    "app/resources/webview.asar/webview/assets/async/*aae9794.js"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/*b8329aa6.js",
+    "app/resources/webview.asar/webview/assets/async/*caef01b57.js",
+    "app/resources/webview.asar/webview/assets/async/132287.*.js"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*b3.js",
+    "app/resources/webview.asar/webview/assets/async/63460.*.js",
+    "app/resources/webview.asar/webview/assets/async/678476.*.js",
+    "app/resources/webview.asar/webview/assets/async/*c8e3c74b.js"
+   ]
+  },
+  "www.hilfe-portal-missbrauch.de": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.ibm.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*adaf6b2.js"
+   ]
+  },
+  "www.incibe.es": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.inhope.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.iwf.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.jambase.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aa80bd8.js"
+   ]
+  },
+  "www.kindertelefoon.nl": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.linkabezpeci.cz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.linkedin.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*d4ff05.js",
+    "app/resources/webview.asar/webview/assets/async/202957.*.js",
+    "app/resources/webview.asar/webview/assets/async/*ff968cd.js"
+   ]
+  },
+  "www.mapbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c066.js",
+    "app/resources/webview.asar/webview/assets/async/*ad61803c.js",
+    "app/resources/webview.asar/webview/assets/async/*fba24.js",
+    "app/resources/webview.asar/webview/assets/async/*dc9baf.js"
+   ]
+  },
+  "www.mll.fi": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.musas.org.mx": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.notion.so": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/561703.*.js"
+   ]
+  },
+  "www.nummergegenkummer.de": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.openai.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/codex.exe"
+   ]
+  },
+  "www.openstreetmap.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*ad61803c.js",
+    "app/resources/webview.asar/webview/assets/async/*fba24.js",
+    "app/resources/webview.asar/webview/assets/async/*dc9baf.js",
+    "app/resources/webview.asar/webview/assets/async/*e0cc90a8d.js"
+   ]
+  },
+  "www.opferhilfe-schweiz.ch": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.pathozoom.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "www.paypal.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/*.js",
+    "app/resources/webview.asar/webview/assets/async/*fd2d476a.js"
+   ]
+  },
+  "www.pcre.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/rg.exe"
+   ]
+  },
+  "www.pelastakaalapset.fi": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.protectchildren.ca": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.psykiatri-regionh.dk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.raudikrossinn.is": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.reddit.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*d4ff05.js",
+    "app/resources/webview.asar/webview/assets/async/202957.*.js",
+    "app/resources/webview.asar/webview/assets/async/*cd8d0c9b.js",
+    "app/resources/webview.asar/webview/assets/async/*ba97fd06.js"
+   ]
+  },
+  "www.redirectionprogram.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.retedafne.it": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.riku.fi": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.safetotalk.nz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.samaritans.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*e5fc0f5.js"
+   ]
+  },
+  "www.stopitnow.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.stopitnow.org.au": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.stopitnow.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "www.vips.ecs.soton.ac.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
+   ]
+  },
+  "www.w3ctech.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*c8453caec.js",
+    "app/resources/webview.asar/webview/assets/async/794849.*.js"
+   ]
+  },
+  "www.world": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/cua_node/bin/node_repl.exe"
+   ]
+  },
+  "www.xfa.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/document-search-worker.js",
+    "app/resources/webview.asar/webview/assets/pdf.worker.min.*.mjs"
+   ]
+  },
+  "www.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/131618.*.js",
+    "app/resources/webview.asar/webview/assets/async/*a71.js",
+    "app/resources/webview.asar/webview/assets/async/317201.*.js",
+    "app/resources/webview.asar/webview/assets/async/*b7eb276f.js"
+   ]
+  },
+  "www.yubico.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*bdb08.js"
+   ]
+  },
+  "x.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*d4ff05.js"
+   ]
+  },
+  "youthline.co.nz": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/webview.asar/webview/assets/async/*aebf88322.js"
+   ]
+  },
+  "zsh.sourceforge.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/rg.exe"
+   ]
+  }
+ },
+ "ignored_hosts": 110,
+ "inner_version": "26.1215.2850.0",
+ "rules": 1,
+ "service_code": {
+  "Datadog": {
+   "sign": "dd-api-key",
+   "where": "app/resources/app.asar/.vite/build/*.js"
+  },
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "app/resources/app.asar/.vite/build/app-server-host.js"
+  }
+ },
+ "signed_by_team": []
+}

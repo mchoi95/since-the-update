@@ -1,0 +1,483 @@
+{
+ "capabilities": {
+  "bluetooth": [
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothAlwaysUsageDescription",
+    "where": "app/files/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothAlwaysUsageDescription",
+    "where": "app/files/launcher/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothPeripheralUsageDescription",
+    "where": "app/files/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to Bluetooth",
+    "what": "NSBluetoothPeripheralUsageDescription",
+    "where": "app/files/launcher/Discord.app/Contents/Info.plist"
+   }
+  ],
+  "camera": [
+   {
+    "how": "declared",
+    "says": "This app needs access to the camera",
+    "what": "NSCameraUsageDescription",
+    "where": "app/files/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to the camera",
+    "what": "NSCameraUsageDescription",
+    "where": "app/files/launcher/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper (GPU).app/Contents/MacOS/Discord Helper (GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper (Plugin).app/Contents/MacOS/Discord Helper (Plugin)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper (Renderer).app/Contents/MacOS/Discord Helper (Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper.app/Contents/MacOS/Discord Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "app/files/Discord.app/Contents/MacOS/Discord"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "app/files/launcher/Discord.app/Contents/MacOS/Discord"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "app/files/Discord.app/Contents/Resources/updater.node"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "app/files/launcher/Discord.app/Contents/Helpers/updater_bootstrap"
+   },
+   {
+    "how": "calls",
+    "what": "system_profiler SPHardwareDataType",
+    "where": "app/files/Discord.app/Contents/Resources/app.asar/bundle.js"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "SCDynamicStoreCopyComputerName",
+    "where": "discord_utils/files/discord_utils.node"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/files/Discord.app/Contents/Resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "discord_voice/files/node_modules/@grpc/grpc-js/build/src/service-config.js"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "app/files/Discord.app/Contents/Resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "app/files/Discord.app/Contents/Resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "getSystemIdleTime(",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "declared",
+    "says": "This app needs access to the microphone",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "app/files/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to the microphone",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "app/files/launcher/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper (GPU).app/Contents/MacOS/Discord Helper (GPU)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper (Plugin).app/Contents/MacOS/Discord Helper (Plugin)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper (Renderer).app/Contents/MacOS/Discord Helper (Renderer)"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "app/files/Discord.app/Contents/Frameworks/Discord Helper.app/Contents/MacOS/Discord Helper"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "app/files/Discord.app/Contents/MacOS/Discord"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "app/files/launcher/Discord.app/Contents/MacOS/Discord"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "discord_utils/files/discord_utils.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "discord_voice/files/discord_voice.node"
+   }
+  ],
+  "photos": [
+   {
+    "how": "calls",
+    "what": "PHPhotoLibrary",
+    "where": "discord_utils/files/discord_utils.node"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "CGDisplayStreamCreateWithDispatchQueue",
+    "where": "discord_voice/files/discord_voice.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "discord_utils/files/discord_utils.node"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "discord_voice/files/discord_voice.node"
+   },
+   {
+    "how": "calls",
+    "what": "SCStream",
+    "where": "discord_voice/files/discord_voice.node"
+   },
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "discord_desktop_core/files/core.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/files/Discord.app/Contents/Resources/app.asar/bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   }
+  ],
+  "system-audio": [
+   {
+    "how": "declared",
+    "says": "This app needs access to audio capture",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "app/files/Discord.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This app needs access to audio capture",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "app/files/launcher/Discord.app/Contents/Info.plist"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 689186432,
+  "code_files": 1116,
+  "engine_bytes": 520380443,
+  "files": 1882,
+  "programs": 15
+ },
+ "engine": {
+  "Chromium": "152.0.7977.169",
+  "Electron": "44.13.2"
+ },
+ "hidden": {},
+ "hosts": {
+  "*.discord.com": {
+   "kind": "own",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "1111-releases.cloudflareclient.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_utils/files/discord_utils.node"
+   ]
+  },
+  "autogen.sf.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "browser.sentry-cdn.com": {
+   "kind": "unknown",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "cdn.discordapp.com": {
+   "kind": "own",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "ciscobinary.openh264.org": {
+   "kind": "unknown",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "console.aws.amazon.com": {
+   "kind": "unknown",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "crl.comodo.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_voice/files/discord_voice.node"
+   ]
+  },
+  "d3ogqhtsivkon3.cloudfront.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "daringfireball.net": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "discord.com": {
+   "kind": "own",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "app/files/launcher/Discord.app/Contents/MacOS/Discord",
+    "discord_desktop_core/files/core.asar/bundle.js",
+    "discord_voice/files/discord_voice.node"
+   ]
+  },
+  "discordapp.com": {
+   "kind": "own",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "family.k-id.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "npms.io": {
+   "kind": "unknown",
+   "where": [
+    "discord_desktop_core/files/core.asar/bundle.js"
+   ]
+  },
+  "o447951.ingest.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "o64374.ingest.sentry.io": {
+   "kind": "crash",
+   "name": "Sentry",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js",
+    "discord_utils/files/index.js"
+   ]
+  },
+  "qt-project.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "rastergrid.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_voice/files/libmediapipe.dylib"
+   ]
+  },
+  "updates.discord.com": {
+   "kind": "own",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "app/files/launcher/Discord.app/Contents/Helpers/updater_bootstrap"
+   ]
+  },
+  "vitals.vercel-insights.com": {
+   "kind": "unknown",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/app.asar/bundle.js",
+    "discord_desktop_core/files/core.asar/mainScreenPreload.js"
+   ]
+  },
+  "www.graphviz.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "www.itu.int": {
+   "kind": "unknown",
+   "where": [
+    "discord_voice/files/discord_voice.node"
+   ]
+  },
+  "www.mcternan.me.uk": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "www.opensource.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/cld/build/gyp-mac-tool"
+   ]
+  },
+  "www.riverbankcomputing.co.uk": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  },
+  "www.tensorflow.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_voice/files/libmediapipe.dylib"
+   ]
+  },
+  "www.world": {
+   "kind": "unknown",
+   "where": [
+    "app/files/Discord.app/Contents/Resources/updater.node",
+    "app/files/launcher/Discord.app/Contents/Helpers/updater_bootstrap"
+   ]
+  },
+  "xapian.org": {
+   "kind": "unknown",
+   "where": [
+    "discord_spellcheck/files/node_modules/node-addon-api/doc/Doxyfile"
+   ]
+  }
+ },
+ "ignored_hosts": 37,
+ "inner_version": "0.0.429",
+ "rules": 1,
+ "service_code": {
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "app/files/Discord.app/Contents/Resources/app.asar/bundle.js"
+  }
+ },
+ "signed_by_team": [
+  "53Q6R32WPB"
+ ]
+}

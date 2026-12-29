@@ -1,0 +1,302 @@
+{
+ "capabilities": {
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/native-keymap/build/Release/keymapping.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/electron-native-auth/build/Release/electron_native_auth.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/file-handler-info/build/Release/file_handler_info.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/macos-notification-state/build/Release/notificationstate.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/registry-js/build/Release/registry.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/windows-focus-assist/build/Release/focusassist.node"
+   },
+   {
+    "how": "calls",
+    "what": "cpus()",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "getAllDisplays(",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "totalmem()",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "getSystemIdleTime(",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/native-keymap/build/Release/keymapping.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/slack-desktop-utils/lib/binding/napi-v8/slackdesktoputils.node"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/preload.bundle.js"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "setLoginItemSettings(",
+    "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 409813783,
+  "code_files": 460,
+  "engine_bytes": 392665028,
+  "files": 965,
+  "programs": 9
+ },
+ "engine": {
+  "Chromium": "152.0.7977.167",
+  "Electron": "44.9.1"
+ },
+ "hidden": {},
+ "hosts": {
+  "a.slack-edge.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/preload.bundle.js"
+   ]
+  },
+  "app.slack.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/about-box.html",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/basic-auth-view.html",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "auth.tinyspeck.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "b.slack-edge.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/preload.bundle.js"
+   ]
+  },
+  "browser.sentry-cdn.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/preload.bundle.js"
+   ]
+  },
+  "clients2.google.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "juliangruber.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/prebuild-install/node_modules/isarray/component.json"
+   ]
+  },
+  "mapbox-node-pre-gyp-public-testing-bucket.s3.us-east-1.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/node_modules/@tinyspeck/node-pre-gyp/lib/util/*.js"
+   ]
+  },
+  "slack.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs",
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/preload.bundle.js"
+   ]
+  },
+  "slackb-gov-dev.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb-gov.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb-mil-dev.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "slackb.mil": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "spellcheck.slack-edge-gov.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "spellcheck.slack-edge.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "spellcheck.slack-edge.mil": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "tinyspeck.slack.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/net-log-window.bundle.js"
+   ]
+  },
+  "toolbelt.tinyspeck.com": {
+   "kind": "own",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "update.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+   ]
+  }
+ },
+ "ignored_hosts": 24,
+ "inner_version": null,
+ "rules": 1,
+ "service_code": {
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/about-box.bundle.js"
+  }
+ },
+ "signed_by_team": []
+}

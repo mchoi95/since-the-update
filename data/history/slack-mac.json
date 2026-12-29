@@ -1,0 +1,126 @@
+{
+ "key": "slack-mac",
+ "releases": [
+  {
+   "facts": "facts/slack-mac/4.49.89.json",
+   "fetched": [
+    "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.49.89/Slack-4.49.89-macOS.dmg"
+   ],
+   "modified": "Wed, 22 Apr 2026 17:29:22 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:39Z",
+   "sha256": "db572696cec0c37631e7615a31011bd0a645bd5d18e40327decd014a08ce6e75",
+   "size": 203028387,
+   "slug": "4.49.89",
+   "url": "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.49.89/Slack-4.49.89-macOS.dmg",
+   "version": "4.49.89"
+  },
+  {
+   "compared_to": "4.49.89",
+   "facts": "facts/slack-mac/4.52.182.json",
+   "fetched": [
+    "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.52.182/Slack-4.52.182-macOS.dmg"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Open System Settings, then Privacy & Security, then Photos. Switch the app off there if you'd rather it didn't.",
+     "evidence": [
+      {
+       "how": "declared",
+       "what": "com.apple.security.personal-information.photos-library",
+       "where": "Slack/Slack.app/Contents/Frameworks/Slack Helper.app/Contents/MacOS/Slack Helper"
+      },
+      {
+       "how": "declared",
+       "what": "com.apple.security.personal-information.photos-library",
+       "where": "Slack/Slack.app/Contents/MacOS/Slack"
+      }
+     ],
+     "group": "look",
+     "id": "cap:photos",
+     "label": "it could do this",
+     "means": "You can usually allow only the photos you pick, instead of all of them.",
+     "normal": "Normal for an app that lets you share pictures.",
+     "text": "It could read your photo library.",
+     "title": "Your photo library",
+     "usual": true
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "browser.sentry-cdn.com",
+       "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/component-preload-entry-point.bundle.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found one new address I haven't seen in this app before. It could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    },
+    {
+     "attention": 1,
+     "do": "Nothing to do.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "auth.tinyspeck.com",
+       "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+      },
+      {
+       "how": "address",
+       "what": "tinyspeck.slack.com",
+       "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/net-log-window.bundle.js"
+      },
+      {
+       "how": "address",
+       "what": "toolbelt.tinyspeck.com",
+       "where": "Slack/Slack.app/Contents/Resources/app-arm64.asar/dist/main.bundle.cjs"
+      }
+     ],
+     "group": "talk",
+     "id": "host:own",
+     "label": "it could do this",
+     "means": "This is usually a new feature or a moved service. It doesn't bring in another company.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "It could contact 3 new addresses the company runs itself.",
+     "title": "New addresses belonging to the company",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Tue, 20 Oct 2026 08:30:41 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:40Z",
+   "sha256": "913f361c84e7dc02e982a73f16f49e46414da768ff9cadf641e9734aa5a60b09",
+   "size": 221173250,
+   "slug": "4.52.182",
+   "url": "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.52.182/Slack-4.52.182-macOS.dmg",
+   "version": "4.52.182"
+  },
+  {
+   "compared_to": "4.52.182",
+   "facts": "facts/slack-mac/4.53.304.json",
+   "fetched": [
+    "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.53.304/Slack-4.53.304-macOS.dmg"
+   ],
+   "findings": [],
+   "level": "quiet",
+   "modified": "Thu, 03 Dec 2026 02:27:26 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:40Z",
+   "sha256": "753e506a3977b0106945c9ac549ae12f74083c1a39d65c2181b28e3cb99b7390",
+   "size": 215228971,
+   "slug": "4.53.304",
+   "url": "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.53.304/Slack-4.53.304-macOS.dmg",
+   "version": "4.53.304"
+  }
+ ]
+}

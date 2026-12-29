@@ -1,0 +1,3 @@
+Pocket Notes 1.1.0
+- Search your notes.
+- New keyboard shortcuts help page.

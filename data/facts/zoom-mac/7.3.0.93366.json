@@ -1,0 +1,1705 @@
+{
+ "capabilities": {
+  "automation": [
+   {
+    "how": "declared",
+    "what": "com.apple.security.automation.apple-events",
+    "where": "Payload~/zoom.us.app/Contents/MacOS/zoom.us"
+   }
+  ],
+  "bluetooth": [
+   {
+    "how": "declared",
+    "says": "This will allow Zoom Workplace to find nearby Zoom Rooms.",
+    "what": "NSBluetoothAlwaysUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeeting.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This will allow Zoom Workplace to find nearby Zoom Rooms.",
+    "what": "NSBluetoothAlwaysUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   }
+  ],
+  "calendar": [
+   {
+    "how": "calls",
+    "what": "EKEventStore",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zPreMeetingApp.framework/Versions/A/zPreMeetingApp"
+   },
+   {
+    "how": "declared",
+    "says": "In order to join meetings, Zoom requires access to your Calendar.",
+    "what": "NSCalendarsFullAccessUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.personal-information.calendars",
+    "where": "Payload~/zoom.us.app/Contents/MacOS/zoom.us"
+   }
+  ],
+  "camera": [
+   {
+    "how": "declared",
+    "says": "User camera to record",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "In order for participants to see you, Zoom Hybrid Conf requires access to your camera.",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomHybridConf.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "In order for participants to see you, Zoom requires access to your camera.",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeeting.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Zoom requires to use your camera",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/caphost.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Camera",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeetingHost.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Camera",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeetingHost.app/Contents/Resources/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "In order for participants to see you, Zoom requires access to your camera.",
+    "what": "NSCameraUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/MacOS/ZoomClips"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.camera",
+    "where": "Payload~/zoom.us.app/Contents/MacOS/zoom.us"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/VoiceNotesUI.bundle/Contents/MacOS/VoiceNotesUI"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeetingBridge.framework/Versions/A/ZoomMeetingBridge"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/annoter.bundle/Contents/MacOS/annoter"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zBusinessUIComponent.framework/Versions/A/zBusinessUIComponent"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIUI.bundle/Contents/MacOS/zCCIUI"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/nydus.framework/Versions/A/nydus"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "AXUIElementPerformAction",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/nydus.framework/Versions/A/nydus"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPost",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPost",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/airhost.app/Contents/MacOS/airhost"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventPostToPid",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   }
+  ],
+  "deep-helper": [
+   {
+    "how": "declared",
+    "what": "SMPrivilegedExecutables",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "IOPlatformSerialNumber",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/cmmbiz.framework/Versions/A/cmmbiz"
+   },
+   {
+    "how": "calls",
+    "what": "IOPlatformUUID",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/cmmbiz.framework/Versions/A/cmmbiz"
+   },
+   {
+    "how": "calls",
+    "what": "IOPlatformUUID",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/libzmbRecord.dylib"
+   },
+   {
+    "how": "calls",
+    "what": "IOPlatformUUID",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/libzmbTranscode.dylib"
+   },
+   {
+    "how": "calls",
+    "what": "IOPlatformUUID",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib"
+   },
+   {
+    "how": "calls",
+    "what": "IOPlatformUUID",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/MacOS/zSIPCallUI"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMDB.framework/Versions/A/ZMDB"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zPTKBCrypto.bundle/Contents/MacOS/zPTKBCrypto"
+   },
+   {
+    "how": "calls",
+    "what": "gethostuuid",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSipSdk.bundle/Contents/MacOS/zSipSdk"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "NSFullUserName",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/cmmbiz.framework/Versions/A/cmmbiz"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomUninstaller.app/Contents/MacOS/ZoomUninstaller"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/cmmbiz.framework/Versions/A/cmmbiz"
+   },
+   {
+    "how": "calls",
+    "what": "NSUserName",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUI.bundle/Contents/MacOS/zVideoUI"
+   },
+   {
+    "how": "calls",
+    "what": "SCDynamicStoreCopyComputerName",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/cmmbiz.framework/Versions/A/cmmbiz"
+   },
+   {
+    "how": "calls",
+    "what": "SCDynamicStoreCopyComputerName",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/MacOS/zChatUI"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "CGEventSourceSecondsSinceLastEventType",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/cmmbiz.framework/Versions/A/cmmbiz"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/Prism.framework/Versions/A/Prism"
+   },
+   {
+    "how": "calls",
+    "what": "CGEventTapCreate",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/annoter.bundle/Contents/MacOS/annoter"
+   }
+  ],
+  "local-network": [
+   {
+    "how": "declared",
+    "says": "This process is needed to enable AirPlay and peer-to-peer meetings in Zoom client.",
+    "what": "NSLocalNetworkUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeeting.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "This process is needed to enable AirPlay and peer-to-peer meetings in Zoom client.",
+    "what": "NSLocalNetworkUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   }
+  ],
+  "location": [
+   {
+    "how": "calls",
+    "what": "CLLocationManager",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIUI.bundle/Contents/MacOS/zCCIUI"
+   },
+   {
+    "how": "calls",
+    "what": "CLLocationManager",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/MacOS/zSIPCallUI"
+   },
+   {
+    "how": "calls",
+    "what": "CLLocationManager",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/zUnifyWebViewApp"
+   },
+   {
+    "how": "declared",
+    "says": "CCI Get GPS",
+    "what": "NSLocationUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIUI.bundle/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "For when you make an emergency call.",
+    "what": "NSLocationUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/Info.plist"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   },
+   {
+    "how": "declared",
+    "says": "User microphone to record",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "In order for participants to hear you, Zoom Hybrid Conf requires access to your microphone.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomHybridConf.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "In order to speak to participants, Zoom requires access to your microphone.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeeting.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Zoom requires to use your microphone",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/caphost.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Microphone",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeetingHost.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Microphone",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeetingHost.app/Contents/Resources/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "In order to speak to participants, Zoom requires access to your microphone.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/MacOS/ZoomClips"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Payload~/zoom.us.app/Contents/MacOS/zoom.us"
+   }
+  ],
+  "nearby-wifi": [
+   {
+    "how": "calls",
+    "what": "CWWiFiClient",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/airhost.app/Contents/MacOS/airhost"
+   },
+   {
+    "how": "calls",
+    "what": "CWWiFiClient",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/tp.framework/Versions/A/tp"
+   },
+   {
+    "how": "calls",
+    "what": "CWWiFiClient",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/MacOS/zSIPCallUI"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/Prism.framework/Versions/A/Prism"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/VoiceNotesUI.bundle/Contents/MacOS/VoiceNotesUI"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeetingBridge.framework/Versions/A/ZoomMeetingBridge"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomUnit.framework/Versions/A/ZoomUnit"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/annoter.bundle/Contents/MacOS/annoter"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zExternalMeetingMonitor.app/Contents/MacOS/zExternalMeetingMonitor"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zPTUIEx.framework/Versions/A/zPTUIEx"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCopyWindowInfo",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUIEx.framework/Versions/A/zVideoUIEx"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/Prism.framework/Versions/A/Prism"
+   },
+   {
+    "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+   },
+   {
+    "how": "calls",
+    "what": "CGDisplayStreamCreateWithDispatchQueue",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/Prism.framework/Versions/A/Prism"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/MacOS/ZoomClips"
+   },
+   {
+    "how": "calls",
+    "what": "SCScreenshotManager",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "SCScreenshotManager",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+   },
+   {
+    "how": "calls",
+    "what": "SCStream",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+   },
+   {
+    "how": "calls",
+    "what": "SCStream",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+   }
+  ],
+  "system-audio": [
+   {
+    "how": "calls",
+    "what": "AudioHardwareCreateProcessTap",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/viper.framework/Versions/A/viper"
+   },
+   {
+    "how": "declared",
+    "says": "Please allow access in order to capture audio from other apps.",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Please allow access in order to capture audio from other apps.",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeeting.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "Please allow access in order to capture audio from other apps.",
+    "what": "NSAudioCaptureUsageDescription",
+    "where": "Payload~/zoom.us.app/Contents/Info.plist"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 540750467,
+  "code_files": 306,
+  "engine_bytes": 0,
+  "files": 5581,
+  "programs": 176
+ },
+ "engine": {},
+ "hidden": {},
+ "hosts": {
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zNet.bundle/Contents/MacOS/zNet",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "adaptivecards.io": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "aomedia.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/Frameworks/libavformat.61.dylib",
+    "Payload~/zoom.us.app/Contents/Frameworks/airhost.app/Contents/Frameworks/libavformat.61.dylib",
+    "Payload~/zoom.us.app/Contents/Frameworks/aomhost.app/Contents/Frameworks/zmp.bundle/Contents/Frameworks/libavformat.61.dylib"
+   ]
+  },
+  "api.amplitude.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "api.box.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPhoneHybridCommon.bundle/Contents/MacOS/zPhoneHybridCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zSipCallCommon.bundle/Contents/MacOS/zSipCallCommon"
+   ]
+  },
+  "api.dailymotion.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "api.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "api.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "api2.amplitude.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "app.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "applications.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUIClientEx.framework/Versions/A/zUIClientEx"
+   ]
+  },
+  "async.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zVideoApp.bundle/Contents/MacOS/zVideoApp"
+   ]
+  },
+  "asyncim.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "au01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "ca01ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "ca01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "ca01zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "calendar.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/MailClient.framework/Versions/A/MailClient",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "captive.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon"
+   ]
+  },
+  "captive.onzoom.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon"
+   ]
+  },
+  "captive2.onzoom.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon"
+   ]
+  },
+  "cdn.amplitude.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html"
+   ]
+  },
+  "checkout.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "chriskempson.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "cli.vuejs.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vue-core.*.js"
+   ]
+  },
+  "cloudflare-dns.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zKBCrypto.bundle/Contents/MacOS/zKBCrypto",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTKBCrypto.bundle/Contents/MacOS/zPTKBCrypto",
+    "Payload~/zoom.us.app/Contents/Frameworks/zSipSdk.bundle/Contents/MacOS/zSipSdk"
+   ]
+  },
+  "clrs.cc": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "community.zoom.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "devfacebook.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "devgoogle.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "devgov.zipow.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "devlog.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "devtools.vuejs.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vue-core.*.js"
+   ]
+  },
+  "devwww3.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "dg01ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "dg01docs.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*add6ad.js"
+   ]
+  },
+  "dg01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "dg01web.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatComponent.framework/Versions/A/zChatComponent",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/app.*.js"
+   ]
+  },
+  "dg01zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "docs.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "edge.fullstory.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "en.cppreference.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/SpacesClient.framework/Versions/A/SpacesClient",
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomSpeechSDK.bundle/Contents/MacOS/ZoomSpeechSDK",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTKBCrypto.bundle/Contents/MacOS/zPTKBCrypto",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPhoneHybridCommon.bundle/Contents/MacOS/zPhoneHybridCommon"
+   ]
+  },
+  "ethanschoonover.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "etherx.jabber.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/xmpp_framework.framework/Versions/A/xmpp_framework"
+   ]
+  },
+  "eu01ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "eu01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "eu01zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "eu02ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "eu02file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "eu02zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "events.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/MacOS/zChatUI",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "explore.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/MacOS/ZoomClips",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/MacOS/zSIPCallUI"
+   ]
+  },
+  "facebook.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomSetting.framework/Versions/A/ZoomSetting",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatBase.framework/Versions/A/zChatBase",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "file.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zVideoApp.bundle/Contents/MacOS/zVideoApp"
+   ]
+  },
+  "goai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "gofile-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "gointegrations.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib"
+   ]
+  },
+  "google.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "googletagmanager.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "gozoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "graph.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/cmmlib.framework/Versions/A/cmmlib",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "graph.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/respond.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPhoneHybridCommon.bundle/Contents/MacOS/zPhoneHybridCommon"
+   ]
+  },
+  "img.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "in01ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "in01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "in01zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "instagram.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "integrations.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib"
+   ]
+  },
+  "jabber.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/xmpp_framework.framework/Versions/A/xmpp_framework"
+   ]
+  },
+  "js.stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "log.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "logfiles.zoom.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "logfiles.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "logfiles.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "m.stripe.network": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "meet.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPreMeetingApp.framework/Versions/A/zPreMeetingApp"
+   ]
+  },
+  "music.163.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "mynotes.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "ngxpls-acgo.asynccommgo.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/respond.*.js"
+   ]
+  },
+  "ngxpls-acprod.asynccomm.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/respond.*.js"
+   ]
+  },
+  "npms.io": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "nws.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "open.spotify.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "people.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "peoplehub.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "pinia.vuejs.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUIClientEx.framework/Versions/A/zUIClientEx"
+   ]
+  },
+  "player.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "policies.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "polling.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "profilecard.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/MacOS/zChatUI",
+    "Payload~/zoom.us.app/Contents/Frameworks/zVideoUIEx.framework/Versions/A/zVideoUIEx",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "purl.oclc.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "railscasts.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "ringcentral.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "router.vuejs.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vue-core.*.js"
+   ]
+  },
+  "scheduler.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/905.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/detail.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/index.*.js"
+   ]
+  },
+  "script.hotjar.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "sethawright.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "sg01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "soundcloud.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "st1.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/Resources/IMResources/resources/assets/main-legacy-*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/Resources/IMResources/resources/assets/zoomJs-legacy-*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTUI.bundle/Contents/MacOS/zPTUI"
+   ]
+  },
+  "static-cf.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html"
+   ]
+  },
+  "static.hotjar.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/Resources/unifywebview_config.zip/v3/features/global.json"
+   ]
+  },
+  "support.workvivo.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTUIEx.framework/Versions/A/zPTUIEx"
+   ]
+  },
+  "support.zoom.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAppUI.bundle/Contents/MacOS/zAppUI",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/in-meeting-info.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/MacOS/zChatUI"
+   ]
+  },
+  "support.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomSetting.framework/Versions/A/ZoomSetting",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/recordings.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/MacOS/zChatUI"
+   ]
+  },
+  "support.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomSetting.framework/Versions/A/ZoomSetting",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zUIClient.framework/Versions/A/zUIClient"
+   ]
+  },
+  "twitter.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "tybenz.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "uk01ai.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*ed82cf.js"
+   ]
+  },
+  "uk01file-paa.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "uk01zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/respond/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  },
+  "urldefense.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPreMeetingApp.framework/Versions/A/zPreMeetingApp"
+   ]
+  },
+  "urldefense.proofpoint.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPreMeetingApp.framework/Versions/A/zPreMeetingApp"
+   ]
+  },
+  "urldefense.us": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPreMeetingApp.framework/Versions/A/zPreMeetingApp"
+   ]
+  },
+  "us.telemetry.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/*e0ad.js"
+   ]
+  },
+  "v.qq.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "v.youku.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "v3-migration.vuejs.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vue-core.*.js"
+   ]
+  },
+  "vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "vue-i18n.intlify.dev": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "vuejs.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vue-core.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/Resources/IMResources/activitycenter/assets/chunk-vendor-legacy-*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatUI.bundle/Contents/Resources/IMResources/assets/chunk-vendor-legacy-*.js"
+   ]
+  },
+  "www.bilibili.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "www.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "www.dailymotion.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "www.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/cmmlib.framework/Versions/A/cmmlib",
+    "Payload~/zoom.us.app/Contents/Frameworks/xmpp_framework.framework/Versions/A/xmpp_framework",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "www.figma.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPreMeetingApp.framework/Versions/A/zPreMeetingApp"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/MailClient.framework/Versions/A/MailClient",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/respond.*.js"
+   ]
+  },
+  "www.googletagmanager.com": {
+   "kind": "measure",
+   "name": "Google Analytics",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js"
+   ]
+  },
+  "www.ibm.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "www.linkedin.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js"
+   ]
+  },
+  "www.monokai.nl": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
+   ]
+  },
+  "www.mysite.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zUIClientEx.framework/Versions/A/zUIClientEx"
+   ]
+  },
+  "www.tiktok.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "www.winimage.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/libminizip.dylib"
+   ]
+  },
+  "www.xfa.org": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*f53a7f2.js"
+   ]
+  },
+  "www.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "www.zoom.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/*cfc100.js"
+   ]
+  },
+  "www.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatComponent.framework/Versions/A/zChatComponent",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatComponent.framework/Versions/A/Resources/da.lproj/Localizable.strings",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatComponent.framework/Versions/A/Resources/de.lproj/Localizable.strings",
+    "Payload~/zoom.us.app/Contents/Frameworks/zChatComponent.framework/Versions/A/Resources/en.lproj/Localizable.strings"
+   ]
+  },
+  "www.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTUI.bundle/Contents/MacOS/zPTUI",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebService.bundle/Contents/MacOS/zWebService"
+   ]
+  },
+  "www.zoomnow.tw": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Resources/zh-Hant.lproj/Localizable.strings"
+   ]
+  },
+  "www.zoomus.cn": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zVideoApp.bundle/Contents/MacOS/zVideoApp"
+   ]
+  },
+  "www3.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ssb_sdk.bundle/Contents/MacOS/ssb_sdk",
+    "Payload~/zoom.us.app/Contents/Frameworks/zAuthService.bundle/Contents/MacOS/zAuthService",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMsgAppCommon.framework/Versions/A/zMsgAppCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "x.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-docs-editor.*.js"
+   ]
+  },
+  "xml.avaya.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zSipCallCommon.bundle/Contents/MacOS/zSipCallCommon"
+   ]
+  },
+  "xmppapi.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-vendors.*.js"
+   ]
+  },
+  "zcal.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/respond.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/scheduler.*.js"
+   ]
+  },
+  "zdm.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "zdm.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "zdm.zoomgovdev.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "zmail.zoom.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/MailClient.framework/Versions/A/MailClient",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/MacOS/zMailUI",
+    "Payload~/zoom.us.app/Contents/Frameworks/zMailUI.bundle/Contents/Resources/WebUI/static/js/chunk-common.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp"
+   ]
+  },
+  "zmail.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/MailClient.framework/Versions/A/MailClient",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/respond.*.js"
+   ]
+  },
+  "zoom.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomUnit.framework/Versions/A/ZoomUnit",
+    "Payload~/zoom.us.app/Contents/Frameworks/zNetUtils.framework/Versions/A/zNetUtils",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPTApp.bundle/Contents/MacOS/zPTApp",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "zoom.com.cn": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zNetUtils.framework/Versions/A/zNetUtils",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "zoom.sjc1.qualtrics.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+   ]
+  },
+  "zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib",
+    "Payload~/zoom.us.app/Contents/Frameworks/PTUIBridge.framework/Versions/A/PTUIBridge",
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomAppUISDK.framework/Versions/A/ZoomAppUISDK",
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomSetting.framework/Versions/A/ZoomSetting"
+   ]
+  },
+  "zoomeu.qualtrics.com": {
+   "kind": "unknown",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/ZoomSetting.framework/Versions/A/ZoomSetting"
+   ]
+  },
+  "zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebServiceCommon.bundle/Contents/MacOS/zWebServiceCommon"
+   ]
+  },
+  "zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js",
+    "Payload~/zoom.us.app/Contents/Frameworks/zPhoneHybridCommon.bundle/Contents/MacOS/zPhoneHybridCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zSipCallCommon.bundle/Contents/MacOS/zSipCallCommon",
+    "Payload~/zoom.us.app/Contents/Frameworks/zWebHomePageRes.bundle/Contents/Resources/new_home_page.zip/static/js/62.*.js"
+   ]
+  }
+ },
+ "ignored_hosts": 70,
+ "inner_version": "7.3.0 (93366)",
+ "rules": 1,
+ "service_code": {},
+ "signed_by_team": [
+  "BJ4HAAB9B3"
+ ]
+}

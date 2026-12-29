@@ -1,0 +1,96 @@
+{
+ "key": "discord-win",
+ "releases": [
+  {
+   "facts": "facts/discord-win/1.0.9267.json",
+   "fetched": [
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/discord_desktop_core/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/discord_erlpack/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/discord_notifications/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/discord_spellcheck/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/discord_utils/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/discord_voice/1/full.distro"
+   ],
+   "modified": "Mon, 02 Nov 2026 17:18:59 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:41Z",
+   "sha256": "e42e9438c81146c4b9431bf32dfa2f81cacac203d184526757e2343b4df4e8fe",
+   "size": 137410210,
+   "slug": "1.0.9267",
+   "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9267/full.distro",
+   "version": "1.0.9267"
+  },
+  {
+   "compared_to": "1.0.9267",
+   "facts": "facts/discord-win/1.0.9274.json",
+   "fetched": [
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/discord_desktop_core/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/discord_erlpack/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/discord_notifications/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/discord_spellcheck/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/discord_utils/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/discord_voice/1/full.distro"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "console.aws.amazon.com",
+       "where": "app/files/resources/app.asar/bundle.js"
+      },
+      {
+       "how": "address",
+       "what": "vitals.vercel-insights.com",
+       "where": "app/files/resources/app.asar/bundle.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found 2 new addresses I haven't seen in this app before. They could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Mon, 14 Dec 2026 18:47:48 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:41Z",
+   "sha256": "be22ff36e3c4da3c4b281442de9ef4dc0e39091e19b54d871127faf7da90eaa0",
+   "size": 139648605,
+   "slug": "1.0.9274",
+   "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9274/full.distro",
+   "version": "1.0.9274"
+  },
+  {
+   "compared_to": "1.0.9274",
+   "facts": "facts/discord-win/1.0.9275.json",
+   "fetched": [
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/discord_desktop_core/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/discord_erlpack/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/discord_notifications/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/discord_spellcheck/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/discord_utils/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/discord_voice/1/full.distro"
+   ],
+   "findings": [],
+   "level": "quiet",
+   "modified": "Fri, 18 Dec 2026 14:12:59 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:41Z",
+   "sha256": "a2e0d3ebfa3cdbd5068d4b927f655a6420d4c7cd9734d6283a7bde0ec8526d08",
+   "size": 139728534,
+   "slug": "1.0.9275",
+   "url": "https://stable.dl2.discordapp.net/distro/app/stable/win/x64/1.0.9275/full.distro",
+   "version": "1.0.9275"
+  }
+ ]
+}

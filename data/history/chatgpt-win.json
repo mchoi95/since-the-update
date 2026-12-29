@@ -1,0 +1,101 @@
+{
+ "key": "chatgpt-win",
+ "releases": [
+  {
+   "facts": "facts/chatgpt-win/26.1215.2850.0.json",
+   "fetched": [
+    "https://persistent.oaistatic.com/codex-app-prod/releases/26.1215.2850.0/ChatGPT-x64.msix"
+   ],
+   "modified": "Thu, 17 Dec 2026 23:54:03 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:39Z",
+   "sha256": "c784cd8f3c195f21e593a54f6b918727a4b257af7b148655e08d5ada595d0bf4",
+   "size": 781693486,
+   "slug": "26.1215.2850.0",
+   "url": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1215.2850.0/ChatGPT-x64.msix",
+   "version": "26.1215.2850.0"
+  },
+  {
+   "compared_to": "26.1215.2850.0",
+   "facts": "facts/chatgpt-win/26.1218.14179.0.json",
+   "fetched": [
+    "https://persistent.oaistatic.com/codex-app-prod/releases/26.1218.14179.0/ChatGPT-x64.msix"
+   ],
+   "findings": [
+    {
+     "attention": 4,
+     "do": "Windows has no switch for this. Look in the app's own settings for anything about controlling your computer, and leave it off unless you want it.",
+     "evidence": [
+      {
+       "how": "declared",
+       "what": "uiAccess",
+       "where": "AppxManifest.xml"
+      }
+     ],
+     "group": "look",
+     "id": "cap:control",
+     "label": "it could do this",
+     "means": "This is one of the most powerful things you can allow. Assistants and accessibility tools use it.",
+     "normal": "Expected if you've asked an assistant to operate your computer. If you haven't, it's fair to wonder why it's there.",
+     "text": "It could read what's in other apps' windows, and click or type for you. An earlier version had the parts for this. Now the app openly asks for it.",
+     "title": "Reading and clicking in other apps",
+     "usual": true
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do today. If it bothers you, ask the company what it's for. I'll keep watching this file.",
+     "evidence": [
+      {
+       "how": "hidden",
+       "size": 33972,
+       "what": "a file I can't read",
+       "where": "app/resources/skydive/Chord.bin"
+      },
+      {
+       "how": "hidden",
+       "size": 1271402,
+       "what": "a file I can't read",
+       "where": "app/resources/webview.asar/webview/assets/Snow.*.orbitupgrade"
+      }
+     ],
+     "group": "hidden",
+     "id": "hidden:unreadable-file",
+     "label": "I can't tell",
+     "means": "I can only tell you it's there. Hidden doesn't mean harmful.",
+     "normal": "Often innocent. Companies scramble files to protect their work, to stop cheating, or just to save space.",
+     "text": "Its contents look compressed or scrambled, so I can't say what it's for. There are 2 of these.",
+     "title": "A new file I can't read",
+     "usual": true
+    },
+    {
+     "attention": 2,
+     "do": "Open Settings, then Privacy & security, then Microphone. Check whether the app is listed, and switch it off if you'd rather it didn't.",
+     "evidence": [
+      {
+       "how": "declared",
+       "what": "microphone",
+       "where": "AppxManifest.xml"
+      }
+     ],
+     "group": "look",
+     "id": "cap:microphone",
+     "label": "it could do this",
+     "means": "Ordinary Windows apps can use the microphone without asking. A small microphone icon appears near the clock while it's on.",
+     "normal": "Normal for an app with calls or voice features.",
+     "text": "It could listen through your microphone. An earlier version had the parts for this. Now the app openly asks for it.",
+     "title": "Microphone",
+     "usual": true
+    }
+   ],
+   "level": "look",
+   "modified": "Mon, 28 Dec 2026 23:54:52 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:39Z",
+   "sha256": "616b57398349bc3585363302bf6033517cb80a796fa4b2ee545b9415c12f2fd4",
+   "size": 855219759,
+   "slug": "26.1218.14179.0",
+   "url": "https://persistent.oaistatic.com/codex-app-prod/releases/26.1218.14179.0/ChatGPT-x64.msix",
+   "version": "26.1218.14179.0"
+  }
+ ]
+}

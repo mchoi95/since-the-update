@@ -1,0 +1,243 @@
+{
+ "site_url": "https://mchoi95.github.io/since-the-update/",
+ "repo_url": "https://github.com/mchoi95/since-the-update",
+ "apps": [
+  {
+   "id": "claude",
+   "name": "Claude Desktop",
+   "maker": "Anthropic",
+   "about": "An AI assistant.",
+   "kinds": [
+    "assistant"
+   ],
+   "disclosure": "Worth knowing: this site was built by Claude, which Anthropic also makes. Claude Desktop goes through the same rules as every other app here.",
+   "own": [
+    "claude.ai",
+    "claude.com",
+    "anthropic.com",
+    "claudeusercontent.com",
+    "claudemcpcontent.com",
+    "claude.dev",
+    "claude.app",
+    "claude.site",
+    "ant.dev",
+    "clau.de"
+   ],
+   "platforms": {
+    "mac": {
+     "hosts": [
+      "downloads.claude.ai"
+     ],
+     "source": {
+      "type": "feed",
+      "url": "https://downloads.claude.ai/releases/darwin/universal/RELEASES.json",
+      "pattern": "releases/darwin/universal/([0-9.]+)/Claude-([0-9a-f]+)\\.zip",
+      "template": "https://downloads.claude.ai/releases/darwin/universal/{0}/Claude-{1}.zip"
+     }
+    },
+    "win": {
+     "hosts": [
+      "downloads.claude.ai"
+     ],
+     "source": {
+      "type": "feed",
+      "url": "https://downloads.claude.ai/releases/win32/x64/.latest",
+      "pattern": "\"version\":\"([0-9.]+)\",\"hash\":\"([0-9a-f]+)\"",
+      "template": "https://downloads.claude.ai/releases/win32/x64/{0}/Claude-{1}.msix"
+     }
+    }
+   }
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "maker": "OpenAI",
+   "about": "An AI assistant.",
+   "kinds": [
+    "assistant"
+   ],
+   "own": [
+    "openai.com",
+    "chatgpt.com",
+    "oaistatic.com",
+    "oaiusercontent.com",
+    "sora.com",
+    "oaistatsig.com"
+   ],
+   "platforms": {
+    "mac": {
+     "hosts": [
+      "persistent.oaistatic.com"
+     ],
+     "source": {
+      "type": "feed",
+      "url": "https://persistent.oaistatic.com/codex-app-prod/appcast.xml",
+      "pattern": "ChatGPT-darwin-arm64-([0-9.]+)\\.zip",
+      "template": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-{0}.zip"
+     }
+    },
+    "win": {
+     "hosts": [
+      "persistent.oaistatic.com"
+     ],
+     "source": {
+      "type": "redirect",
+      "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix",
+      "archive": "https://persistent.oaistatic.com/codex-app-prod/releases/{version}/ChatGPT-x64.msix"
+     }
+    }
+   }
+  },
+  {
+   "id": "slack",
+   "name": "Slack",
+   "maker": "Salesforce",
+   "about": "Chat and calls for work.",
+   "kinds": [
+    "chat",
+    "calls"
+   ],
+   "own": [
+    "slack.com",
+    "slack-edge.com",
+    "slack-imgs.com",
+    "slack-files.com",
+    "slackb.com",
+    "slack-core.com",
+    "slack-redir.net",
+    "slack-status.com",
+    "slackhq.com",
+    "slack-msgs.com",
+    "slack-gov.com",
+    "slack-gov-dev.com",
+    "slack-mil.com",
+    "slack-mil-dev.com",
+    "salesforce.com",
+    "force.com",
+    "slackdevs.com",
+    "tinyspeck.com"
+   ],
+   "platforms": {
+    "mac": {
+     "hosts": [
+      "slack.com",
+      "downloads.slack-edge.com"
+     ],
+     "source": {
+      "type": "redirect",
+      "url": "https://slack.com/ssb/download-osx-universal",
+      "version_from": "/([0-9.]+)/Slack-"
+     }
+    },
+    "win": {
+     "hosts": [
+      "slack.com",
+      "downloads.slack-edge.com"
+     ],
+     "source": {
+      "type": "redirect",
+      "url": "https://slack.com/ssb/download-win64",
+      "version_from": "/([0-9.]+)/SlackSetup"
+     }
+    }
+   }
+  },
+  {
+   "id": "discord",
+   "name": "Discord",
+   "maker": "Discord",
+   "about": "Chat and calls for groups and games.",
+   "kinds": [
+    "chat",
+    "calls"
+   ],
+   "own": [
+    "discord.com",
+    "discordapp.com",
+    "discordapp.net",
+    "discord.gg",
+    "discord.media",
+    "discord.dev",
+    "discord.gift",
+    "discord.new",
+    "discordstatus.com",
+    "discordsays.com",
+    "discord.co",
+    "dis.gd",
+    "discordactivities.com",
+    "discordmerch.com",
+    "discordpartygames.com",
+    "discordsez.com"
+   ],
+   "platforms": {
+    "mac": {
+     "hosts": [
+      "updates.discord.com",
+      "stable.dl2.discordapp.net"
+     ],
+     "source": {
+      "type": "parts",
+      "url": "https://updates.discord.com/distributions/app/manifests/latest?channel=stable&platform=osx&arch=x64"
+     }
+    },
+    "win": {
+     "hosts": [
+      "updates.discord.com",
+      "stable.dl2.discordapp.net"
+     ],
+     "source": {
+      "type": "parts",
+      "url": "https://updates.discord.com/distributions/app/manifests/latest?channel=stable&platform=win&arch=x64"
+     }
+    }
+   }
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "maker": "Zoom",
+   "about": "Video calls and meetings.",
+   "kinds": [
+    "calls",
+    "chat"
+   ],
+   "own": [
+    "zoom.us",
+    "zoom.com",
+    "zoomgov.com",
+    "zoom.com.cn",
+    "zoom.cn",
+    "zoomus.cn",
+    "zoomcdn.com",
+    "zmtr.us",
+    "zmail.com",
+    "workvivo.com",
+    "zoomdev.us"
+   ],
+   "platforms": {
+    "mac": {
+     "hosts": [
+      "zoom.us",
+      "cdn.zoom.us"
+     ],
+     "source": {
+      "type": "redirect",
+      "url": "https://zoom.us/client/latest/zoomusInstallerFull.pkg",
+      "version_from": "/prod/([0-9.]+)/"
+     }
+    },
+    "win": {
+     "hosts": [
+      "zoom.us",
+      "cdn.zoom.us"
+     ],
+     "source": {
+      "type": "redirect",
+      "url": "https://zoom.us/client/latest/ZoomInstallerFull.msi?archType=x64",
+      "version_from": "/prod/([0-9.]+)/"
+     }
+    }
+   }
+  }
+ ]
+}

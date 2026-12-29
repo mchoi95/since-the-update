@@ -1,0 +1,1091 @@
+{
+ "capabilities": {
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "AddClipboardFormatListener",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/DuiLib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Scintilla.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/UIBase.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoomkit.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPlugin.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPluginIM.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChat.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zUnifyWebViewApp.dll"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/airhost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   }
+  ],
+  "deep-helper": [
+   {
+    "how": "calls",
+    "what": "CreateServiceW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptInstall.exe"
+   },
+   {
+    "how": "declared",
+    "what": "requireAdministrator",
+    "where": "Binary.CleanZoomExe"
+   },
+   {
+    "how": "declared",
+    "what": "requireAdministrator",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptService.exe"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cares.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbase.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/tp.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNetDiagnostic.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/mDNSResponder.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChat.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNetUtils.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetVolumeInformationW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/ZmMojo.dll"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "GetComputerNameExA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/mDNSResponder.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/mDNSResponder.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoom.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/airhost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/viper.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIMeeting.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "Binary.CleanZoomExe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptInstall.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptService.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChat.dll"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/UIBase.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIVideo.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChat.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChatUtils.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPSUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "RegisterRawInputDevices",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/DuiLib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoomkit.dll"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/annoter.dll"
+   }
+  ],
+  "nearby-wifi": [
+   {
+    "how": "calls",
+    "what": "WlanGetNetworkBssList",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridUI.dll"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "Binary.CleanZoomExe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "Binary.CustomActionDll"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F20E054CC674DCCC209CDE88620991A5"
+   },
+   {
+    "how": "calls",
+    "what": "EnumProcesses",
+    "where": "Binary.CleanZoomExe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumProcesses",
+    "where": "Binary.CustomActionDll"
+   },
+   {
+    "how": "calls",
+    "what": "EnumProcesses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F20E054CC674DCCC209CDE88620991A5"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CmmBrowserEngine.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptUwpCapture.dll"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIVideo.dll"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPlugin.dll"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPSUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zoom_meeting_bridge.dll"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "Binary.CleanZoomExe"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "Binary.CustomActionDll"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/UIBase.dll"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/ZmMojo.dll"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F20E054CC674DCCC209CDE88620991A5"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 608253284,
+  "code_files": 0,
+  "engine_bytes": 8637736,
+  "files": 397,
+  "programs": 210
+ },
+ "engine": {},
+ "hidden": {},
+ "hosts": {
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNet.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "aomedia.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/*.dll"
+   ]
+  },
+  "api.box.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipCallCommon.dll"
+   ]
+  },
+  "api.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zUIClientEx.dll"
+   ]
+  },
+  "arxiv.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/onnxruntime-zm.dll"
+   ]
+  },
+  "async.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoApp.dll"
+   ]
+  },
+  "boxy-svg.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChatRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWinRes.dll"
+   ]
+  },
+  "c-ares.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cares.dll"
+   ]
+  },
+  "calendar.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/MailClient.dll"
+   ]
+  },
+  "captive.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll"
+   ]
+  },
+  "captive.onzoom.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll"
+   ]
+  },
+  "captive2.onzoom.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll"
+   ]
+  },
+  "cloudflare-dns.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zKBCrypto.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTKBCrypto.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSIPSDK.dll"
+   ]
+  },
+  "community.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "devfacebook.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "devgoogle.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "devgov.zipow.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "devlog.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "devwww3.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "ea.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CmmBrowserEngine.dll"
+   ]
+  },
+  "etherx.jabber.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/XmppDll.dll"
+   ]
+  },
+  "events.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "explore.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPSUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneUI.dll"
+   ]
+  },
+  "ezgif.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChatRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipcallRes.dll"
+   ]
+  },
+  "facebook.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "file.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoApp.dll"
+   ]
+  },
+  "gointegrations.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIMeeting.dll"
+   ]
+  },
+  "google.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "graph.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "graph.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipCallCommon.dll"
+   ]
+  },
+  "ieeexplore.ieee.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/onnxruntime-zm.dll"
+   ]
+  },
+  "integrations.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIMeeting.dll"
+   ]
+  },
+  "jabber.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/XmppDll.dll"
+   ]
+  },
+  "log.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "logfiles.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "logfiles.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "logfiles.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "meet.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/*.exe",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll"
+   ]
+  },
+  "nws.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "people.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "peoplehub.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zUIClientEx.dll"
+   ]
+  },
+  "polling.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "profilecard.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "ringcentral.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "st1.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   ]
+  },
+  "support.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe"
+   ]
+  },
+  "support.workvivo.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "support.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAppUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll"
+   ]
+  },
+  "support.zoom.us": {
+   "kind": "own",
+   "where": [
+    "!_StringData",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPlugin.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "support.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zUIClient.dll"
+   ]
+  },
+  "urldefense.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPlugin.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll"
+   ]
+  },
+  "urldefense.proofpoint.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPlugin.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll"
+   ]
+  },
+  "urldefense.us": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll"
+   ]
+  },
+  "www.dns-sd.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/mDNSResponder.dll"
+   ]
+  },
+  "www.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/XmppDll.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "www.figma.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneRes.dll"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUIPlugin.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/MailClient.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPreMeetingApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipCallCommon.dll"
+   ]
+  },
+  "www.mysite.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWinRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/language/zLang_all.dll"
+   ]
+  },
+  "www.winimage.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbase.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChatUtils.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zUnifyWebViewApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zmScheduler.dll"
+   ]
+  },
+  "www.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChat.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCommonChatRes.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNet.dll"
+   ]
+  },
+  "www.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebService.dll"
+   ]
+  },
+  "www.zoomus.cn": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoApp.dll"
+   ]
+  },
+  "www3.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/ssb_sdk.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zAuthService.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMsgAppCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "xml.avaya.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipCallCommon.dll"
+   ]
+  },
+  "zdm.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "zdm.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "zdm.zoomgovdev.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "zmail.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/MailClient.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zMailUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   ]
+  },
+  "zmail.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/MailClient.dll"
+   ]
+  },
+  "zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNetUtils.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoUI.dll"
+   ]
+  },
+  "zoom.com.cn": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNetUtils.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/ZWPAgent.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoom.exe"
+   ]
+  },
+  "zoomeu.qualtrics.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridUI.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneUI.dll"
+   ]
+  },
+  "zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zWebServiceCommon.dll"
+   ]
+  },
+  "zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneHybridCommon.dll",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipCallCommon.dll"
+   ]
+  }
+ },
+ "ignored_hosts": 50,
+ "inner_version": null,
+ "rules": 1,
+ "service_code": {},
+ "signed_by_team": []
+}

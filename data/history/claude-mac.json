@@ -1,0 +1,105 @@
+{
+ "key": "claude-mac",
+ "releases": [
+  {
+   "facts": "facts/claude-mac/19.28495.1.json",
+   "fetched": [
+    "https://downloads.claude.ai/releases/darwin/universal/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.zip"
+   ],
+   "modified": "Tue, 15 Dec 2026 17:16:29 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:37Z",
+   "sha256": "6239450fffb2a35dbaf8fb0980939da09f403fdaf211896263d9da17af4e0721",
+   "size": 435331246,
+   "slug": "19.28495.1",
+   "url": "https://downloads.claude.ai/releases/darwin/universal/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.zip",
+   "version": "19.28495.1"
+  },
+  {
+   "compared_to": "19.28495.1",
+   "facts": "facts/claude-mac/19.39161.8.json",
+   "fetched": [
+    "https://downloads.claude.ai/releases/darwin/universal/19.39161.8/Claude-12f85a5da9cdb4a74c9007de217bc50cf2858d31.zip"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Look in the app's settings for a privacy or usage-data switch. If you want a clear answer, ask the company.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "sentry_key",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/aboutWindow.js"
+      }
+     ],
+     "group": "hidden",
+     "id": "unlisted:Sentry",
+     "label": "I can't tell",
+     "means": "Reports may be switched off, sent through the company's own servers, or sent to an address set while the app is running. The files don't tell me which.",
+     "normal": "Common. Companies move or switch off reporting all the time.",
+     "text": "The code for sending crash reports to Sentry is in the app, but I can't see an address for it. An earlier version spelled out the address. This one doesn't.",
+     "title": "Where Sentry reports would go",
+     "usual": true
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "amazon.com",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-fzmhozmf.js"
+      },
+      {
+       "how": "address",
+       "what": "google.com",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-fzmhozmf.js"
+      },
+      {
+       "how": "address",
+       "what": "hcaptcha.com",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-fzmhozmf.js"
+      },
+      {
+       "how": "address",
+       "what": "illustrativemathematics.org",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c14958c95-*.js"
+      },
+      {
+       "how": "address",
+       "what": "openscied.org",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c14958c95-*.js"
+      },
+      {
+       "how": "address",
+       "what": "sts.windows.net",
+       "where": "Claude.app/Contents/Resources/app.asar/resources/office365-mcp/*.mjs"
+      },
+      {
+       "how": "address",
+       "what": "www.facebook.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/shared-160-*.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found 7 new addresses I haven't seen in this app before. They could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Mon, 28 Dec 2026 03:13:28 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:37Z",
+   "sha256": "5dce62c04e14fc34322ad78f3095575c3be5b5f7d1e5cd261fead940c27dff7d",
+   "size": 441062572,
+   "slug": "19.39161.8",
+   "url": "https://downloads.claude.ai/releases/darwin/universal/19.39161.8/Claude-12f85a5da9cdb4a74c9007de217bc50cf2858d31.zip",
+   "version": "19.39161.8"
+  }
+ ]
+}

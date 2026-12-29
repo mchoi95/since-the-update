@@ -1,0 +1,703 @@
+{
+ "_note": "One table for every company. 'services' lists the exact addresses that receive data, not company home pages: an app that mentions a brand isn't sending it anything. 'ignore' lists documentation, standards and licence text, so they never raise an alarm. Matching is on the end of the name.",
+ "services": [
+  {
+   "kind": "crash",
+   "name": "Sentry",
+   "match": [
+    "ingest.sentry.io",
+    "ingest.us.sentry.io",
+    "ingest.de.sentry.io"
+   ],
+   "code": "sentry_key"
+  },
+  {
+   "kind": "crash",
+   "name": "Bugsnag",
+   "match": [
+    "notify.bugsnag.com",
+    "sessions.bugsnag.com"
+   ]
+  },
+  {
+   "kind": "crash",
+   "name": "Rollbar",
+   "match": [
+    "api.rollbar.com"
+   ]
+  },
+  {
+   "kind": "crash",
+   "name": "BugSplat",
+   "match": [
+    "crash.bugsplat.com"
+   ]
+  },
+  {
+   "kind": "crash",
+   "name": "Backtrace",
+   "match": [
+    "submit.backtrace.io"
+   ]
+  },
+  {
+   "kind": "crash",
+   "name": "Firebase Crashlytics",
+   "match": [
+    "crashlyticsreports-pa.googleapis.com",
+    "firebasecrashlytics.googleapis.com",
+    "settings.crashlytics.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Segment",
+   "match": [
+    "api.segment.io",
+    "cdn.segment.com",
+    "api.segment.com",
+    "segmentapis.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Amplitude",
+   "match": [
+    "api.amplitude.com",
+    "api2.amplitude.com",
+    "api.eu.amplitude.com",
+    "api.lab.amplitude.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Mixpanel",
+   "match": [
+    "api.mixpanel.com",
+    "api-js.mixpanel.com",
+    "decide.mixpanel.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Datadog",
+   "match": [
+    "browser-intake-datadoghq.com",
+    "browser-intake-us5-datadoghq.com",
+    "browser-intake-us3-datadoghq.com",
+    "browser-intake-datadoghq.eu",
+    "http-intake.logs.datadoghq.com",
+    "http-intake.logs.us5.datadoghq.com"
+   ],
+   "code": "dd-api-key"
+  },
+  {
+   "kind": "measure",
+   "name": "Microsoft usage data",
+   "match": [
+    "events.data.microsoft.com",
+    "vortex.data.microsoft.com",
+    "applicationinsights.io",
+    "applicationinsights.azure.com",
+    "dc.services.visualstudio.com"
+   ]
+  },
+  {
+   "kind": "experiments",
+   "name": "Microsoft Experimentation",
+   "match": [
+    "exp-tas.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Google Analytics",
+   "match": [
+    "google-analytics.com",
+    "analytics.google.com",
+    "googletagmanager.com",
+    "app-measurement.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "PostHog",
+   "match": [
+    "i.posthog.com",
+    "app.posthog.com",
+    "us.posthog.com",
+    "eu.posthog.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Snowplow",
+   "match": [
+    "collector.snowplow.io"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "RudderStack",
+   "match": [
+    "dataplane.rudderstack.com",
+    "api.rudderstack.com",
+    "cdn.rudderlabs.com"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "New Relic",
+   "match": [
+    "nr-data.net"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Honeycomb",
+   "match": [
+    "api.honeycomb.io"
+   ]
+  },
+  {
+   "kind": "measure",
+   "name": "Heap",
+   "match": [
+    "cdn.heapanalytics.com"
+   ]
+  },
+  {
+   "kind": "replay",
+   "name": "FullStory",
+   "match": [
+    "edge.fullstory.com",
+    "rs.fullstory.com"
+   ]
+  },
+  {
+   "kind": "replay",
+   "name": "Hotjar",
+   "match": [
+    "static.hotjar.com",
+    "script.hotjar.com",
+    "insights.hotjar.com",
+    "hotjar.io"
+   ]
+  },
+  {
+   "kind": "replay",
+   "name": "LogRocket",
+   "match": [
+    "logrocket.io",
+    "lr-ingest.io",
+    "lr-in.com"
+   ]
+  },
+  {
+   "kind": "replay",
+   "name": "Microsoft Clarity",
+   "match": [
+    "clarity.ms"
+   ]
+  },
+  {
+   "kind": "experiments",
+   "name": "Statsig",
+   "match": [
+    "statsigapi.net",
+    "featuregates.org",
+    "featureassets.org",
+    "prodregistryv2.org",
+    "api.statsig.com"
+   ],
+   "code": "statsig-api-key"
+  },
+  {
+   "kind": "experiments",
+   "name": "LaunchDarkly",
+   "match": [
+    "events.launchdarkly.com",
+    "app.launchdarkly.com",
+    "clientstream.launchdarkly.com",
+    "clientsdk.launchdarkly.com"
+   ]
+  },
+  {
+   "kind": "experiments",
+   "name": "Optimizely",
+   "match": [
+    "logx.optimizely.com",
+    "cdn.optimizely.com"
+   ]
+  },
+  {
+   "kind": "ads",
+   "name": "Google advertising",
+   "match": [
+    "doubleclick.net",
+    "googleadservices.com",
+    "googlesyndication.com"
+   ]
+  },
+  {
+   "kind": "ads",
+   "name": "Meta advertising",
+   "match": [
+    "connect.facebook.net"
+   ]
+  },
+  {
+   "kind": "ads",
+   "name": "AppsFlyer",
+   "match": [
+    "appsflyersdk.com",
+    "events.appsflyer.com",
+    "inapps.appsflyer.com",
+    "websdk.appsflyer.com"
+   ]
+  },
+  {
+   "kind": "ads",
+   "name": "Adjust",
+   "match": [
+    "app.adjust.com",
+    "adjust.world"
+   ]
+  },
+  {
+   "kind": "ads",
+   "name": "Branch",
+   "match": [
+    "api.branch.io",
+    "api2.branch.io",
+    "bnc.lt"
+   ]
+  },
+  {
+   "kind": "ads",
+   "name": "TikTok advertising",
+   "match": [
+    "analytics.tiktok.com"
+   ]
+  },
+  {
+   "kind": "messages",
+   "name": "Braze",
+   "match": [
+    "sdk.braze.com",
+    "sdk.braze.eu",
+    "sdk.iad-01.braze.com",
+    "sdk.iad-02.braze.com",
+    "sdk.iad-03.braze.com",
+    "sdk.iad-04.braze.com",
+    "sdk.iad-05.braze.com",
+    "sdk.iad-06.braze.com",
+    "sdk.iad-07.braze.com",
+    "sdk.iad-08.braze.com",
+    "sdk.fra-01.braze.eu",
+    "sdk.fra-02.braze.eu",
+    "js.appboycdn.com"
+   ]
+  },
+  {
+   "kind": "support",
+   "name": "Intercom",
+   "match": [
+    "widget.intercom.io",
+    "api-iam.intercom.io",
+    "js.intercomcdn.com"
+   ]
+  },
+  {
+   "kind": "support",
+   "name": "Zendesk",
+   "match": [
+    "static.zdassets.com",
+    "ekr.zdassets.com"
+   ]
+  },
+  {
+   "kind": "payments",
+   "name": "Stripe",
+   "match": [
+    "js.stripe.com",
+    "api.stripe.com",
+    "m.stripe.network",
+    "checkout.stripe.com"
+   ]
+  },
+  {
+   "kind": "payments",
+   "name": "PayPal",
+   "match": [
+    "api.paypal.com",
+    "paypalobjects.com",
+    "braintreegateway.com",
+    "braintree-api.com"
+   ]
+  }
+ ],
+ "kinds": {
+  "crash": {
+   "title": "crash reports",
+   "could": "It could send a report to {name} when something goes wrong.",
+   "means": "Crash reports usually include your type of computer and what the app was doing. They can sometimes catch personal details by accident.",
+   "normal": "Very common. Most apps use a service like this.",
+   "attention": 1
+  },
+  "measure": {
+   "title": "usage measuring",
+   "could": "It could send information about how you use the app to {name}.",
+   "means": "{name} is another company that helps app makers count clicks, visits and features used.",
+   "normal": "Common, but it's a second company involved in what you do. Look for it in the privacy policy.",
+   "attention": 3
+  },
+  "replay": {
+   "title": "session replay",
+   "could": "It could send a recording of how you move around inside the app to {name}.",
+   "means": "Services like this can replay what you did in the app's window. Makers can choose to hide the text.",
+   "normal": "More common on websites than in desktop apps.",
+   "attention": 4
+  },
+  "experiments": {
+   "title": "feature testing",
+   "could": "It could ask {name} which features to show you, and report back.",
+   "means": "This lets a company switch features on for some people and not others, without an update.",
+   "normal": "Very common. It also means an app can change without a new version I could check.",
+   "attention": 2
+  },
+  "ads": {
+   "title": "advertising",
+   "could": "It could contact {name}, which measures or targets advertising.",
+   "means": "Companies use this to learn which adverts bring people to an app.",
+   "normal": "Common on phones and websites. Less common in desktop apps you sign in to.",
+   "attention": 4
+  },
+  "messages": {
+   "title": "in-app messages",
+   "could": "It could contact {name}, which sends in-app messages and reminders.",
+   "means": "Services like this decide which prompts to show you, based on what you do.",
+   "normal": "Common.",
+   "attention": 2
+  },
+  "support": {
+   "title": "help and support",
+   "could": "It could contact {name}, which runs help chats.",
+   "means": "What you write in a help chat may be held by {name} as well as the app's maker.",
+   "normal": "Common.",
+   "attention": 1
+  },
+  "payments": {
+   "title": "payments",
+   "could": "It could contact {name} to take a payment.",
+   "means": "Payment companies also collect device details to spot fraud.",
+   "normal": "Normal for apps with a paid plan.",
+   "attention": 1
+  }
+ },
+ "ignore": {
+  "standards": [
+   "w3.org",
+   "xmlsoap.org",
+   "schemas.microsoft.com",
+   "schemas.openxmlformats.org",
+   "json-schema.org",
+   "ietf.org",
+   "rfc-editor.org",
+   "whatwg.org",
+   "unicode.org",
+   "iana.org",
+   "ecma-international.org",
+   "tc39.es",
+   "tc39.github.io",
+   "purl.org",
+   "xmlns.com",
+   "iptc.org",
+   "ns.adobe.com",
+   "opengis.net",
+   "oasis-open.org",
+   "khronos.org",
+   "iso.org",
+   "ogp.me",
+   "schema.org",
+   "openid.net",
+   "schemastore.org",
+   "schemas.android.com",
+   "semver.org",
+   "yaml.org",
+   "spec.commonmark.org",
+   "commonmark.org",
+   "opentelemetry.io",
+   "graphql.org",
+   "relaxng.org",
+   "docbook.org",
+   "cipa.jp",
+   "aiim.org",
+   "npes.org",
+   "datatracker.ietf.org",
+   "standards.iso.org",
+   "encoding.spec.whatwg.org",
+   "gimp.org",
+   "inkscape.org",
+   "sodipodi.sourceforge.net",
+   "openxmlformats.org",
+   "exslt.org",
+   "daisy.org",
+   "idpf.org",
+   "globalprivacycontrol.org"
+  ],
+  "developer help": [
+   "github.com",
+   "github.io",
+   "githubusercontent.com",
+   "gitlab.com",
+   "bitbucket.org",
+   "npmjs.com",
+   "npmjs.org",
+   "npm.im",
+   "yarnpkg.com",
+   "unpkg.com",
+   "jsdelivr.net",
+   "nodejs.org",
+   "developer.mozilla.org",
+   "mdn.io",
+   "mozilla.org",
+   "stackoverflow.com",
+   "stackexchange.com",
+   "reactjs.org",
+   "react.dev",
+   "redux.js.org",
+   "redux-toolkit.js.org",
+   "js.org",
+   "electronjs.org",
+   "typescriptlang.org",
+   "webpack.js.org",
+   "babeljs.io",
+   "chromium.org",
+   "crbug.com",
+   "chromestatus.com",
+   "web.dev",
+   "v8.dev",
+   "developer.apple.com",
+   "docs.microsoft.com",
+   "learn.microsoft.com",
+   "msdn.microsoft.com",
+   "go.microsoft.com",
+   "aka.ms",
+   "developers.google.com",
+   "developer.chrome.com",
+   "docs.sentry.io",
+   "sentry.io",
+   "docs.rs",
+   "crates.io",
+   "rust-lang.org",
+   "golang.org",
+   "go.dev",
+   "python.org",
+   "pypi.org",
+   "readthedocs.io",
+   "readthedocs.org",
+   "wikipedia.org",
+   "wikimedia.org",
+   "medium.com",
+   "blogspot.com",
+   "blog.",
+   "docs.",
+   "lodash.com",
+   "underscorejs.org",
+   "jquery.com",
+   "jquery.org",
+   "momentjs.com",
+   "momentjs.org",
+   "fb.me",
+   "goo.gl",
+   "bit.ly",
+   "git.io",
+   "tinyurl.com",
+   "youtu.be",
+   "caniuse.com",
+   "jsperf.com",
+   "jsfiddle.net",
+   "codepen.io",
+   "codesandbox.io",
+   "eslint.org",
+   "prettier.io",
+   "tailwindcss.com",
+   "radix-ui.com",
+   "zod.dev",
+   "lexical.dev",
+   "tiptap.dev",
+   "prosemirror.net",
+   "codemirror.net",
+   "highlightjs.org",
+   "mathjax.org",
+   "katex.org",
+   "mermaid.js.org",
+   "d3js.org",
+   "vitejs.dev",
+   "vite.dev",
+   "rollupjs.org",
+   "swift.org",
+   "llvm.org",
+   "gnu.org",
+   "kernel.org",
+   "freedesktop.org",
+   "sqlite.org",
+   "zlib.net",
+   "openssl.org",
+   "curl.se",
+   "curl.haxx.se",
+   "ffmpeg.org",
+   "videolan.org",
+   "boost.org",
+   "cmake.org",
+   "qt.io",
+   "json.org",
+   "date-fns.org",
+   "feross.org",
+   "sindresorhus.com",
+   "tidelift.com",
+   "opencollective.com",
+   "patreon.com",
+   "paulmillr.com",
+   "dominictarr.com",
+   "substack.net",
+   "mths.be",
+   "bugs.webkit.org",
+   "webkit.org",
+   "mozilla.github.io",
+   "mui.com",
+   "material-ui.com",
+   "formatjs.io",
+   "messageformat.github.io",
+   "peggyjs.org",
+   "pegjs.org",
+   "ajv.js.org",
+   "marked.js.org",
+   "nextjs.org",
+   "vercel.app",
+   "tanstack.com",
+   "grpc.io",
+   "protobuf.dev",
+   "modelcontextprotocol.io",
+   "sentry.dev",
+   "knaldtech.com",
+   "reactrouter.com",
+   "lesselements.com",
+   "spotlightjs.com",
+   "shadertoy.com",
+   "webrtc.org",
+   "googlesource.com"
+  ],
+  "licences": [
+   "opensource.org",
+   "apache.org",
+   "creativecommons.org",
+   "spdx.org",
+   "fsf.org",
+   "scripts.sil.org",
+   "openfontlicense.org",
+   "mit-license.org",
+   "unlicense.org",
+   "choosealicense.com",
+   "bsd-license.org",
+   "opendatacommons.org",
+   "eclipse.org",
+   "polyformproject.org"
+  ],
+  "certificates": [
+   "digicert.com",
+   "verisign.com",
+   "symcb.com",
+   "symcd.com",
+   "symantec.com",
+   "thawte.com",
+   "globalsign.com",
+   "globalsign.net",
+   "sectigo.com",
+   "usertrust.com",
+   "comodoca.com",
+   "comodo.com",
+   "entrust.net",
+   "godaddy.com",
+   "letsencrypt.org",
+   "lencr.org",
+   "geotrust.com",
+   "certum.pl",
+   "ssl.com",
+   "quovadisglobal.com",
+   "identrust.com",
+   "swisssign.net",
+   "ocsp.apple.com",
+   "crl.apple.com",
+   "certs.apple.com",
+   "www.apple.com",
+   "crl.microsoft.com",
+   "www.microsoft.com",
+   "pki.goog",
+   "amazontrust.com",
+   "startssl.com",
+   "wosign.com",
+   "trustwave.com",
+   "buypass.com",
+   "starfieldtech.com",
+   "certigna.fr",
+   "izenpe.com",
+   "accv.es",
+   "e-szigno.hu",
+   "microsec.e-szigno.hu",
+   "netlock.hu",
+   "firmaprofesional.com",
+   "dhimyotis.com",
+   "chambersign.org",
+   "certplus.com",
+   "trustcenter.de",
+   "d-trust.net",
+   "telesec.de",
+   "twca.com.tw",
+   "hongkongpost.gov.hk",
+   "cfca.com.cn",
+   "sheca.com",
+   "globaltrust.eu",
+   "harica.gr",
+   "disig.sk",
+   "actalis.it",
+   "anf.es"
+  ],
+  "placeholders": [
+   "example.com",
+   "example.org",
+   "example.net",
+   "localhost",
+   "test",
+   "local",
+   "localdomain",
+   "foo.com",
+   "bar.com",
+   "baz.com",
+   "acme.com",
+   "yourdomain.com",
+   "your-domain.com",
+   "mydomain.com",
+   "domain.com",
+   "website.com",
+   "site.com",
+   "company.com",
+   "host.com",
+   "server.com",
+   "a.com",
+   "b.com",
+   "x.com.invalid",
+   "invalid",
+   "contoso.com",
+   "contoso.sharepoint.com",
+   "fabrikam.com",
+   "evil.com",
+   "attacker.com",
+   "abc.com",
+   "xyz.com",
+   "myapp.com"
+  ]
+ },
+ "test_servers": "Addresses on a company's own domains whose names say they're for its staff to test with. They're skipped, and only when the domain belongs to the app's maker."
+}

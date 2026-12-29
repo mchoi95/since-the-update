@@ -1,0 +1,2 @@
+Pocket Notes 1.0.0
+- First release. Write, keep and delete short notes.

@@ -1,0 +1,50 @@
+{
+ "key": "discord-mac",
+ "releases": [
+  {
+   "facts": "facts/discord-mac/0.0.428.json",
+   "fetched": [
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_desktop_core/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_erlpack/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_intents/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_notifications/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_spellcheck/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_utils/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/discord_voice/1/full.distro"
+   ],
+   "modified": "Mon, 14 Dec 2026 18:44:05 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:41Z",
+   "sha256": "8d4d3091ba8e493935415f7bc43eebfaf5bab9315afd2416064c6323abbc13f0",
+   "size": 219862380,
+   "slug": "0.0.428",
+   "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.428/full.distro",
+   "version": "0.0.428"
+  },
+  {
+   "compared_to": "0.0.428",
+   "facts": "facts/discord-mac/0.0.429.json",
+   "fetched": [
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_desktop_core/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_erlpack/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_intents/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_notifications/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_spellcheck/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_utils/1/full.distro",
+    "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/discord_voice/1/full.distro"
+   ],
+   "findings": [],
+   "level": "quiet",
+   "modified": "Fri, 18 Dec 2026 14:08:42 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:41Z",
+   "sha256": "3e01cc533f93ddc13227575875ed2cc1dbc8cf215f50912a33ee772001bc1a64",
+   "size": 220105621,
+   "slug": "0.0.429",
+   "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.429/full.distro",
+   "version": "0.0.429"
+  }
+ ]
+}

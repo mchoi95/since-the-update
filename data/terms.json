@@ -1,0 +1,77 @@
+{
+ "lead": "They could be. Four of the five have a rule against taking the app apart, and those rules are worded broadly.",
+ "intro": [
+  "This site reads what's openly inside the official download, the way you might read a label. It doesn't recover code, unlock anything or get around protections. That's meant to stay clear of these rules, but a company could see it differently.",
+  "I read these pages on 29 December 2026. The quotes are short extracts. This isn't legal advice, and nobody at these companies has approved this site. If you work for one of them and want something corrected or removed, please say so on GitHub, using the \"Tell me I'm wrong\" link below."
+ ],
+ "apps": [
+  {
+   "name": "Claude Desktop",
+   "title": "Anthropic Consumer Terms",
+   "url": "https://www.anthropic.com/legal/consumer-terms",
+   "dated": ", effective 8 October 2025",
+   "quotes": [
+    {
+     "about": "On taking it apart, users may not:",
+     "text": "decompile, reverse engineer, disassemble, or otherwise reduce our Services to human-readable form, except when these restrictions are prohibited by applicable law."
+    },
+    {
+     "about": "On automatic access, users may not:",
+     "text": "access the Services through automated or non-human means"
+    }
+   ],
+   "reading": "\"Human-readable form\" is broad. The daily check also downloads the app automatically. The second rule seems aimed at using Claude itself, but it doesn't say so."
+  },
+  {
+   "name": "ChatGPT",
+   "title": "OpenAI Terms of Use",
+   "url": "https://openai.com/policies/row-terms-of-use/",
+   "dated": ", effective 1 January 2026",
+   "quotes": [
+    {
+     "about": "Users may not:",
+     "text": "reverse engineer, decompile or discover the source code or underlying components of our Services, including our models, algorithms, or systems (except to the extent this restriction is prohibited by applicable law)."
+    }
+   ],
+   "reading": "\"Underlying components\" is broad, and could be read to cover noting which parts an app contains."
+  },
+  {
+   "name": "Slack",
+   "title": "Slack User Terms of Service",
+   "url": "https://slack.com/terms-of-service/user",
+   "dated": ", effective 17 February 2023",
+   "quotes": [],
+   "reading": "I didn't find a rule about taking the app apart in Slack's user terms, acceptable use policy or main services page. A company that pays for Slack may have agreed to more than that."
+  },
+  {
+   "name": "Discord",
+   "title": "Discord Terms of Service",
+   "url": "https://discord.com/terms",
+   "dated": ", effective 15 December 2026",
+   "quotes": [
+    {
+     "about": "On taking it apart:",
+     "text": "You also may not reverse engineer or decompile our software or services, attempt to do so, or assist anyone in doing so, unless you have our written consent or applicable law permits it."
+    },
+    {
+     "about": "On automatic access, users may not be:",
+     "text": "scraping our services without our written consent, including by using any robot, spider, crawler, scraper, or other automatic device, process, or software"
+    }
+   ],
+   "reading": "The daily check asks Discord's update server which version is newest. I don't collect anything from Discord's chats or accounts."
+  },
+  {
+   "name": "Zoom",
+   "title": "Zoom Terms of Service",
+   "url": "https://www.zoom.com/en/trust/terms/",
+   "dated": ", effective 7 December 2026",
+   "quotes": [
+    {
+     "about": "Users may not:",
+     "text": "modify, customize, disassemble, decompile, prepare derivative works of, create improvements, derive innovations from, reverse engineer, or attempt to gain access to any underlying technology of the Services or Software"
+    }
+   ],
+   "reading": "This is the strictest of the five. \"Attempt to gain access to any underlying technology\" has no exception for what the law allows in the part I read."
+  }
+ ]
+}

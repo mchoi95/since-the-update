@@ -1,0 +1,102 @@
+{
+ "key": "slack-win",
+ "releases": [
+  {
+   "facts": "facts/slack-win/4.49.89.json",
+   "fetched": [
+    "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.49.89/SlackSetup.exe"
+   ],
+   "modified": "Wed, 22 Apr 2026 17:30:17 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:40Z",
+   "sha256": "6051c300e186af8289eed6d3401e2bac012914137896e68701ffc601804f8945",
+   "size": 151153728,
+   "slug": "4.49.89",
+   "url": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.49.89/SlackSetup.exe",
+   "version": "4.49.89"
+  },
+  {
+   "compared_to": "4.49.89",
+   "facts": "facts/slack-win/4.52.182.json",
+   "fetched": [
+    "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.52.182/SlackSetup.exe"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "browser.sentry-cdn.com",
+       "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/component-preload-entry-point.bundle.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found one new address I haven't seen in this app before. It could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    },
+    {
+     "attention": 1,
+     "do": "Nothing to do.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "auth.tinyspeck.com",
+       "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+      },
+      {
+       "how": "address",
+       "what": "tinyspeck.slack.com",
+       "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/net-log-window.bundle.js"
+      },
+      {
+       "how": "address",
+       "what": "toolbelt.tinyspeck.com",
+       "where": "slack-*-full.nupkg/lib/net45/resources/app.asar/dist/main.bundle.cjs"
+      }
+     ],
+     "group": "talk",
+     "id": "host:own",
+     "label": "it could do this",
+     "means": "This is usually a new feature or a moved service. It doesn't bring in another company.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "It could contact 3 new addresses the company runs itself.",
+     "title": "New addresses belonging to the company",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Tue, 20 Oct 2026 08:27:52 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:40Z",
+   "sha256": "e42dba9622a297106f16a11f148c86e08beeeea6fe5bfd63de4c606b513ab184",
+   "size": 166876224,
+   "slug": "4.52.182",
+   "url": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.52.182/SlackSetup.exe",
+   "version": "4.52.182"
+  },
+  {
+   "compared_to": "4.52.182",
+   "facts": "facts/slack-win/4.53.304.json",
+   "fetched": [
+    "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.304/SlackSetup.exe"
+   ],
+   "findings": [],
+   "level": "quiet",
+   "modified": "Thu, 03 Dec 2026 02:28:44 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:40Z",
+   "sha256": "b8c881c92bd1881848dbbd8f09a3cf7198bbef4bce3f1f57354e6fc5517f940d",
+   "size": 166856256,
+   "slug": "4.53.304",
+   "url": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.304/SlackSetup.exe",
+   "version": "4.53.304"
+  }
+ ]
+}

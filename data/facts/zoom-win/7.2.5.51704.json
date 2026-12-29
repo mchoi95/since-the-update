@@ -1,0 +1,1288 @@
+{
+ "capabilities": {
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "AddClipboardFormatListener",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2FF0CC364B86499283D79A6F113D76E2"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5D1F9EE6186B4263A301F06E9F6F17A1"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6F96CC1CD0704d81B33624B0B77C80EA"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_79C6C4D59D9E4f47B4B0EDF030D8CF3B"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A8EAC2FB47FB41f49AEA1DDA391ECE66"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_D5B50A7BD05A4a219D85A5402CCF7B35"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_D649CE213DD34d0a910B2355B8274BFC"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_EE9F38D2A71143fdA6FC75A03FA75087"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_60A362BF8FB242c5B57CB1EA4911CFFF"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CF5A428BA1D64a2599F37996978C6539"
+   },
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_EAF4AAA329F44cd9B724D08EB526D4BD"
+   }
+  ],
+  "deep-helper": [
+   {
+    "how": "calls",
+    "what": "CreateServiceW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F6AF92A466C640a585B01FD7F0E60FA8"
+   },
+   {
+    "how": "declared",
+    "what": "requireAdministrator",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_492FF466D8204a118EF371FA33BFD46B"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2DCBE48046034f348881945464DE692A"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_487CE01828DE4b00BA54D862006F6B7F"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_83D0B79380A442158B02FFFBDA21C39C"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersAddresses",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_D41504546B5A46a187A9C3F16A684B94"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_13904DA566C2480bAE8AAB36FC6F7E78"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_470E5C5CE27E49d8B18497907C2CCBEC"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_87925DE07BE34673A6A85916153CDE9E"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A4585AFFB5674346B8B86A14D9D130FF"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A8EAC2FB47FB41f49AEA1DDA391ECE66"
+   },
+   {
+    "how": "calls",
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CB745B5EFC11447288AC017DC0D7C01A"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_27F03AC71AFF4d9f9B070B0956AE5057"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_27F03AC71AFF4d9f9B070B0956AE5057"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_18E11DCAFA244adc90AC906D56420D5E"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2FF0CC364B86499283D79A6F113D76E2"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_46BD6C9698D8455fAD16D1E4BE4BD4E7"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5B4B47B5A31B439d85434FCD186D6101"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_60A362BF8FB242c5B57CB1EA4911CFFF"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_1EC8FC5BBC8E42c983947AEC095695BA"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_08BDEF7DFAC940c7A38584BF995485AC"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E094AF4328148b699FAED68687CAAA0"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E23D66986E04382A67C39B4ACC55BB7"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_119011876CD546db861D9ECFD517C281"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_13286441ABE544d78F114419EC925B45"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_15C3D61015774e3bBD66AB825947E0EF"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_166A9A60AD484ed2ACBABCE581BE1797"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_1C2A512B4A5F4512B9176F2D755D1DD4"
+   },
+   {
+    "how": "calls",
+    "what": "GlobalMemoryStatusEx",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
+   },
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A8EAC2FB47FB41f49AEA1DDA391ECE66"
+   },
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4F5BE31DCD93409cAEFC196859590EDF"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A8EAC2FB47FB41f49AEA1DDA391ECE66"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A97B4B5F478F41cf93A8F76B2FD5FCF0"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_AB846DB838704eb29B5C1FAE738AB503"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   },
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BFB11D970BB944ca9ACCC209EF9E4780"
+   },
+   {
+    "how": "calls",
+    "what": "RegisterRawInputDevices",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CF5A428BA1D64a2599F37996978C6539"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5D1F9EE6186B4263A301F06E9F6F17A1"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6F96CC1CD0704d81B33624B0B77C80EA"
+   }
+  ],
+  "nearby-wifi": [
+   {
+    "how": "calls",
+    "what": "WlanGetNetworkBssList",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_87925DE07BE34673A6A85916153CDE9E"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "Binary.CustomActionDll"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_15E8AC7714404e62A97E6B6D095299DC"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_18E11DCAFA244adc90AC906D56420D5E"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_1BA158A6C0A543d78BC149E96EB7F235"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_1EC8FC5BBC8E42c983947AEC095695BA"
+   },
+   {
+    "how": "calls",
+    "what": "EnumProcesses",
+    "where": "Binary.CustomActionDll"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2CDC72A9038A4f3b9FD8E73C247A1594"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5B9CEF4399AE4934AD77115F63350525"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_693BA8C395914cfbBD23DA21C6D8A417"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A97B4B5F478F41cf93A8F76B2FD5FCF0"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_AB846DB838704eb29B5C1FAE738AB503"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CF5A428BA1D64a2599F37996978C6539"
+   },
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_E013938A34C945d4ACD83450A311361E"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "Binary.CustomActionDll"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_46BD6C9698D8455fAD16D1E4BE4BD4E7"
+   },
+   {
+    "how": "calls",
+    "what": "CurrentVersion\\Run",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F20E054CC674DCCC209CDE88620991A5"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 588485397,
+  "code_files": 0,
+  "engine_bytes": 0,
+  "files": 4095,
+  "programs": 265
+ },
+ "engine": {},
+ "hidden": {
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_0163094761DD40f9B0B7B6A43C083633": {
+   "kind": "unreadable-file",
+   "size": 9054,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0163094761DD40f9B0B7B6A43C083633"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_03D867A8DD4E42df9857DE4BF8D4B4DC": {
+   "kind": "unreadable-file",
+   "size": 263889,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_03D867A8DD4E42df9857DE4BF8D4B4DC"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_05E71481CED540328EB1F4EC8B13FFB6": {
+   "kind": "unreadable-file",
+   "size": 1799,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_05E71481CED540328EB1F4EC8B13FFB6"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_146C1BEBCF58405c83A5AA2CC4572569": {
+   "kind": "unreadable-file",
+   "size": 49464,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_146C1BEBCF58405c83A5AA2CC4572569"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_1F7047CF30F54e5dB33959A24EC655C9": {
+   "kind": "unreadable-file",
+   "size": 1816,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_1F7047CF30F54e5dB33959A24EC655C9"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_21C5E319DF2640c59BA5249170190D1E": {
+   "kind": "unreadable-file",
+   "size": 4282,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_21C5E319DF2640c59BA5249170190D1E"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_3BB6A8D86BE24b81BCB13C30044EA8BE": {
+   "kind": "unreadable-file",
+   "size": 9590,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_3BB6A8D86BE24b81BCB13C30044EA8BE"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_45140B9806B546d48CB93A920C6BACEE": {
+   "kind": "unreadable-file",
+   "size": 1352,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_45140B9806B546d48CB93A920C6BACEE"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_5535B48947FC43e49503D326B99BC739": {
+   "kind": "unreadable-file",
+   "size": 5441,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5535B48947FC43e49503D326B99BC739"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_59D8BF86CDBA4f408D493F27FA369A35": {
+   "kind": "unreadable-file",
+   "size": 1964,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_59D8BF86CDBA4f408D493F27FA369A35"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_5C3DCB2D71894b50B6C5266D84AA467D": {
+   "kind": "unreadable-file",
+   "size": 856,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5C3DCB2D71894b50B6C5266D84AA467D"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_5D8959C301914ebc8141A9EDEAF40C32": {
+   "kind": "unreadable-file",
+   "size": 42101,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5D8959C301914ebc8141A9EDEAF40C32"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_5F92F12B2A2F4716AAA7D5B9A7878EAC": {
+   "kind": "unreadable-file",
+   "size": 4945,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5F92F12B2A2F4716AAA7D5B9A7878EAC"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_6246CB4B5BC44a9e873C510C3DD1C708": {
+   "kind": "unreadable-file",
+   "size": 1809,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6246CB4B5BC44a9e873C510C3DD1C708"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_64D929C0A4D14b7785077ED74722DD8D": {
+   "kind": "unreadable-file",
+   "size": 47176,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_64D929C0A4D14b7785077ED74722DD8D"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_66AC0FA614BF4406B33FDDC04A30D08B": {
+   "kind": "unreadable-file",
+   "size": 48690,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_66AC0FA614BF4406B33FDDC04A30D08B"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_6BA27060572248a7876AA73778D2FBCB": {
+   "kind": "unreadable-file",
+   "size": 49941,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6BA27060572248a7876AA73778D2FBCB"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_6D5B9BDDCF5040da992994FBBDA051A7": {
+   "kind": "unreadable-file",
+   "size": 39414,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6D5B9BDDCF5040da992994FBBDA051A7"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_7D6E626D8F5D48ae9093AE6C838A9886": {
+   "kind": "unreadable-file",
+   "size": 1541,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7D6E626D8F5D48ae9093AE6C838A9886"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_851C86B7F0F1416fBA623A6F01AA777C": {
+   "kind": "unreadable-file",
+   "size": 3764,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_851C86B7F0F1416fBA623A6F01AA777C"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_9E3F6DC6913942d8AD10733DDBDAC19B": {
+   "kind": "unreadable-file",
+   "size": 2014,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_9E3F6DC6913942d8AD10733DDBDAC19B"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_A066CB160D44466bBF47C687C109F827": {
+   "kind": "unreadable-file",
+   "size": 525,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A066CB160D44466bBF47C687C109F827"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_A29948D65C4A45e3B1A97CE46C36BA28": {
+   "kind": "unreadable-file",
+   "size": 1655,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A29948D65C4A45e3B1A97CE46C36BA28"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_A322B3E4E0C742eaBE4C1FB2978E7685": {
+   "kind": "unreadable-file",
+   "size": 3506,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A322B3E4E0C742eaBE4C1FB2978E7685"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_A5F82228004741e98B398A157343DC9B": {
+   "kind": "unreadable-file",
+   "size": 8862,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A5F82228004741e98B398A157343DC9B"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_B24DF184A07E4d0d887367E00BD1816B": {
+   "kind": "unreadable-file",
+   "size": 2016,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_B24DF184A07E4d0d887367E00BD1816B"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_B439356F932E424aBD6BC97AA91FADDA": {
+   "kind": "unreadable-file",
+   "size": 527,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_B439356F932E424aBD6BC97AA91FADDA"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_BCB345CC0389431eA789526334E37BD0": {
+   "kind": "unreadable-file",
+   "size": 2105,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCB345CC0389431eA789526334E37BD0"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_C4789BF2798B4735A0E693AACE42C723": {
+   "kind": "unreadable-file",
+   "size": 38465,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_C4789BF2798B4735A0E693AACE42C723"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_C578D19139154310BEEF555156B3D3E5": {
+   "kind": "unreadable-file",
+   "size": 537,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_C578D19139154310BEEF555156B3D3E5"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_D1A9B30DEF074d32AB195868E3299BC7": {
+   "kind": "unreadable-file",
+   "size": 1759,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_D1A9B30DEF074d32AB195868E3299BC7"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_D64BE5EF51B441849EC660FBED93DD65": {
+   "kind": "unreadable-file",
+   "size": 1516,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_D64BE5EF51B441849EC660FBED93DD65"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_E0487E27BEEA4f3cB86B97348205E6FA": {
+   "kind": "unreadable-file",
+   "size": 2048,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_E0487E27BEEA4f3cB86B97348205E6FA"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_F12DA594C97244bc916383C7FAB07FFA": {
+   "kind": "unreadable-file",
+   "size": 3544,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F12DA594C97244bc916383C7FAB07FFA"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_F21C0562DDF74b5f84D348E0FA21D110": {
+   "kind": "unreadable-file",
+   "size": 8862,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F21C0562DDF74b5f84D348E0FA21D110"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_F766386A14EA4960A6FDAE87B15F4698": {
+   "kind": "unreadable-file",
+   "size": 1623,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F766386A14EA4960A6FDAE87B15F4698"
+  },
+  "unreadable-file:_5AAC2C49C57919D5898000B2D1DA00C7/_FDE4A5DA8A9A48f2A0B8B213BBAAB22A": {
+   "kind": "unreadable-file",
+   "size": 1633,
+   "what": "a file I can't read",
+   "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_FDE4A5DA8A9A48f2A0B8B213BBAAB22A"
+  }
+ },
+ "hosts": {
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_27F03AC71AFF4d9f9B070B0956AE5057",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "affinix.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4FC3174B0AC04e7f98C65FEBEA150771"
+   ]
+  },
+  "aomedia.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_3BD9A4A78CFC49048E20E62F2FE5BD34"
+   ]
+  },
+  "api.box.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_8703653836A04265A6740D824BCB3117",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_ADE141F4773746c18186B334AF9F5652"
+   ]
+  },
+  "api.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_246364A6D51E49eb8B9CF63A0AFFC0C9"
+   ]
+  },
+  "arxiv.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BB75DEC6AB464a5cA507786A192FBF37"
+   ]
+  },
+  "async.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_C5FC1C58E9684f7784BD267247E2E61C"
+   ]
+  },
+  "boxy-svg.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9A04348607244c1bBA0AD5DE23FF1E95",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BBBAE566279740139DBB9E1BB98E3151",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D14FFAF6047B4e08B748F27E9641C82A"
+   ]
+  },
+  "c-ares.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D41504546B5A46a187A9C3F16A684B94"
+   ]
+  },
+  "calendar.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13286441ABE544d78F114419EC925B45"
+   ]
+  },
+  "camaya.net": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4FC3174B0AC04e7f98C65FEBEA150771"
+   ]
+  },
+  "captive.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_15C3D61015774e3bBD66AB825947E0EF"
+   ]
+  },
+  "captive.onzoom.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_15C3D61015774e3bBD66AB825947E0EF"
+   ]
+  },
+  "captive2.onzoom.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_15C3D61015774e3bBD66AB825947E0EF"
+   ]
+  },
+  "cloudflare-dns.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_0E094AF4328148b699FAED68687CAAA0",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_5871DC2B78EA48a7939DE7296F9EE4FF",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_83B53874F03646c0ABA3C5F4A231484C"
+   ]
+  },
+  "community.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "devfacebook.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "devgoogle.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "devgov.zipow.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "devlog.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "devwww3.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "ea.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_FE8742BA1A844263B6CB6AAA3538693F"
+   ]
+  },
+  "etherx.jabber.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4FC3174B0AC04e7f98C65FEBEA150771"
+   ]
+  },
+  "events.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "explore.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_A97B4B5F478F41cf93A8F76B2FD5FCF0"
+   ]
+  },
+  "ezgif.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2979B8935C96462cA52E0B327C8EE25A",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9A04348607244c1bBA0AD5DE23FF1E95",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BBBAE566279740139DBB9E1BB98E3151",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D14FFAF6047B4e08B748F27E9641C82A"
+   ]
+  },
+  "facebook.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "file.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_C5FC1C58E9684f7784BD267247E2E61C"
+   ]
+  },
+  "google.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "graph.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_77D1AF9D5EB1451b9FC6CBA6373DCDFD",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "graph.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_8703653836A04265A6740D824BCB3117",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_ADE141F4773746c18186B334AF9F5652"
+   ]
+  },
+  "huggingface.co": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BB75DEC6AB464a5cA507786A192FBF37"
+   ]
+  },
+  "ieeexplore.ieee.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BB75DEC6AB464a5cA507786A192FBF37"
+   ]
+  },
+  "jabber.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4FC3174B0AC04e7f98C65FEBEA150771"
+   ]
+  },
+  "log.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "logfiles.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "logfiles.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "logfiles.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "meet.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1"
+   ]
+  },
+  "nws.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "people.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "peoplehub.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_246364A6D51E49eb8B9CF63A0AFFC0C9"
+   ]
+  },
+  "polling.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "profilecard.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "pytorch.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BB75DEC6AB464a5cA507786A192FBF37"
+   ]
+  },
+  "ringcentral.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "st1.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   ]
+  },
+  "support.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_46BD6C9698D8455fAD16D1E4BE4BD4E7"
+   ]
+  },
+  "support.workvivo.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "support.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_1623CD0EB0BE4e9d977105F0E035AFF0",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_246364A6D51E49eb8B9CF63A0AFFC0C9",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2929BDCC8BCC49f097E46D5D9732ECEC"
+   ]
+  },
+  "support.zoom.us": {
+   "kind": "own",
+   "where": [
+    "!_StringData",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_1623CD0EB0BE4e9d977105F0E035AFF0",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_246364A6D51E49eb8B9CF63A0AFFC0C9",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+   ]
+  },
+  "support.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_246364A6D51E49eb8B9CF63A0AFFC0C9",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "urldefense.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D649CE213DD34d0a910B2355B8274BFC"
+   ]
+  },
+  "urldefense.proofpoint.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D649CE213DD34d0a910B2355B8274BFC"
+   ]
+  },
+  "urldefense.us": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1"
+   ]
+  },
+  "www.dns-sd.org": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_A4585AFFB5674346B8B86A14D9D130FF"
+   ]
+  },
+  "www.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4FC3174B0AC04e7f98C65FEBEA150771",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_77D1AF9D5EB1451b9FC6CBA6373DCDFD",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "www.figma.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D14FFAF6047B4e08B748F27E9641C82A"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D649CE213DD34d0a910B2355B8274BFC"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13286441ABE544d78F114419EC925B45",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_8703653836A04265A6740D824BCB3117",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_9AAC4CA489D64268B0F88144BABF56B1",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_ADE141F4773746c18186B334AF9F5652"
+   ]
+  },
+  "www.mysite.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_1623CD0EB0BE4e9d977105F0E035AFF0",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2929BDCC8BCC49f097E46D5D9732ECEC",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_357DC4554161411cA44BF65E2A434ECA",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_369B36929378490484C54C5A5B0A379F"
+   ]
+  },
+  "www.winimage.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2FF0CC364B86499283D79A6F113D76E2",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_487CE01828DE4b00BA54D862006F6B7F",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D5B50A7BD05A4a219D85A5402CCF7B35",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_DCBABB323DE3466e95F3E1A1E3D781F7"
+   ]
+  },
+  "www.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_15C3D61015774e3bBD66AB825947E0EF",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_27F03AC71AFF4d9f9B070B0956AE5057",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2CDC72A9038A4f3b9FD8E73C247A1594",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
+   ]
+  },
+  "www.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "www.zoomus.cn": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_C5FC1C58E9684f7784BD267247E2E61C"
+   ]
+  },
+  "www3.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7D71B0BDF9574fc783E3720B1D9FEC32",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "xml.avaya.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_ADE141F4773746c18186B334AF9F5652"
+   ]
+  },
+  "zdm.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "zdm.zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "zdm.zoomgovdev.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
+   ]
+  },
+  "zmail.zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13286441ABE544d78F114419EC925B45",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_E588EF76D24648e680D524A67990446A"
+   ]
+  },
+  "zmail.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13286441ABE544d78F114419EC925B45"
+   ]
+  },
+  "zoom.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13904DA566C2480bAE8AAB36FC6F7E78",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   ]
+  },
+  "zoom.com.cn": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13904DA566C2480bAE8AAB36FC6F7E78",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_13904DA566C2480bAE8AAB36FC6F7E78",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_15E8AC7714404e62A97E6B6D095299DC",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_18E11DCAFA244adc90AC906D56420D5E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_1EC8FC5BBC8E42c983947AEC095695BA"
+   ]
+  },
+  "zoomeu.qualtrics.com": {
+   "kind": "unknown",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_87925DE07BE34673A6A85916153CDE9E",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   ]
+  },
+  "zoomgov.com": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_D0C16470FCF048b4A404280A0DA84A19"
+   ]
+  },
+  "zoommate.zoom.us": {
+   "kind": "own",
+   "where": [
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_8703653836A04265A6740D824BCB3117",
+    "_5AAC2C49C57919D5898000B2D1DA00C7/_ADE141F4773746c18186B334AF9F5652"
+   ]
+  }
+ },
+ "ignored_hosts": 47,
+ "inner_version": null,
+ "rules": 1,
+ "service_code": {},
+ "signed_by_team": []
+}

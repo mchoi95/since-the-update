@@ -1,0 +1,61 @@
+{
+ "key": "zoom-win",
+ "releases": [
+  {
+   "facts": "facts/zoom-win/7.2.5.51704.json",
+   "fetched": [
+    "https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.msi"
+   ],
+   "modified": "Sat, 31 Oct 2026 07:03:05 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:42Z",
+   "sha256": "8e81e0d7dc401880c4cdfd14db8bed51308608b7aa67fa1e2ca31ccaa71cad93",
+   "size": 221017600,
+   "slug": "7.2.5.51704",
+   "url": "https://cdn.zoom.us/prod/7.2.5.51704/x64/ZoomInstallerFull.msi",
+   "version": "7.2.5.51704"
+  },
+  {
+   "compared_to": "7.2.5.51704",
+   "facts": "facts/zoom-win/7.3.0.55624.json",
+   "fetched": [
+    "https://cdn.zoom.us/prod/7.3.0.55624/x64/ZoomInstallerFull.msi"
+   ],
+   "findings": [
+    {
+     "attention": 1,
+     "do": "Nothing to do.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "gointegrations.zoom.us",
+       "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIMeeting.dll"
+      },
+      {
+       "how": "address",
+       "what": "integrations.zoom.us",
+       "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIMeeting.dll"
+      }
+     ],
+     "group": "talk",
+     "id": "host:own",
+     "label": "it could do this",
+     "means": "This is usually a new feature or a moved service. It doesn't bring in another company.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "It could contact 2 new addresses the company runs itself.",
+     "title": "New addresses belonging to the company",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Tue, 22 Dec 2026 16:57:39 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:42Z",
+   "sha256": "04b389e4f8bff57d3894878d12d380f41cdb31021e1c57e29403f2d0c5d2093b",
+   "size": 222436864,
+   "slug": "7.3.0.55624",
+   "url": "https://cdn.zoom.us/prod/7.3.0.55624/x64/ZoomInstallerFull.msi",
+   "version": "7.3.0.55624"
+  }
+ ]
+}

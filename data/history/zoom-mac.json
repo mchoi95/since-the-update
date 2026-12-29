@@ -1,0 +1,138 @@
+{
+ "key": "zoom-mac",
+ "releases": [
+  {
+   "facts": "facts/zoom-mac/7.1.5.84650.json",
+   "fetched": [
+    "https://cdn.zoom.us/prod/7.1.5.84650/zoomusInstallerFull.pkg"
+   ],
+   "modified": "Mon, 20 Jul 2026 08:52:47 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:42Z",
+   "sha256": "62f6b0a647084b4da6faec3a685dfcee12b9024c6a9b51b25c5133338a97a902",
+   "size": 213330475,
+   "slug": "7.1.5.84650",
+   "url": "https://cdn.zoom.us/prod/7.1.5.84650/zoomusInstallerFull.pkg",
+   "version": "7.1.5.84650"
+  },
+  {
+   "compared_to": "7.1.5.84650",
+   "facts": "facts/zoom-mac/7.2.5.90525.json",
+   "fetched": [
+    "https://cdn.zoom.us/prod/7.2.5.90525/zoomusInstallerFull.pkg"
+   ],
+   "findings": [
+    {
+     "attention": 1,
+     "do": "Nothing to do.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "app.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/app.*.js"
+      },
+      {
+       "how": "address",
+       "what": "ca01zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "dg01zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "eu01zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "eu02zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "gozoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "in01zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "uk01zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/index.html"
+      },
+      {
+       "how": "address",
+       "what": "zoommate.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCalendarRes.bundle/Contents/Resources/WebUI/static/js/chunk-zoom-libs.*.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:own",
+     "label": "it could do this",
+     "means": "This is usually a new feature or a moved service. It doesn't bring in another company.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "It could contact 9 new addresses the company runs itself.",
+     "title": "New addresses belonging to the company",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Sat, 31 Oct 2026 05:13:23 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:42Z",
+   "sha256": "1750c316d15ed69d8fc8bfd3720b2c366291bd29144d6cb7c0032cd9b92114cb",
+   "size": 224157778,
+   "slug": "7.2.5.90525",
+   "url": "https://cdn.zoom.us/prod/7.2.5.90525/zoomusInstallerFull.pkg",
+   "version": "7.2.5.90525"
+  },
+  {
+   "compared_to": "7.2.5.90525",
+   "facts": "facts/zoom-mac/7.3.0.93366.json",
+   "fetched": [
+    "https://cdn.zoom.us/prod/7.3.0.93366/zoomusInstallerFull.pkg"
+   ],
+   "findings": [
+    {
+     "attention": 1,
+     "do": "Nothing to do.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "gointegrations.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib"
+      },
+      {
+       "how": "address",
+       "what": "integrations.zoom.us",
+       "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIMeeting.dylib"
+      }
+     ],
+     "group": "talk",
+     "id": "host:own",
+     "label": "it could do this",
+     "means": "This is usually a new feature or a moved service. It doesn't bring in another company.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "It could contact 2 new addresses the company runs itself.",
+     "title": "New addresses belonging to the company",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Tue, 22 Dec 2026 13:09:11 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:42Z",
+   "sha256": "31c88d5410c62a51c406501b9d74f72ff2071d3adbf7ca8194fa9daf686be1d9",
+   "size": 221284904,
+   "slug": "7.3.0.93366",
+   "url": "https://cdn.zoom.us/prod/7.3.0.93366/zoomusInstallerFull.pkg",
+   "version": "7.3.0.93366"
+  }
+ ]
+}

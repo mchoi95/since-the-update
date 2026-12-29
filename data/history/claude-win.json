@@ -1,0 +1,105 @@
+{
+ "key": "claude-win",
+ "releases": [
+  {
+   "facts": "facts/claude-win/19.28495.1.json",
+   "fetched": [
+    "https://downloads.claude.ai/releases/win32/x64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix"
+   ],
+   "modified": "Tue, 15 Dec 2026 17:16:17 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:38Z",
+   "sha256": "3c8053d0e383c0fe8453bab974ccada51574d22151bd7ef4ae696c8c12835e50",
+   "size": 327588767,
+   "slug": "19.28495.1",
+   "url": "https://downloads.claude.ai/releases/win32/x64/19.28495.1/Claude-be6e82c95ab7bafdada597dc61e8c231289b62a4.msix",
+   "version": "19.28495.1"
+  },
+  {
+   "compared_to": "19.28495.1",
+   "facts": "facts/claude-win/19.39161.8.json",
+   "fetched": [
+    "https://downloads.claude.ai/releases/win32/x64/19.39161.8/Claude-12f85a5da9cdb4a74c9007de217bc50cf2858d31.msix"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Look in the app's settings for a privacy or usage-data switch. If you want a clear answer, ask the company.",
+     "evidence": [
+      {
+       "how": "calls",
+       "what": "sentry_key",
+       "where": "app/resources/app.asar/.vite/build/aboutWindow.js"
+      }
+     ],
+     "group": "hidden",
+     "id": "unlisted:Sentry",
+     "label": "I can't tell",
+     "means": "Reports may be switched off, sent through the company's own servers, or sent to an address set while the app is running. The files don't tell me which.",
+     "normal": "Common. Companies move or switch off reporting all the time.",
+     "text": "The code for sending crash reports to Sentry is in the app, but I can't see an address for it. An earlier version spelled out the address. This one doesn't.",
+     "title": "Where Sentry reports would go",
+     "usual": true
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "amazon.com",
+       "where": "app/resources/app.asar/.vite/build/index.*.js"
+      },
+      {
+       "how": "address",
+       "what": "google.com",
+       "where": "app/resources/app.asar/.vite/build/index.*.js"
+      },
+      {
+       "how": "address",
+       "what": "hcaptcha.com",
+       "where": "app/resources/app.asar/.vite/build/index.*.js"
+      },
+      {
+       "how": "address",
+       "what": "illustrativemathematics.org",
+       "where": "app/resources/ion-dist.asar/assets/v1/c14958c95-*.js"
+      },
+      {
+       "how": "address",
+       "what": "openscied.org",
+       "where": "app/resources/ion-dist.asar/assets/v1/c14958c95-*.js"
+      },
+      {
+       "how": "address",
+       "what": "sts.windows.net",
+       "where": "app/resources/app.asar/resources/office365-mcp/*.mjs"
+      },
+      {
+       "how": "address",
+       "what": "www.facebook.com",
+       "where": "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found 7 new addresses I haven't seen in this app before. They could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Mon, 28 Dec 2026 03:13:42 GMT",
+   "rules": 1,
+   "seen": "2026-12-29T05:06:38Z",
+   "sha256": "0eef1efc20480aba2642d297d4f1900ee77df1f17617fb1942e1f1969a8c632c",
+   "size": 332515306,
+   "slug": "19.39161.8",
+   "url": "https://downloads.claude.ai/releases/win32/x64/19.39161.8/Claude-12f85a5da9cdb4a74c9007de217bc50cf2858d31.msix",
+   "version": "19.39161.8"
+  }
+ ]
+}
