@@ -41,7 +41,7 @@ jobs:
           json.dump({}, open("data/status.json", "w"))
           P
       - name: Look for new versions
-        run: time python -m stu.check
+        run: 7z | head -3; time python -m stu.check --only chatgpt-win --only claude-mac --only zoom-mac --only zoom-win
       - name: Compare with what was read elsewhere
         if: always()
         run: |
@@ -54,3 +54,9 @@ jobs:
               fa = json.load(open("/tmp/before/" + a["facts"])); fb = json.load(open("data/" + b["facts"]))
               print("COMPARE", k, a["version"], b["version"], "file", a["sha256"] == b["sha256"], "facts", fa == fb, "findings", a.get("findings") == b.get("findings"))
           P
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: data
+          path: data
+          retention-days: 1
