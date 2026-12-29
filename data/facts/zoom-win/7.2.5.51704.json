@@ -161,8 +161,23 @@
   "device-name": [
    {
     "how": "calls",
+    "what": "GetComputerNameA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_78EC7033CD824111BDC591E98A5769C0"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A4585AFFB5674346B8B86A14D9D130FF"
+   },
+   {
+    "how": "calls",
     "what": "GetComputerNameExW",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_A4585AFFB5674346B8B86A14D9D130FF"
    },
    {
     "how": "calls",
@@ -173,6 +188,16 @@
     "how": "calls",
     "what": "GetComputerNameW",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_27F03AC71AFF4d9f9B070B0956AE5057"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_BCAD1F61A1F244da9FBEC71791351333"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7C30C2C957D047c58EED6D2D6BB4394E"
    },
    {
     "how": "calls",
@@ -193,38 +218,53 @@
     "how": "calls",
     "what": "GetUserNameW",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_18E11DCAFA244adc90AC906D56420D5E"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2FF0CC364B86499283D79A6F113D76E2"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_46BD6C9698D8455fAD16D1E4BE4BD4E7"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5B4B47B5A31B439d85434FCD186D6101"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_60A362BF8FB242c5B57CB1EA4911CFFF"
    }
   ],
   "hardware": [
    {
     "how": "calls",
+    "what": "EnumDisplayDevicesA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_60A362BF8FB242c5B57CB1EA4911CFFF"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6CFA4918D10C4fa0B5F576C8994CE593"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_3E37F4F013E4449aA5E58F42E47BA7ED"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_77D0AE2971C946c2B68396C99B49762F"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CF5A428BA1D64a2599F37996978C6539"
+   },
+   {
+    "how": "calls",
     "what": "EnumDisplayMonitors",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5D1F9EE6186B4263A301F06E9F6F17A1"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CF5A428BA1D64a2599F37996978C6539"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_E013938A34C945d4ACD83450A311361E"
    },
    {
     "how": "calls",
@@ -238,48 +278,8 @@
    },
    {
     "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_08BDEF7DFAC940c7A38584BF995485AC"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E094AF4328148b699FAED68687CAAA0"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E23D66986E04382A67C39B4ACC55BB7"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_119011876CD546db861D9ECFD517C281"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_13286441ABE544d78F114419EC925B45"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_15C3D61015774e3bBD66AB825947E0EF"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_166A9A60AD484ed2ACBABCE581BE1797"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_1C2A512B4A5F4512B9176F2D755D1DD4"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_075DCC4EA9CB4d998AAC602583728357"
+    "what": "GetNativeSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2CDC72A9038A4f3b9FD8E73C247A1594"
    }
   ],
   "idle": [
@@ -352,18 +352,18 @@
    },
    {
     "how": "calls",
-    "what": "RegisterRawInputDevices",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_CF5A428BA1D64a2599F37996978C6539"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_D5B50A7BD05A4a219D85A5402CCF7B35"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5D1F9EE6186B4263A301F06E9F6F17A1"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_E013938A34C945d4ACD83450A311361E"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_6F96CC1CD0704d81B33624B0B77C80EA"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F9FB801463AD48d6B9FF3181B139CE53"
    }
   ],
   "nearby-wifi": [
@@ -406,33 +406,33 @@
    },
    {
     "how": "calls",
-    "what": "EnumProcesses",
-    "where": "Binary.CustomActionDll"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_3E37F4F013E4449aA5E58F42E47BA7ED"
    },
    {
     "how": "calls",
-    "what": "GetForegroundWindow",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_46BD6C9698D8455fAD16D1E4BE4BD4E7"
    },
    {
     "how": "calls",
-    "what": "GetForegroundWindow",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_487CE01828DE4b00BA54D862006F6B7F"
    },
    {
     "how": "calls",
-    "what": "GetForegroundWindow",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2CDC72A9038A4f3b9FD8E73C247A1594"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_492FF466D8204a118EF371FA33BFD46B"
    },
    {
     "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_0E8996BBEB0C4a11A327F059680E966D"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_4CF32CD1061240099C8C9B3934458C38"
    },
    {
     "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_2553B0B0E45A425a8A3A0B19D2B107D9"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_5B4B47B5A31B439d85434FCD186D6101"
    }
   ],
   "screen": [

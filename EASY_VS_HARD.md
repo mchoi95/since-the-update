@@ -24,6 +24,9 @@ the five apps checked.
   - Each was fixed with a general rule, never an exception for one company. The tests cover most of them.
 - **Saying "it's gone".** Claude Desktop's crash-report address disappeared, and my first version announced that the
   service had gone. The code for it is still there. It now says "I can't tell where reports would go".
+- **Getting the same answer twice.** When an app had more than 12 pieces of evidence for one thing, I kept a random 12. No
+  published finding was wrong, but a later update could have raised a false alarm. I only caught it by having GitHub
+  reread everything and comparing the notes. Now it always keeps the same 12, starting with what the app openly lists.
 - **Every installer is packed differently.** My unzipping tool opened Zoom's *icon* instead of Zoom. Discord's Mac
   download is only a small starter that fetches the real app, so I read the real one from Discord's own server.
 
@@ -58,6 +61,8 @@ the five apps checked.
 - At launch the site covers 24 real releases, compared in 14 pairs. I looked at the evidence behind every finding.
 - As a cross-check, I ran it on two releases of Visual Studio Code, whose data collection is publicly documented. It found
   the machine ID and Microsoft's usage-data service, and after one fix it raised no false alarms between the two.
+- On GitHub, a day with nothing new takes under a minute. Reading all ten apps from scratch took 5 minutes 40 seconds, and
+  every finding matched the ones I'd made on another computer.
 - I rehearsed a normal day, a new release, a broken download address, an unofficial address and a change to my own rules.
 
 ## The apps' terms
@@ -71,8 +76,8 @@ openly inside, but a company could still object, and it would be the owner of th
 - **How many real changes I catch.** Unknown. I have no independent list of real changes to compare with.
 - **How often a finding is a false alarm.** I checked every finding shown at launch by hand, but I haven't measured a
   rate, and future updates won't be checked by a person.
-- **How long the daily check takes on GitHub, and whether it always fits GitHub's free limits.** Public projects are free
-  today. A day when all ten apps change means downloading roughly 3.4 GB.
+- **Whether GitHub stays free for this.** Public projects are free today. A day when all ten apps change means
+  downloading roughly 3.4 GB.
 - **Whether the owner's warning really arrives by email.** I tested when it goes off and what it says, but not on GitHub.
 - **The dates shown for older versions** come from the makers' servers. They're when the file was stored, which may not be
   the day it was released.

@@ -128,6 +128,21 @@
    },
    {
     "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/MacOS/zSIPCallUI"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUI.bundle/Contents/MacOS/zVideoUI"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUIBridge.framework/Versions/A/zVideoUIBridge"
+   },
+   {
+    "how": "calls",
     "what": "AXUIElementCopyAttributeValue",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
    },
@@ -149,21 +164,6 @@
    {
     "how": "calls",
     "what": "CGEventPost",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
-   },
-   {
-    "how": "calls",
-    "what": "CGEventPost",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/airhost.app/Contents/MacOS/airhost"
-   },
-   {
-    "how": "calls",
-    "what": "CGEventPost",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/zCCIUI.bundle/Contents/MacOS/zCCIUI"
-   },
-   {
-    "how": "calls",
-    "what": "CGEventPostToPid",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
    }
   ],
@@ -456,6 +456,21 @@
    },
    {
     "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomMeetingBridge.framework/Versions/A/ZoomMeetingBridge"
+   },
+   {
+    "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomUnit.framework/Versions/A/ZoomUnit"
+   },
+   {
+    "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUI.bundle/Contents/MacOS/zVideoUI"
+   },
+   {
+    "how": "calls",
     "what": "CGDisplayStreamCreateWithDispatchQueue",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
    },
@@ -481,23 +496,8 @@
    },
    {
     "how": "calls",
-    "what": "SCScreenshotManager",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
-   },
-   {
-    "how": "calls",
-    "what": "SCScreenshotManager",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
-   },
-   {
-    "how": "calls",
-    "what": "SCStream",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
-   },
-   {
-    "how": "calls",
-    "what": "SCStream",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomUnit.framework/Versions/A/ZoomUnit"
    }
   ],
   "system-audio": [

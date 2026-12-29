@@ -9,6 +9,18 @@
    },
    {
     "how": "declared",
+    "says": "ChatGPT Dot communicates with Computer Use to capture Appshots when you ask.",
+    "what": "NSAppleEventsUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "By default, ChatGPT sends messages only after you approve the message and its recipients.",
+    "what": "NSAppleEventsUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
     "what": "com.apple.security.automation.apple-events",
     "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Alerts).app/Contents/MacOS/Codex (Alerts)"
    },
@@ -51,16 +63,6 @@
     "how": "declared",
     "what": "com.apple.security.automation.apple-events",
     "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
-   },
-   {
-    "how": "declared",
-    "what": "com.apple.security.automation.apple-events",
-    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
-   },
-   {
-    "how": "declared",
-    "what": "com.apple.security.automation.apple-events",
-    "where": "ChatGPT.app/Contents/MacOS/ChatGPT"
    }
   ],
   "browser-data": [
@@ -122,7 +124,7 @@
    {
     "how": "calls",
     "what": "Library/Application Support/Google/Chrome",
-    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/*c86ee8e7d.js"
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/chrome/scripts/browser-client.mjs"
    }
   ],
   "calendar": [
@@ -131,6 +133,12 @@
     "says": "Allow access so that ChatGPT can read and update your calendar events when you ask.",
     "what": "NSCalendarsFullAccessUsageDescription",
     "where": "ChatGPT.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "ChatGPT uses Calendar to read and manage your events.",
+    "what": "NSCalendarsFullAccessUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/Info.plist"
    },
    {
     "how": "declared",
@@ -182,11 +190,6 @@
     "how": "declared",
     "what": "com.apple.security.personal-information.calendars",
     "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
-   },
-   {
-    "how": "declared",
-    "what": "com.apple.security.personal-information.calendars",
-    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
    }
   ],
   "camera": [
@@ -261,6 +264,11 @@
    {
     "how": "calls",
     "what": "clipboard.read(",
+    "where": "ChatGPT.app/Contents/Resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
     "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/735784.*.js"
    },
    {
@@ -307,11 +315,6 @@
     "how": "calls",
     "what": "clipboard.readText(",
     "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/263037.*.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/981546.*.js"
    }
   ],
   "contacts": [
@@ -370,6 +373,11 @@
    },
    {
     "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
     "what": "AXUIElementCopyAttributeValue",
     "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
    },
@@ -385,6 +393,11 @@
    },
    {
     "how": "calls",
+    "what": "AXUIElementCopyAttributeValue",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
     "what": "AXUIElementPerformAction",
     "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
    },
@@ -400,18 +413,8 @@
    },
    {
     "how": "calls",
-    "what": "CGEventPost",
-    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
-   },
-   {
-    "how": "calls",
-    "what": "CGEventPostToPid",
-    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
-   },
-   {
-    "how": "calls",
-    "what": "isTrustedAccessibilityClient(",
-    "where": "ChatGPT.app/Contents/Resources/app.asar/.vite/build/*.js"
+    "what": "AXUIElementPerformAction",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
    }
   ],
   "device-id": [
@@ -634,6 +637,18 @@
    },
    {
     "how": "declared",
+    "says": "Skydive uses your mic for voice control. If it can hear a private conversation, get everyone’s permission first.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
+    "says": "ChatGPT Dot uses your microphone to dictate queries to your Dot.",
+    "what": "NSMicrophoneUsageDescription",
+    "where": "ChatGPT.app/Contents/Resources/Spot.app/Contents/Info.plist"
+   },
+   {
+    "how": "declared",
     "what": "com.apple.security.device.audio-input",
     "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/Codex (Alerts).app/Contents/MacOS/Codex (Alerts)"
    },
@@ -676,16 +691,6 @@
     "how": "declared",
     "what": "com.apple.security.device.audio-input",
     "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/app_mode_loader"
-   },
-   {
-    "how": "declared",
-    "what": "com.apple.security.device.audio-input",
-    "where": "ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/*/Helpers/web_app_shortcut_copier"
-   },
-   {
-    "how": "declared",
-    "what": "com.apple.security.device.audio-input",
-    "where": "ChatGPT.app/Contents/MacOS/ChatGPT"
    }
   ],
   "other-apps": [
@@ -762,8 +767,23 @@
    },
    {
     "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
+   },
+   {
+    "how": "calls",
+    "what": "CGRequestScreenCaptureAccess",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/SharedSupport/CUALockScreenGuardian.app/Contents/MacOS/CUALockScreenGuardian"
+   },
+   {
+    "how": "calls",
     "what": "CGWindowListCreateImage",
     "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "ChatGPT.app/Contents/Resources/native/sky.node"
    },
    {
     "how": "calls",
@@ -777,23 +797,8 @@
    },
    {
     "how": "calls",
-    "what": "SCStream",
-    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/Frameworks/LiveKitWebRTC.framework/Versions/A/LiveKitWebRTC"
-   },
-   {
-    "how": "calls",
-    "what": "SCStream",
-    "where": "ChatGPT.app/Contents/Resources/Skydive.app/Contents/MacOS/Skydive"
-   },
-   {
-    "how": "calls",
-    "what": "getDisplayMedia(",
-    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/169865.*.js"
-   },
-   {
-    "how": "calls",
-    "what": "getDisplayMedia(",
-    "where": "ChatGPT.app/Contents/Resources/webview.asar/webview/assets/async/400157.*.js"
+    "what": "SCScreenshotManager",
+    "where": "ChatGPT.app/Contents/Resources/cua_node/lib/node_modules/@oai/sky/Codex Computer Use.app/Contents/MacOS/SkyComputerUseService"
    },
    {
     "how": "declared",

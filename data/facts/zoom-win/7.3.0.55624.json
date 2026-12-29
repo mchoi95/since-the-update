@@ -154,11 +154,16 @@
    },
    {
     "how": "calls",
-    "what": "GetVolumeInformationW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/ZmMojo.dll"
+    "what": "GetAdaptersInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSipcallUI.dll"
    }
   ],
   "device-name": [
+   {
+    "how": "calls",
+    "what": "GetComputerNameA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/OpenVINO_A/openvino.dll"
+   },
    {
     "how": "calls",
     "what": "GetComputerNameExA",
@@ -181,8 +186,28 @@
    },
    {
     "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNet.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPTApp.dll"
+   },
+   {
+    "how": "calls",
     "what": "GetUserNameExW",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
+   },
+   {
+    "how": "calls",
+    "what": "GetUserNameExW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zNet.dll"
    },
    {
     "how": "calls",
@@ -193,38 +218,33 @@
     "how": "calls",
     "what": "GetUserNameW",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoom.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/airhost.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/cmmbiz.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/viper.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIMeeting.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zChatUI.dll"
    }
   ],
   "hardware": [
    {
     "how": "calls",
+    "what": "EnumDisplayDevicesA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/*.dll"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesA",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/airhost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/*.exe"
+   },
+   {
+    "how": "calls",
     "what": "EnumDisplayDevicesW",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCrashReport.exe"
    },
    {
     "how": "calls",
@@ -233,53 +253,33 @@
    },
    {
     "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/DuiLib.dll"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/UIBase.dll"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zCCIVideo.dll"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoUI.dll"
+   },
+   {
+    "how": "calls",
     "what": "GetNativeSystemInfo",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
    },
    {
     "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "Binary.CleanZoomExe"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptInstall.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptService.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
+    "what": "GetNativeSystemInfo",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/OpenVINO_A/openvino.dll"
    }
   ],
   "idle": [
@@ -332,33 +332,33 @@
    },
    {
     "how": "calls",
-    "what": "RegisterRawInputDevices",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zPhoneUI.dll"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zSettingUI.dll"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zUnifyWebViewApp.dll"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/DuiLib.dll"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoUI.dll"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoomkit.dll"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zVideoUIPlugin.dll"
    },
    {
     "how": "calls",
-    "what": "SetWindowsHookExW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/annoter.dll"
+    "what": "GetAsyncKeyState",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/zoom_meeting_bridge.dll"
    }
   ],
   "nearby-wifi": [
@@ -382,6 +382,11 @@
    {
     "how": "calls",
     "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/*.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
     "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Cmmlib.dll"
    },
    {
@@ -392,42 +397,37 @@
    {
     "how": "calls",
     "what": "CreateToolhelp32Snapshot",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F20E054CC674DCCC209CDE88620991A5"
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptInstall.exe"
    },
    {
     "how": "calls",
-    "what": "EnumProcesses",
-    "where": "Binary.CleanZoomExe"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptService.exe"
    },
    {
     "how": "calls",
-    "what": "EnumProcesses",
-    "where": "Binary.CustomActionDll"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptShare.dll"
    },
    {
     "how": "calls",
-    "what": "EnumProcesses",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_F20E054CC674DCCC209CDE88620991A5"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Installer.exe"
    },
    {
     "how": "calls",
-    "what": "GetForegroundWindow",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/UIBase.dll"
    },
    {
     "how": "calls",
-    "what": "GetWindowTextA",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/ZmMojo.dll"
    },
    {
     "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CmmBrowserEngine.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/CptHost.exe"
+    "what": "CreateToolhelp32Snapshot",
+    "where": "_5AAC2C49C57919D5898000B2D1DA00C7/_7B0C1A2D3E4F5061A2B3C4D5E6F70819/Zoom.exe"
    }
   ],
   "screen": [

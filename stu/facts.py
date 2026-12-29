@@ -203,6 +203,12 @@ CODED = [
 ]
 
 
+def strongest(items):
+    """At most 12 pieces of evidence, always the same 12. What the app openly lists comes first, so it's never crowded out."""
+    first = sorted(items, key=lambda e: (e["how"] != "declared", e["how"], e["what"], e["where"]))
+    return sorted(first[:12], key=lambda e: (e["how"], e["what"], e["where"]))
+
+
 class Scan:
     def __init__(self, own, platform=None):
         self.own, self.platform = tuple(own), platform
@@ -216,7 +222,7 @@ class Scan:
         entry = {"how": how, "what": what, "where": steady_name(where)}
         if says:
             entry["says"] = " ".join(str(says).split())[:240]
-        if not any(e["how"] == how and e["what"] == what and e["where"] == entry["where"] for e in items) and len(items) < 12:
+        if not any(e["how"] == how and e["what"] == what and e["where"] == entry["where"] for e in items):
             items.append(entry)
 
     def host(self, name, where, in_code):
@@ -404,7 +410,7 @@ def scan_folder(root, own=(), notes=None, platform=None):
     s.versions.sort()
     return {
         "rules": RULES_VERSION,
-        "capabilities": {k: sorted(v, key=lambda e: (e["how"], e["what"], e["where"])) for k, v in sorted(s.caps.items())},
+        "capabilities": {k: strongest(v) for k, v in sorted(s.caps.items())},
         "hosts": {k: v for k, v in sorted(s.hosts.items()) if v["kind"] != "ignored"},
         "ignored_hosts": sum(1 for v in s.hosts.values() if v["kind"] == "ignored"),
         "service_code": dict(sorted(s.code_of.items())),

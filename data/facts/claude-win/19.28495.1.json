@@ -162,6 +162,36 @@
   "hardware": [
    {
     "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/node-pty/prebuilds/win32-x64/conpty.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/node-pty/prebuilds/win32-x64/conpty_console_list.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/resources/github-mcp/github-mcp-server.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/resources/office365-mcp/msal-node-runtime.node"
+   },
+   {
+    "how": "calls",
     "what": "GetSystemInfo",
     "where": "app/resources/chrome-native-host.exe"
    },
@@ -189,36 +219,6 @@
     "how": "calls",
     "what": "GetSystemInfo",
     "where": "app/resources/cowork-svc.exe"
-   },
-   {
-    "how": "calls",
-    "what": "cpus()",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-*.js"
-   },
-   {
-    "how": "calls",
-    "what": "cpus()",
-    "where": "app/resources/app.asar/.vite/build/index.pre.js"
-   },
-   {
-    "how": "calls",
-    "what": "getAllDisplays(",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-*.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem()",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-*.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem()",
-    "where": "app/resources/app.asar/.vite/build/index.pre.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem)()",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-*.js"
    }
   ],
   "idle": [

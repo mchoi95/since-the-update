@@ -88,6 +88,18 @@ class Honesty(unittest.TestCase):
         self.assertEqual(level([]), "quiet")
 
 
+class Steady(unittest.TestCase):
+    def test_evidence_is_the_same_whatever_order_it_was_found_in(self):
+        import random
+        many = [{"how": "calls", "what": f"Part{i}", "where": "app"} for i in range(40)] + [{"how": "declared", "what": "zz", "where": "app"}]
+        want = F.strongest(many)
+        self.assertEqual(len(want), 12)
+        self.assertIn("zz", [e["what"] for e in want])  # what the app openly lists is never crowded out
+        for _ in range(20):
+            random.shuffle(many)
+            self.assertEqual(F.strongest(many), want)
+
+
 class Official(unittest.TestCase):
     def test_other_hosts_are_refused(self):
         guard("https://slack.com/x", ["slack.com"])

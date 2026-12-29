@@ -20,6 +20,36 @@
    },
    {
     "how": "calls",
+    "what": "GetClipboardData",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetClipboardData",
+    "where": "app/resources/skydive/Skydive.exe"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/browser-desktop/scripts/browser-service-core.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/plugins/openai-bundled/plugins/browser/scripts/browser-service.mjs"
+   },
+   {
+    "how": "calls",
     "what": "clipboard.read(",
     "where": "app/resources/webview.asar/webview/assets/async/735784.*.js"
    },
@@ -42,36 +72,6 @@
     "how": "calls",
     "what": "clipboard.readText(",
     "where": "app/resources/webview.asar/webview/assets/async/*d0fe895f.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "app/resources/webview.asar/webview/assets/async/*d9ad824e4.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "app/resources/webview.asar/webview/assets/async/*db9073d1a.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "app/resources/webview.asar/webview/assets/async/*dea66e11.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "app/resources/webview.asar/webview/assets/async/155932.*.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "app/resources/webview.asar/webview/assets/async/263037.*.js"
-   },
-   {
-    "how": "calls",
-    "what": "clipboard.readText(",
-    "where": "app/resources/webview.asar/webview/assets/async/981546.*.js"
    }
   ],
   "control": [
@@ -153,6 +153,11 @@
   "device-name": [
    {
     "how": "calls",
+    "what": "GetComputerNameExA",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
     "what": "GetComputerNameExW",
     "where": "app/ChatGPT.exe"
    },
@@ -179,6 +184,11 @@
    {
     "how": "calls",
     "what": "GetComputerNameExW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetComputerNameExW",
     "where": "app/resources/rg.exe"
    },
    {
@@ -193,28 +203,48 @@
    },
    {
     "how": "calls",
+    "what": "GetUserNameExW",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
     "what": "GetUserNameW",
     "where": "app/resources/codex.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetUserNameW",
-    "where": "app/resources/cua_node/bin/node_modules/%40img/sharp-win32-x64/lib/*.dll"
-   },
-   {
-    "how": "calls",
-    "what": "hostname()",
-    "where": "app/resources/app.asar/.vite/build/app-server-host.js"
-   },
-   {
-    "how": "calls",
-    "what": "hostname()",
-    "where": "app/resources/app.asar/.vite/build/worker.js"
    }
   ],
   "hardware": [
    {
     "how": "calls",
+    "what": "EnumDisplayDevicesW",
+    "where": "app/resources/skydive/Skydive.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/skydive/Skydive.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetNativeSystemInfo",
+    "where": "app/*.dll"
+   },
+   {
+    "how": "calls",
     "what": "GetNativeSystemInfo",
     "where": "app/ChatGPT.exe"
    },
@@ -235,43 +265,13 @@
    },
    {
     "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "app/ChatGPT.exe"
+    "what": "GetNativeSystemInfo",
+    "where": "app/elevated_tracing_service.exe"
    },
    {
     "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "app/chrome_proxy.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "app/chrome_pwa_launcher.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "app/dbgcore.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GetSystemInfo",
-    "where": "app/dbghelp.dll"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "app/ChatGPT.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "app/chrome_proxy.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GlobalMemoryStatusEx",
-    "where": "app/chrome_pwa_launcher.exe"
+    "what": "GetNativeSystemInfo",
+    "where": "app/elevation_service.exe"
    }
   ],
   "idle": [
@@ -368,6 +368,16 @@
   "other-apps": [
    {
     "how": "calls",
+    "what": "\"tasklist\", [",
+    "where": "app/resources/plugins/openai-bundled/plugins/browser/scripts/chrome-is-running.js"
+   },
+   {
+    "how": "calls",
+    "what": "\"tasklist\", [",
+    "where": "app/resources/plugins/openai-bundled/plugins/chrome/scripts/chrome-is-running.js"
+   },
+   {
+    "how": "calls",
     "what": "CreateToolhelp32Snapshot",
     "where": "app/resources/codex.exe"
    },
@@ -389,7 +399,22 @@
    {
     "how": "calls",
     "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
     "where": "app/resources/cua_node/bin/node_repl.exe"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/native/windows-account.node"
+   },
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/skydive/Skydive.exe"
    },
    {
     "how": "calls",
@@ -400,31 +425,6 @@
     "how": "calls",
     "what": "GetForegroundWindow",
     "where": "app/resources/codex.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetForegroundWindow",
-    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetForegroundWindow",
-    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "app/resources/cua_node/bin/node_modules/%40oai/cua/bin/windows/codex-computer-use.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/codex-computer-use.exe"
-   },
-   {
-    "how": "calls",
-    "what": "GetWindowTextW",
-    "where": "app/resources/cua_node/bin/node_modules/%40oai/sky/bin/windows/swift/x64/codex-computer-use-swift.exe"
    }
   ],
   "screen": [

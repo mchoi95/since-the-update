@@ -71,6 +71,16 @@
    },
    {
     "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "discord_voice/files/discord_voice.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "discord_voice/files/mediapipe.dll"
+   },
+   {
+    "how": "calls",
     "what": "cpus()",
     "where": "app/files/resources/app.asar/bundle.js"
    },
@@ -87,16 +97,6 @@
    {
     "how": "calls",
     "what": "getAllDisplays(",
-    "where": "discord_desktop_core/files/core.asar/bundle.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem()",
-    "where": "app/files/resources/app.asar/bundle.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem()",
     "where": "discord_desktop_core/files/core.asar/bundle.js"
    }
   ],

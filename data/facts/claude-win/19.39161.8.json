@@ -162,6 +162,36 @@
   "hardware": [
    {
     "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/node-pty/prebuilds/win32-x64/conpty.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/node-pty/prebuilds/win32-x64/conpty_console_list.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/resources/github-mcp/github-mcp-server.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/resources/office365-mcp/msal-node-runtime.node"
+   },
+   {
+    "how": "calls",
     "what": "GetSystemInfo",
     "where": "app/resources/chrome-native-host.exe"
    },
@@ -172,53 +202,23 @@
    },
    {
     "how": "calls",
-    "what": "cpus()",
-    "where": "app/resources/app.asar/.vite/build/index.*.js"
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-ssh-askpass.exe"
    },
    {
     "how": "calls",
-    "what": "cpus()",
-    "where": "app/resources/app.asar/.vite/build/index.pre.js"
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-ssh-broker.exe"
    },
    {
     "how": "calls",
-    "what": "getAllDisplays(",
-    "where": "app/resources/app.asar/.vite/build/index.*.js"
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-ssh-proxy.exe"
    },
    {
     "how": "calls",
-    "what": "getAllDisplays(",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-ljdrcjip.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem()",
-    "where": "app/resources/app.asar/.vite/build/index.*.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem()",
-    "where": "app/resources/app.asar/.vite/build/index.pre.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem)()",
-    "where": "app/resources/app.asar/.vite/build/file-index-worker/sdk-*.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem)()",
-    "where": "app/resources/app.asar/.vite/build/index.*.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem)()",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-ewwitxdc.js"
-   },
-   {
-    "how": "calls",
-    "what": "totalmem)()",
-    "where": "app/resources/app.asar/.vite/build/index.chunk-nmdadvyh.js"
+    "what": "GetSystemInfo",
+    "where": "app/resources/cowork-svc.exe"
    }
   ],
   "idle": [

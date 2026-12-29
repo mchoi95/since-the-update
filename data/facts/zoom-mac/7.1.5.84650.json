@@ -161,6 +161,16 @@
    },
    {
     "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUI.bundle/Contents/MacOS/zVideoUI"
+   },
+   {
+    "how": "calls",
+    "what": "AXIsProcessTrustedWithOptions",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUIBridge.framework/Versions/A/zVideoUIBridge"
+   },
+   {
+    "how": "calls",
     "what": "AXUIElementCopyAttributeValue",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
    },
@@ -188,16 +198,6 @@
     "how": "calls",
     "what": "CGEventPost",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/airhost.app/Contents/MacOS/airhost"
-   },
-   {
-    "how": "calls",
-    "what": "CGEventPost",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/zSIPCallUI.bundle/Contents/MacOS/zSIPCallUI"
-   },
-   {
-    "how": "calls",
-    "what": "CGEventPostToPid",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
    }
   ],
   "deep-helper": [
@@ -349,11 +349,6 @@
   ],
   "microphone": [
    {
-    "how": "calls",
-    "what": "getUserMedia({audio",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/zDiagnostic.bundle/Contents/Resources/dist/index.js"
-   },
-   {
     "how": "declared",
     "says": "User microphone to record",
     "what": "NSMicrophoneUsageDescription",
@@ -413,6 +408,11 @@
     "how": "declared",
     "what": "com.apple.security.device.audio-input",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomClips.app/Contents/MacOS/ZoomClips"
+   },
+   {
+    "how": "declared",
+    "what": "com.apple.security.device.audio-input",
+    "where": "Payload~/zoom.us.app/Contents/MacOS/zoom.us"
    }
   ],
   "nearby-wifi": [
@@ -492,6 +492,11 @@
    },
    {
     "how": "calls",
+    "what": "CGDisplayCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zVideoUI.bundle/Contents/MacOS/zVideoUI"
+   },
+   {
+    "how": "calls",
     "what": "CGDisplayStreamCreateWithDispatchQueue",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
    },
@@ -512,28 +517,23 @@
    },
    {
     "how": "calls",
-    "what": "SCScreenshotManager",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
-   },
-   {
-    "how": "calls",
-    "what": "SCScreenshotManager",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
-   },
-   {
-    "how": "calls",
-    "what": "SCScreenshotManager",
+    "what": "CGWindowListCreateImage",
     "where": "Payload~/zoom.us.app/Contents/Frameworks/ZoomUnit.framework/Versions/A/ZoomUnit"
    },
    {
     "how": "calls",
-    "what": "SCStream",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/CptHost.app/Contents/MacOS/CptHost"
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/annoter.bundle/Contents/MacOS/annoter"
    },
    {
     "how": "calls",
-    "what": "SCStream",
-    "where": "Payload~/zoom.us.app/Contents/Frameworks/ZMScreenshotKit.framework/Versions/A/ZMScreenshotKit"
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/nydus.framework/Versions/A/nydus"
+   },
+   {
+    "how": "calls",
+    "what": "CGWindowListCreateImage",
+    "where": "Payload~/zoom.us.app/Contents/Frameworks/zUnifyWebViewApp.framework/Versions/A/zUnifyWebViewApp"
    }
   ],
   "system-audio": [
