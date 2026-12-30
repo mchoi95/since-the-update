@@ -100,6 +100,117 @@
    "slug": "19.39161.8",
    "url": "https://downloads.claude.ai/releases/darwin/universal/19.39161.8/Claude-12f85a5da9cdb4a74c9007de217bc50cf2858d31.zip",
    "version": "19.39161.8"
+  },
+  {
+   "compared_to": "19.39161.8",
+   "facts": "facts/claude-mac/20.10192.1.json",
+   "fetched": [
+    "https://downloads.claude.ai/releases/darwin/universal/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.zip"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "ag-grid.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.grid.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "arxiv.org",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.lib-tensorflow.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "dev.azure.com",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.chunk-firkucnw.js"
+      },
+      {
+       "how": "address",
+       "what": "gmail.googleapis.com",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/mcp-runtime/directMcpHost.js"
+      },
+      {
+       "how": "address",
+       "what": "motion.dev",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.motion.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "npms.io",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.lib-lodash.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "schemas.zwobble.org",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.lib-mammoth.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "sheetjs.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.lib-xlsx.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "www.ag-grid.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.grid.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "www.chartjs.org",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.lib-chartjs.*.js.txt"
+      },
+      {
+       "how": "address",
+       "what": "www.framer.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/libs/frame-player/legacy-react.motion.*.js.txt"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found 11 new addresses I haven't seen in this app before. They could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    },
+    {
+     "attention": 1,
+     "do": "Nothing to do.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "auth.claude.com",
+       "where": "Claude.app/Contents/Resources/app.asar/.vite/build/index.*.js"
+      },
+      {
+       "how": "address",
+       "what": "sealed-entry.claude.ai",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/97e0f41d55d65c34e2216bbb072a1e261834456eae39fa1f-*.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:own",
+     "label": "it could do this",
+     "means": "This is usually a new feature or a moved service. It doesn't bring in another company.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "It could contact 2 new addresses the company runs itself.",
+     "title": "New addresses belonging to the company",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Wed, 30 Dec 2026 00:51:01 GMT",
+   "rules": 1,
+   "seen": "2026-12-30T12:01:05Z",
+   "sha256": "7df1e1d02a05d8170906b8cc479861b04e3c0a70118644b841f3d96f7281f3c7",
+   "size": 432804700,
+   "slug": "20.10192.1",
+   "url": "https://downloads.claude.ai/releases/darwin/universal/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.zip",
+   "version": "20.10192.1"
   }
  ]
 }

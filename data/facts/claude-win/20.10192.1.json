@@ -1,0 +1,1937 @@
+{
+ "capabilities": {
+  "browser-data": [
+   {
+    "how": "calls",
+    "what": "cookies.sqlite",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   }
+  ],
+  "camera": [
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "app/resources/app.asar/resources/frame/runtime/_runtime/call.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "app/resources/ion-dist.asar/assets/v1/c1aff7651-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video",
+    "where": "app/resources/ion-dist.asar/assets/v1/ca299c265-*.js"
+   }
+  ],
+  "clipboard": [
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/ion-dist.asar/assets/v1/c99a8b8da-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.read(",
+    "where": "app/resources/ion-dist.asar/assets/v1/frame-shell-broker-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/ion-dist.asar/assets/v1/c49d37e5f-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/ion-dist.asar/assets/v1/cbd02b8f2-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "clipboard.readText(",
+    "where": "app/resources/ion-dist.asar/assets/v1/cc4b9f569-*.js"
+   }
+  ],
+  "control": [
+   {
+    "how": "calls",
+    "what": "SendInput",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   }
+  ],
+  "deep-helper": [
+   {
+    "how": "declared",
+    "what": "localSystemServices",
+    "where": "AppxManifest.xml"
+   },
+   {
+    "how": "declared",
+    "what": "packagedServices",
+    "where": "AppxManifest.xml"
+   }
+  ],
+  "device-id": [
+   {
+    "how": "calls",
+    "what": "GetVolumeInformationW",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "MachineGuid",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "networkInterfaces()",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "networkInterfaces)()",
+    "where": "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js"
+   },
+   {
+    "how": "calls",
+    "what": "networkInterfaces)()",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   }
+  ],
+  "device-name": [
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/resources/app.asar/.vite/build/transcript-search-worker/transcriptSearchWorker.js"
+   },
+   {
+    "how": "calls",
+    "what": "hostname()",
+    "where": "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   },
+   {
+    "how": "calls",
+    "what": "hostname)()",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo().username",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo().username",
+    "where": "app/resources/app.asar/.vite/build/index.pre.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo)().username",
+    "where": "app/resources/app.asar/.vite/build/file-index-worker/sdk-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo)().username",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "userInfo)().username",
+    "where": "app/resources/app.asar/.vite/build/index.chunk-emymigrl.js"
+   }
+  ],
+  "hardware": [
+   {
+    "how": "calls",
+    "what": "EnumDisplayMonitors",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/node-pty/prebuilds/win32-x64/conpty.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/node_modules/node-pty/prebuilds/win32-x64/conpty_console_list.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/resources/github-mcp/github-mcp-server.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/app.asar/resources/office365-mcp/msal-node-runtime.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/chrome-native-host.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-make-data-folder.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-ssh-askpass.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-ssh-broker.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/claude-ssh-proxy.exe"
+   },
+   {
+    "how": "calls",
+    "what": "GetSystemInfo",
+    "where": "app/resources/cowork-svc.exe"
+   }
+  ],
+  "idle": [
+   {
+    "how": "calls",
+    "what": "GetLastInputInfo",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "getSystemIdleState(",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getSystemIdleTime(",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   }
+  ],
+  "keystrokes": [
+   {
+    "how": "calls",
+    "what": "GetAsyncKeyState",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "SetWindowsHookExW",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   }
+  ],
+  "microphone": [
+   {
+    "how": "calls",
+    "what": "askForMediaAccess(\"microphone",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/ion-dist.asar/assets/v1/*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/ion-dist.asar/assets/v1/c6cf8f08a-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({audio",
+    "where": "app/resources/ion-dist.asar/assets/v1/ccc68ce7f-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getUserMedia({video:t,audio",
+    "where": "app/resources/ion-dist.asar/assets/v1/c1aff7651-*.js"
+   }
+  ],
+  "other-apps": [
+   {
+    "how": "calls",
+    "what": "CreateToolhelp32Snapshot",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "Get-Process",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "GetForegroundWindow",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "GetWindowTextW",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   }
+  ],
+  "screen": [
+   {
+    "how": "calls",
+    "what": "PrintWindow",
+    "where": "app/resources/app.asar/node_modules/%40ant/claude-native/claude-native-binding.node"
+   },
+   {
+    "how": "calls",
+    "what": "desktopCapturer.getSources",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/resources/app.asar/resources/frame/runtime/_runtime/call.*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/resources/ion-dist.asar/assets/v1/c1aff7651-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/resources/ion-dist.asar/assets/v1/ca299c265-*.js"
+   },
+   {
+    "how": "calls",
+    "what": "getDisplayMedia(",
+    "where": "app/resources/ion-dist.asar/assets/v1/shared-18-*.js"
+   }
+  ],
+  "starts-itself": [
+   {
+    "how": "calls",
+    "what": "setLoginItemSettings(",
+    "where": "app/resources/app.asar/.vite/build/index.*.js"
+   },
+   {
+    "how": "declared",
+    "what": "windows.startupTask",
+    "where": "AppxManifest.xml"
+   }
+  ]
+ },
+ "coverage": {
+  "bytes": 836265186,
+  "code_files": 7606,
+  "engine_bytes": 373938424,
+  "files": 9395,
+  "programs": 12,
+  "speed_copies": 536
+ },
+ "engine": {
+  "Chromium": "156.0.8078.159",
+  "Electron": "45.8.2"
+ },
+ "hidden": {},
+ "hosts": {
+  "*.frame.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-21-*.js",
+    "app/resources/ion-dist.asar/assets/v1/index-*.js"
+   ]
+  },
+  "*.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "*.livepreview.claude.app": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ca66f3eeb-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c984f3ac9-*.js"
+   ]
+  },
+  "*.services.ai.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "academy.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc2c30812-*.js"
+   ]
+  },
+  "accounts.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js"
+   ]
+  },
+  "admin.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "adobe-creativity.adobe.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js"
+   ]
+  },
+  "ag-grid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.grid.*.js.txt"
+   ]
+  },
+  "agentexchange.salesforce.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cb8fc7ae7-*.js"
+   ]
+  },
+  "amazon.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/index-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c632c9594-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cffad55b9-*.js"
+   ]
+  },
+  "anthropic.enterprise.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "anthropic.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "anthropic.turbovote.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf61de465-*.js"
+   ]
+  },
+  "api.addins.store.office.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "api.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/index.chunk-emymigrl.js",
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "api.box.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json"
+   ]
+  },
+  "api.githubcopilot.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/github-mcp/github-mcp-server.exe"
+   ]
+  },
+  "api.healthex.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "api.linear.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c22de6e23-*.js"
+   ]
+  },
+  "api.platform.athenahealth.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "api.salesforce.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6efccfa8-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c68689876-*.js"
+   ]
+  },
+  "api.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "api.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "app.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c54e1d446-*.js",
+    "app/resources/ion-dist.asar/assets/v1/903893b04da811aebe82c0344d1cb1898e18cbb340bf4478-*.js"
+   ]
+  },
+  "apps.apple.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c49d37e5f-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c33bc04bb-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c8e6e4da2-*.js"
+   ]
+  },
+  "arxiv.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-tensorflow.*.js.txt"
+   ]
+  },
+  "assets-proxy.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-18-*.js"
+   ]
+  },
+  "assets.claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c260d5d04-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-18-*.js"
+   ]
+  },
+  "assets.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c8303d452-*.js"
+   ]
+  },
+  "auth.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "auth.example.tunnel.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf642982e-*.js"
+   ]
+  },
+  "aws.amazon.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cd30666f2-*.js"
+   ]
+  },
+  "bad-bunny.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cde45d9eb-*.js"
+   ]
+  },
+  "base-ui.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/renderer/about_window/assets/shared-*.js",
+    "app/resources/app.asar/.vite/renderer/buddy_window/assets/shared-*.js",
+    "app/resources/app.asar/.vite/renderer/config_template_window/assets/shared-*.js",
+    "app/resources/app.asar/.vite/renderer/find_in_page/assets/*.js"
+   ]
+  },
+  "bedrock-mantle.us-east-1.api.aws": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json"
+   ]
+  },
+  "bigquery.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "bridge.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "browser-intake-datadoghq.com": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c71860c77-*.js"
+   ]
+  },
+  "browser-intake-datadoghq.eu": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c71860c77-*.js"
+   ]
+  },
+  "browser-intake-us3-datadoghq.com": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c71860c77-*.js"
+   ]
+  },
+  "browser-intake-us5-datadoghq.com": {
+   "kind": "measure",
+   "name": "Datadog",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/index-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c71860c77-*.js"
+   ]
+  },
+  "c2pa.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/ion-dist.asar/assets/v1/caf58d710-*.js"
+   ]
+  },
+  "calendar.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c60636ac6-*.js",
+    "app/resources/ion-dist.asar/assets/v1/903893b04da811aebe82c0344d1cb1898e18cbb340bf4478-*.js"
+   ]
+  },
+  "calendarmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-31-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cbe067dc6-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "cdn.loom.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/editor.js"
+   ]
+  },
+  "cdn.plot.ly": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js"
+   ]
+  },
+  "cdnjs.cloudflare.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/cde7c3a92-*.js"
+   ]
+  },
+  "chevrotain.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "app/resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "app/resources/ion-dist.asar/assets/v1/c3526461d-*.js"
+   ]
+  },
+  "chromewebstore.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/index.pre.js",
+    "app/resources/app.asar/.vite/build/transcript-search-worker/transcriptSearchWorker.js"
+   ]
+  },
+  "clau.de": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ccf952bf8-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c9543da06-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js",
+    "app/resources/ion-dist.asar/assets/v1/ca9254d05-*.js"
+   ]
+  },
+  "claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/aboutWindow.js",
+    "app/resources/app.asar/.vite/build/buddy.js",
+    "app/resources/app.asar/.vite/build/configTemplateWindow.js",
+    "app/resources/app.asar/.vite/build/findInPage.js"
+   ]
+  },
+  "claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/file-index-worker/sdk-*.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/index.chunk-emymigrl.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js"
+   ]
+  },
+  "claude.dev": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc2c30812-*.js"
+   ]
+  },
+  "claude.fedstart.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.chunk-emymigrl.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cba10fde5-*.js"
+   ]
+  },
+  "claude.findahelpline.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6bfcc83f-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cbf222ddf-*.js",
+    "app/resources/ion-dist.asar/assets/v1/frame-shell-common-*.js"
+   ]
+  },
+  "claude.site": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "clients2.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "code.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/file-index-worker/sdk-*.js",
+    "app/resources/app.asar/.vite/build/index.chunk-bdlsmrye.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js"
+   ]
+  },
+  "cognitiveservices.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "config.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c71860c77-*.js"
+   ]
+  },
+  "console.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "cr-buildbucket.appspot.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "d-1234567890.awsapps.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json"
+   ]
+  },
+  "dev.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "developer.android.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c49d37e5f-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cea44e8a9-*.js"
+   ]
+  },
+  "developers.asana.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "developers.hubspot.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "developers.notion.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "dl.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "docs.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js"
+   ]
+  },
+  "docs.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/ce28369f9-*.js"
+   ]
+  },
+  "docsmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cbe067dc6-*.js"
+   ]
+  },
+  "downloads.claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cb63ed069-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cf6bea25d-*.js"
+   ]
+  },
+  "drive.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/editor.js"
+   ]
+  },
+  "drivemcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/mcp-runtime/directMcpHost.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-31-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js"
+   ]
+  },
+  "engelschall.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "app/resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "app/resources/ion-dist.asar/assets/v1/ca30e9e0c-*.js"
+   ]
+  },
+  "esm.sh": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c54b5e813-*.js"
+   ]
+  },
+  "evilmartians.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "fcmregistrations.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c50152c30-*.js"
+   ]
+  },
+  "firebaseinstallations.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c50152c30-*.js"
+   ]
+  },
+  "firestore.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "fonts.frame.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/app.asar/resources/frame/types/design/artifact-type/app.js",
+    "app/resources/app.asar/resources/frame/types/design/artifact-type/capture.js",
+    "app/resources/app.asar/resources/frame/types/design/index.html"
+   ]
+  },
+  "fonts.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/frame/runtime/_runtime/_page_draft.*.js"
+   ]
+  },
+  "fonts.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/frame/types/design/artifact-type/app.js"
+   ]
+  },
+  "gcal.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "gdrive.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "gdrive.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "git-scm.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c3e34355f-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cfec12e53-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c3e1199ff-*.js"
+   ]
+  },
+  "gmail.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/mcp-runtime/directMcpHost.js"
+   ]
+  },
+  "gmail.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cf009fc58-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "gmailmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/index.pre.js",
+    "app/resources/app.asar/.vite/build/mcp-runtime/directMcpHost.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-31-*.js"
+   ]
+  },
+  "goodstack.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c73dc699a-*.js"
+   ]
+  },
+  "google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "graph.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs",
+    "app/resources/ion-dist.asar/assets/v1/c3f24c917-*.js"
+   ]
+  },
+  "hcaptcha.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "hcls.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc87dc697-*.js"
+   ]
+  },
+  "help.gong.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "help.goodstack.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c9f21e573-*.js"
+   ]
+  },
+  "i.vimeocdn.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/editor.js"
+   ]
+  },
+  "i.ytimg.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/editor.js"
+   ]
+  },
+  "iamcredentials.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "illustrativemathematics.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c14958c95-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json",
+    "app/resources/ion-dist.asar/i18n/ko-KR.json"
+   ]
+  },
+  "insiders.vscode.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/github-mcp/github-mcp-server.exe"
+   ]
+  },
+  "instagram.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cded40f2a-*.js"
+   ]
+  },
+  "jimmy.warting.se": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "js.hcaptcha.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c8a1c88e2-*.js"
+   ]
+  },
+  "js.stripe.com": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ced1eadef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/ce8acc63b-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cd0af9046-*.js"
+   ]
+  },
+  "langium.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "app/resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "app/resources/ion-dist.asar/assets/v1/c3526461d-*.js"
+   ]
+  },
+  "lh3.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c3a79b8bc-*.js"
+   ]
+  },
+  "lh3.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh4.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh5.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "lh6.googleusercontent.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "linear.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c22de6e23-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "login.chinacloudapi.cn": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "login.microsoftonline.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/app.asar/.vite/build/msal-broker-worker/msalBrokerWorker.js",
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "login.microsoftonline.de": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "login.microsoftonline.us": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js"
+   ]
+  },
+  "login.windows-ppe.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "m.stripe.network": {
+   "kind": "payments",
+   "name": "Stripe",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cd0af9046-*.js"
+   ]
+  },
+  "mail.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c60636ac6-*.js",
+    "app/resources/ion-dist.asar/assets/v1/903893b04da811aebe82c0344d1cb1898e18cbb340bf4478-*.js"
+   ]
+  },
+  "maps.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "maps.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cff9e0245-*.js"
+   ]
+  },
+  "maps.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "mapsresources-pa.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "marketplace.microsoft.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "marketplace.visualstudio.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cd50800c7-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c8058dd20-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cdfc86646-*.js"
+   ]
+  },
+  "mcp-proxy.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/index.chunk-emymigrl.js"
+   ]
+  },
+  "mcp-server-gcal-586545259222.us-central1.run.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "mcp-server-gdrive-532483229523.us-central1.run.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "mcp-server-gmail-110131437935.us-central1.run.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c2b3e3335-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "mcp.asana.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c8663bf41-*.js"
+   ]
+  },
+  "mcp.atlassian.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c8663bf41-*.js"
+   ]
+  },
+  "mcp.box.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.dropbox.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js"
+   ]
+  },
+  "mcp.figma.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c021db6d8-*.js"
+   ]
+  },
+  "mcp.intercom.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.linear.app": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/ccb048cf2-*.js"
+   ]
+  },
+  "mcp.notion.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "mcp.slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-3-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c7302d553-*.js",
+    "app/resources/ion-dist.asar/assets/v1/ca44d5dae-*.js"
+   ]
+  },
+  "mcp.strava.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "microsoft365.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "motion.dev": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.motion.*.js.txt"
+   ]
+  },
+  "my.1password.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "newassets.hcaptcha.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c0f027d48-*.js"
+   ]
+  },
+  "npms.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-lodash.*.js.txt"
+   ]
+  },
+  "oauth2.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/cb23947a7-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json"
+   ]
+  },
+  "oidc.us-east-1.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "openoffice.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-xlsx.*.js.txt"
+   ]
+  },
+  "openscied.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c14958c95-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json",
+    "app/resources/ion-dist.asar/i18n/ko-KR.json"
+   ]
+  },
+  "outlook.office.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/903893b04da811aebe82c0344d1cb1898e18cbb340bf4478-*.js"
+   ]
+  },
+  "pages.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "pivot.claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json"
+   ]
+  },
+  "places.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "platform.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.chunk-emymigrl.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc6d8213b-*.js"
+   ]
+  },
+  "play.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "player.vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/read-worker.js"
+   ]
+  },
+  "plugins.jetbrains.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cdfc86646-*.js",
+    "app/resources/ion-dist.asar/assets/v1/ca77f5ca9-*.js"
+   ]
+  },
+  "portal.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c89bda189-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cb1e253a0-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js",
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "preview.claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/aboutWindow.js",
+    "app/resources/app.asar/.vite/build/buddy.js",
+    "app/resources/app.asar/.vite/build/configTemplateWindow.js",
+    "app/resources/app.asar/.vite/build/findInPage.js"
+   ]
+  },
+  "preview.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/aboutWindow.js",
+    "app/resources/app.asar/.vite/build/buddy.js",
+    "app/resources/app.asar/.vite/build/configTemplateWindow.js",
+    "app/resources/app.asar/.vite/build/findInPage.js"
+   ]
+  },
+  "privacy.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc5f29bb3-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cfb32df74-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cf1708a4a-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cd7edfe55-*.js"
+   ]
+  },
+  "privacy.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc011544b-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc5f29bb3-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cea4d5694-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c5a517999-*.js"
+   ]
+  },
+  "pubmed.mcp.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc87dc697-*.js"
+   ]
+  },
+  "purl.oclc.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/workbookPage.worker-*.js",
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-mammoth.*.js.txt",
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-xlsx.*.js.txt"
+   ]
+  },
+  "region-aiplatform-endpoint_id.p.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json"
+   ]
+  },
+  "repl.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "resource.services.ai.azure.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json"
+   ]
+  },
+  "schemas.zwobble.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-mammoth.*.js.txt"
+   ]
+  },
+  "sealed-entry.claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/4fc8342f42c92eee7b073a98c99f1d764ab8a4e360900127-*.js"
+   ]
+  },
+  "services.functionhealth.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "sheetjs.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-xlsx.*.js.txt"
+   ]
+  },
+  "sheetsmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cbe067dc6-*.js"
+   ]
+  },
+  "slack.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc32965c2-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cd51042cc-*.js"
+   ]
+  },
+  "slidesmcp.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cbe067dc6-*.js"
+   ]
+  },
+  "status.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-27-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c632c9594-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc2c30812-*.js"
+   ]
+  },
+  "status.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cce09bf6c-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c221f58f5-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cffad55b9-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c1cf588e0-*.js"
+   ]
+  },
+  "storage.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-frame-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cbadf45a4-*.js"
+   ]
+  },
+  "stripe.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ced1eadef-*.js"
+   ]
+  },
+  "sts.windows.net": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "stuartk.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-exceljs.*.js.txt"
+   ]
+  },
+  "support.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c3ca8722f-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c6bba3086-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c5ac719b0-*.js"
+   ]
+  },
+  "support.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c0f027d48-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c3ca8722f-*.js"
+   ]
+  },
+  "support.pagerduty.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "t0.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c05da8077-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "tldrlegal.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/artifact-libs/npm_mermaid@*_dist_mermaid.min.js",
+    "app/resources/app.asar/resources/frame/runtime/_runtime/mermaid-*.min.js",
+    "app/resources/ion-dist.asar/assets/v1/ca30e9e0c-*.js"
+   ]
+  },
+  "trust.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc2c30812-*.js"
+   ]
+  },
+  "unavatar.io": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ce78157a2-*.js"
+   ]
+  },
+  "update.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js"
+   ]
+  },
+  "vercel.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cf27efc81-*.js"
+   ]
+  },
+  "viewer.example": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js"
+   ]
+  },
+  "vimeo.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/editor.js"
+   ]
+  },
+  "vpce-0123-abcd.bedrock-runtime.us-east-1.vpce.amazonaws.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/i18n/pt-BR.json",
+    "app/resources/ion-dist.asar/i18n/hi-IN.json"
+   ]
+  },
+  "widget.intercom.io": {
+   "kind": "support",
+   "name": "Intercom",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-3-*.js"
+   ]
+  },
+  "workspace.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cc20c35ef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/ccf952bf8-*.js"
+   ]
+  },
+  "www.ag-grid.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.grid.*.js.txt"
+   ]
+  },
+  "www.anthropic.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c3fef5c6f-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c632c9594-*.js"
+   ]
+  },
+  "www.chartjs.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.lib-chartjs.*.js.txt"
+   ]
+  },
+  "www.claude.ai": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js"
+   ]
+  },
+  "www.claude.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ccf952bf8-*.js"
+   ]
+  },
+  "www.claudeusercontent.com": {
+   "kind": "own",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/c96e4eeef-*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "www.facebook.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-160-*.js"
+   ]
+  },
+  "www.framer.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/libs/frame-player/legacy-react.motion.*.js.txt"
+   ]
+  },
+  "www.ftc.go.kr": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ca89a7211-*.js",
+    "app/resources/ion-dist.asar/index.html"
+   ]
+  },
+  "www.google.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cb1e253a0-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c60636ac6-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cea4d5694-*.js",
+    "app/resources/ion-dist.asar/assets/v1/c05da8077-*.js"
+   ]
+  },
+  "www.googleapis.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/.vite/build/managedConfigSchemas.js",
+    "app/resources/ion-dist.asar/assets/v1/c6f6cf4c2-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cb23947a7-*.js"
+   ]
+  },
+  "www.gstatic.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/ion-dist.asar/assets/v1/*.js"
+   ]
+  },
+  "www.linkedin.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cded40f2a-*.js",
+    "app/resources/ion-dist.asar/index.html"
+   ]
+  },
+  "www.loom.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/editor.js"
+   ]
+  },
+  "www.salesforce.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/shared-1-*.js"
+   ]
+  },
+  "www.stopitnow.org.uk": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/c698f0e3d-*.js"
+   ]
+  },
+  "www.threads.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/cded40f2a-*.js"
+   ]
+  },
+  "www.w3ctech.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/office365-mcp/*.mjs"
+   ]
+  },
+  "www.webmproject.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/resources/frame/types/design/artifact-type/video.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/video.js"
+   ]
+  },
+  "www.xfa.org": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/office365-mcp/pdf.worker.mjs"
+   ]
+  },
+  "www.youtube-nocookie.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/frame-local-worker/frameLocalWorker.js",
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "app/resources/app.asar/.vite/build/index.*.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/app.js"
+   ]
+  },
+  "www.youtube.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/app.asar/.vite/build/heavy-work-worker/heavyWorkWorker.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/app.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/capture.js",
+    "app/resources/app.asar/resources/frame/types/slides/artifact-type/read-worker.js"
+   ]
+  },
+  "x.com": {
+   "kind": "unknown",
+   "where": [
+    "app/resources/ion-dist.asar/assets/v1/ce78157a2-*.js",
+    "app/resources/ion-dist.asar/assets/v1/cded40f2a-*.js",
+    "app/resources/ion-dist.asar/index.html"
+   ]
+  }
+ },
+ "ignored_hosts": 141,
+ "inner_version": "20.10192.1.0",
+ "rules": 1,
+ "service_code": {
+  "Datadog": {
+   "sign": "dd-api-key",
+   "where": "app/resources/ion-dist.asar/assets/v1/vendor-datadog-*.js"
+  },
+  "Sentry": {
+   "sign": "sentry_key",
+   "where": "app/resources/app.asar/.vite/build/aboutWindow.js"
+  }
+ },
+ "signed_by_team": []
+}
