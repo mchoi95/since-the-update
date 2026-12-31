@@ -1,62 +1,62 @@
 {
  "chatgpt-mac": {
-  "checked": "2026-12-30T12:01:38Z",
+  "checked": "2026-12-31T12:30:36Z",
   "marker": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1218.102019.zip|\"0x8DF64FE26558396\"|746945049|Mon, 28 Dec 2026 16:18:03 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:38Z"
+  "tried": "2026-12-31T12:30:36Z"
  },
  "chatgpt-win": {
-  "checked": "2026-12-30T12:01:38Z",
+  "checked": "2026-12-31T12:30:36Z",
   "marker": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-x64.msix|\"0x8DF653DF71B933A\"|855219759|Mon, 28 Dec 2026 23:54:52 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:38Z"
+  "tried": "2026-12-31T12:30:36Z"
  },
  "claude-mac": {
-  "checked": "2026-12-30T12:01:05Z",
+  "checked": "2026-12-31T12:30:36Z",
   "marker": "https://downloads.claude.ai/releases/darwin/universal/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.zip|\"caabdeef80a9c65c3237d2bd70a10acb\"|432804700|Wed, 30 Dec 2026 00:51:01 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:00:28Z"
+  "tried": "2026-12-31T12:30:36Z"
  },
  "claude-win": {
-  "checked": "2026-12-30T12:01:38Z",
+  "checked": "2026-12-31T12:30:36Z",
   "marker": "https://downloads.claude.ai/releases/win32/x64/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.msix|\"e43ada55e7311a3ce1b40cd56301a95d\"|326129147|Wed, 30 Dec 2026 00:50:52 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:05Z"
+  "tried": "2026-12-31T12:30:36Z"
  },
  "discord-mac": {
-  "checked": "2026-12-30T12:01:39Z",
+  "checked": "2026-12-31T12:30:38Z",
   "marker": "3e01cc533f93ddc13227575875ed2cc1dbc8cf215f50912a33ee772001bc1a64|ac5383bda08a130c325b06f719a0b4a333cb4a3e55b790eab283bcf6dce35ce1|879d5cfeb7ceae336fb88f8e0e45950445c40c79b69f4c50c8e871e3ebd89cb7|067e94a2fcdf739868eab6642f39a90cd2720d44aff5e13d5b6b113e468e2cf5|9d47c7c4f7526563917e41eff57fd80ba976cbe235436591936863ba9296f5e4|30da411b8b95d0ba1f258abfc76eec2d8d062a8d3491ac8f9ecc1188b9e82bda|727b660298af7348a9ec735d2d94852b30a84fca5a3dca244b315613a7b16837|ceab4668761b54032f71d17c813cd1d1b145777fd62508ae0e8dbd6098cbf063",
   "ok": true,
-  "tried": "2026-12-30T12:01:38Z"
+  "tried": "2026-12-31T12:30:37Z"
  },
  "discord-win": {
-  "checked": "2026-12-30T12:01:40Z",
+  "checked": "2026-12-31T12:30:39Z",
   "marker": "a2e0d3ebfa3cdbd5068d4b927f655a6420d4c7cd9734d6283a7bde0ec8526d08|2c96d3dae7c8416fba4d329c2e77c5cbcde299fa19b3dfd71c0492eded1544e5|f1b83f8f05b526c6d421bc7a80eba4d0692954b3cda32c00a0f9d97ad9623402|ed2367e32cc9130b5fc76265b0bd563d02a44e8c59183a27b134f7348320f7c4|96049c5e9d0b9d17b54f1c6a147b2b66ae868a46a8d70a7fa47454af5582377c|edf1c56150303111a7332bf613dac319e16007c137fbc09ad64755b247fbfa57|bc25fd0fe095743db4520ccffce18880905deb7ce93876833e29ca03a01e55e4",
   "ok": true,
-  "tried": "2026-12-30T12:01:39Z"
+  "tried": "2026-12-31T12:30:38Z"
  },
  "slack-mac": {
-  "checked": "2026-12-30T12:01:38Z",
+  "checked": "2026-12-31T12:30:37Z",
   "marker": "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.53.304/Slack-4.53.304-macOS.dmg|\"cc7551176037c98cc6ced62dae7fc72c\"|215228971|Thu, 03 Dec 2026 02:27:26 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:38Z"
+  "tried": "2026-12-31T12:30:36Z"
  },
  "slack-win": {
-  "checked": "2026-12-30T12:01:38Z",
+  "checked": "2026-12-31T12:30:37Z",
   "marker": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.304/SlackSetup.exe|\"b9ea59001443591e65e448d5c17bd995\"|166856256|Thu, 03 Dec 2026 02:28:44 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:38Z"
+  "tried": "2026-12-31T12:30:37Z"
  },
  "zoom-mac": {
-  "checked": "2026-12-30T12:01:40Z",
+  "checked": "2026-12-31T12:30:39Z",
   "marker": "https://cdn.zoom.us/prod/7.3.0.93366/zoomusInstallerFull.pkg|\"6e07b4fcca505a3a185ddfb8fdd11c1e-27\"|221284904|Tue, 22 Dec 2026 13:09:11 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:40Z"
+  "tried": "2026-12-31T12:30:39Z"
  },
  "zoom-win": {
-  "checked": "2026-12-30T12:01:40Z",
+  "checked": "2026-12-31T12:30:39Z",
   "marker": "https://cdn.zoom.us/prod/7.3.0.55624/x64/ZoomInstallerFull.msi|\"149b0edaeaa29c4ef84f3e6d59fac5f0-27\"|222436864|Tue, 22 Dec 2026 16:57:39 GMT",
   "ok": true,
-  "tried": "2026-12-30T12:01:40Z"
+  "tried": "2026-12-31T12:30:39Z"
  }
 }
