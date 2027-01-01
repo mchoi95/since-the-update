@@ -211,6 +211,62 @@
    "slug": "20.10192.1",
    "url": "https://downloads.claude.ai/releases/darwin/universal/20.10192.1/Claude-b81958af7ad0348194b33c2aca8125a96c00cdf9.zip",
    "version": "20.10192.1"
+  },
+  {
+   "compared_to": "20.10192.1",
+   "facts": "facts/claude-mac/20.12914.0.json",
+   "fetched": [
+    "https://downloads.claude.ai/releases/darwin/universal/20.12914.0/Claude-c0a659259ee1fa5e00247be63d1a97ab0588ab31.zip"
+   ],
+   "findings": [
+    {
+     "attention": 2,
+     "do": "Look in the app's settings for a privacy or usage-data switch. A web browser with tracking protection also limits this if you use the website instead.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "api.statsig.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/c698f0e3d-*.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:experiments:Statsig",
+     "label": "it could do this",
+     "means": "This lets a company switch features on for some people and not others, without an update.",
+     "normal": "Very common. It also means an app can change without a new version I could check.",
+     "text": "It could ask Statsig which features to show you, and report back.",
+     "title": "Statsig (feature testing)",
+     "usual": true
+    },
+    {
+     "attention": 2,
+     "do": "Nothing you need to do. If you recognise a name you'd rather avoid, ask the company about it.",
+     "evidence": [
+      {
+       "how": "address",
+       "what": "app.box.com",
+       "where": "Claude.app/Contents/Resources/ion-dist.asar/assets/v1/16a4a9127564c68758db1f635e85fd1e358380fbcab52038-*.js"
+      }
+     ],
+     "group": "talk",
+     "id": "host:unknown",
+     "label": "I can't tell",
+     "means": "I can see the address in the app's files. I can't see whether anything is ever sent there.",
+     "normal": "Normal. Most updates add a few.",
+     "text": "I found one new address I haven't seen in this app before. It could be a service the app contacts, or just a link you can click.",
+     "title": "Addresses I don't recognise",
+     "usual": true
+    }
+   ],
+   "level": "small",
+   "modified": "Thu, 31 Dec 2026 14:55:29 GMT",
+   "rules": 1,
+   "seen": "2027-01-01T12:58:41Z",
+   "sha256": "d96a2f6ca50aa10a2ebdb256f4d3b0de1b1e66a35552de24b405daafa516d5ba",
+   "size": 434457561,
+   "slug": "20.12914.0",
+   "url": "https://downloads.claude.ai/releases/darwin/universal/20.12914.0/Claude-c0a659259ee1fa5e00247be63d1a97ab0588ab31.zip",
+   "version": "20.12914.0"
   }
  ]
 }
